@@ -1,6 +1,6 @@
 <!-- kaku:header -->
 <p align="center">
-  <a href="https://kazuo404.github.io/Chatalyst-source/"><img src=".github/assets/banner.svg" alt="Kaku — The free core every plugin of the family runs on" width="100%"></a>
+  <a href="https://kazuo404.github.io/Kaku/"><img src=".github/assets/banner.svg" alt="Kaku — The free core every plugin of the family runs on" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Java-21-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Java: 21">
   <img src="https://img.shields.io/badge/Kaku-core-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Kaku: core">
   <img src="https://img.shields.io/badge/License-free%20core-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="License: free core">
-  <a href="https://kazuo404.github.io/Chatalyst-source/"><img src="https://img.shields.io/badge/Docs-English%20%7C%20Espa%C3%B1ol-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Docs: English | Español"></a>
+  <a href="https://kazuo404.github.io/Kaku/"><img src="https://img.shields.io/badge/Docs-English%20%7C%20Espa%C3%B1ol-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Docs: English | Español"></a>
 </p>
 <!-- /kaku:header -->
 
@@ -50,7 +50,7 @@ Get **`Kaku-<version>.jar`** from the [latest release](../../releases/latest). I
 3. Run `/kaku` to see which plugins are running on it.
 
 Needs Paper or Purpur 1.21.1 or newer (Folia supported) and Java 21. Full guide:
-[kazuo404.github.io/Chatalyst-source/kaku/en/install](https://kazuo404.github.io/Chatalyst-source/kaku/en/install).
+[kazuo404.github.io/Kaku/kaku/en/install](https://kazuo404.github.io/Kaku/kaku/en/install).
 
 ## The source
 
@@ -81,7 +81,7 @@ se queda en reposo: solo abre su almacenamiento cuando hay un plugin de la famil
 **Instalación:** pon el jar en `plugins/` junto a los plugins de la familia que uses, reinicia
 el servidor (no `/reload`) y escribe `/kaku`. Necesita Paper o Purpur 1.21.1 o superior (Folia
 compatible) y Java 21. Guía completa:
-[kazuo404.github.io/Chatalyst-source/kaku/es/install](https://kazuo404.github.io/Chatalyst-source/kaku/es/install).
+[kazuo404.github.io/Kaku/kaku/es/install](https://kazuo404.github.io/Kaku/kaku/es/install).
 
 **El código:** este repositorio publica el código de Kaku para leerlo, revisar lo que hace en
 tu servidor y crear plugins sobre su API pública. Es una copia de solo lectura, sin archivos
@@ -94,5 +94,5 @@ de compilación ni tests. Mira [LICENSE](LICENSE).
   <img src=".github/assets/family.svg" alt="The Kaku family: Kaku, the free core; Chatalyst, Ichiba, Matsuri and Mamori (paid); Kanban, Mado, Hashi and Kazari (free)" width="100%">
 </p>
 
-<p align="center"><a href="https://kazuo404.github.io/Chatalyst-source/">Documentation of the whole family</a> · <a href="https://discord.gg/uWTNeBmMT3">Support on Discord</a></p>
+<p align="center"><a href="https://kazuo404.github.io/Kaku/">Documentation of the whole family</a> · <a href="https://discord.gg/uWTNeBmMT3">Support on Discord</a></p>
 <!-- /kaku:family -->

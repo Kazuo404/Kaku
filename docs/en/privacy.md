@@ -2,9 +2,9 @@
 
 What the paid plugins of the Kaku family send outside your server, who receives it, how long it is kept and how to ask for it to be deleted.
 
-This page covers the data that reaches the author or BuiltByBit because of your license. It does not cover what your own server stores about your players. That data stays on your server and you decide what to keep. See [Spy & logs](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/spying) and [Storage & database](storage.md).
+This page covers the data that reaches the author or BuiltByBit because of your license. It does not cover what your own server stores about your players. That data stays on your server and you decide what to keep. See [Spy & logs](https://kazuo404.github.io/Kaku/chatalyst/en/spying) and [Storage & database](storage.md).
 
-The license check described below belongs to the paid plugins: Chatalyst, Ichiba, Matsuri and Mamori. Each one has its own license and reads its own `License.Key` in its `config.yml` (`plugins/Chatalyst/config.yml`, `plugins/Ichiba/config.yml`, `plugins/Matsuri/config.yml` or `plugins/Mamori/config.yml`). The update check is only in Chatalyst. Kaku, Kanban, Kazari, Mado and Hashi are free, have neither and send nothing to the author. See [License & activation](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/license). The optional connections to other services are listed [further down](#connections-made-by-optional-features).
+The license check described below belongs to the paid plugins: Chatalyst, Ichiba, Matsuri and Mamori. Each one has its own license and reads its own `License.Key` in its `config.yml` (`plugins/Chatalyst/config.yml`, `plugins/Ichiba/config.yml`, `plugins/Matsuri/config.yml` or `plugins/Mamori/config.yml`). The update check is only in Chatalyst. Kaku, Kanban, Kazari, Mado and Hashi are free, have neither and send nothing to the author. See [License & activation](https://kazuo404.github.io/Kaku/chatalyst/en/license). The optional connections to other services are listed [further down](#connections-made-by-optional-features).
 
 ## Who is responsible
 
@@ -51,12 +51,12 @@ Some features that ship off contact other services once you turn them on. This a
 
 | Feature | Who your server contacts |
 |---|---|
-| [Anonymous mode](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/anonymous) | Mojang, to download the skins of the disguise accounts. |
-| [Web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) (Mado) with `Panel.Textures.Download: true` | Mojang, to download the Minecraft client once for its textures. |
-| [Web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) (Mado) | Mojang's texture server (textures.minecraft.net), to show the skin of a player. |
-| [Web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) (Mado) with `Panel.Discord_OAuth` filled in | Discord, for the "Sign in with Discord" button. |
-| [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot) | Discord. Some of its messages use player head pictures from mc-heads.net. |
-| [Holograms](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban) (Kanban) with an image from a web address | That address, to download the picture. Addresses on private networks are refused. |
+| [Anonymous mode](https://kazuo404.github.io/Kaku/chatalyst/en/anonymous) | Mojang, to download the skins of the disguise accounts. |
+| [Web panel](https://kazuo404.github.io/Kaku/mado/en/web-panel) (Mado) with `Panel.Textures.Download: true` | Mojang, to download the Minecraft client once for its textures. |
+| [Web panel](https://kazuo404.github.io/Kaku/mado/en/web-panel) (Mado) | Mojang's texture server (textures.minecraft.net), to show the skin of a player. |
+| [Web panel](https://kazuo404.github.io/Kaku/mado/en/web-panel) (Mado) with `Panel.Discord_OAuth` filled in | Discord, for the "Sign in with Discord" button. |
+| [Discord bot](https://kazuo404.github.io/Kaku/hashi/en/discord-bot) | Discord. Some of its messages use player head pictures from mc-heads.net. |
+| [Holograms](https://kazuo404.github.io/Kaku/kanban/en/kanban) (Kanban) with an image from a web address | That address, to download the picture. Addresses on private networks are refused. |
 
 ## Modified jars
 

@@ -1,8 +1,8 @@
 # Kaku — docs
 
-The full documentation, with search and the other plugins of the family: https://kazuo404.github.io/Chatalyst-source/kaku/en/
+The full documentation, with search and the other plugins of the family: https://kazuo404.github.io/Kaku/kaku/en/
 
-*Español:* https://kazuo404.github.io/Chatalyst-source/kaku/es/
+*Español:* https://kazuo404.github.io/Kaku/kaku/es/
 
 
 ## English

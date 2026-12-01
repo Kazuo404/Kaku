@@ -6,7 +6,7 @@ On a network, Chatalyst lets your servers talk to each other. Global chat can re
 
 You use one universal jar: install the same `Chatalyst-<version>.jar` on every Paper/Purpur backend and, if you use the native mode, in the proxy's `plugins` folder too. Paper, Velocity and BungeeCord each load only their own part of it.
 
-All settings are in `plugins/Chatalyst/network.yml`, which also holds the staff help desk (see [reports & support](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports#support-requests)).
+All settings are in `plugins/Chatalyst/network.yml`, which also holds the staff help desk (see [reports & support](https://kazuo404.github.io/Kaku/mamori/en/reports#support-requests)).
 
 ## Choosing a transport
 
@@ -23,7 +23,7 @@ Proxy:
 | `redis` | A Redis server | Messages flow even when a server has no players online |
 | `both` | Proxy jar and Redis | Only for migrating or testing; it can duplicate messages |
 
-A chat channel only crosses servers when it has `Proxy: true` in `chat.yml` (see [channels](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/channels)). Local channels (world, region, party, frequency) stay local unless you mark them.
+A chat channel only crosses servers when it has `Proxy: true` in `chat.yml` (see [channels](https://kazuo404.github.io/Kaku/chatalyst/en/channels)). Local channels (world, region, party, frequency) stay local unless you mark them.
 
 ## Private messages between servers
 
@@ -37,7 +37,7 @@ With `Proxy.Enabled: true`, `/msg <player> <message>` also reaches a player on a
 - A player in anonymous mode cannot be reached by their real name.
 - If nobody answers within about two seconds, the sender is told the player is not online.
 
-See [private messages](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/private-messages).
+See [private messages](https://kazuo404.github.io/Kaku/chatalyst/en/private-messages).
 
 ## Network security
 
@@ -133,7 +133,7 @@ The monitor only relays public and channel chat handled by Chatalyst. It never c
 
 The admin center also has **live server feeds**: mirror another server's chat into yours (right-click a server card).
 
-With [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori) on every server, its `/staff` panel adds two directories that travel over this same link:
+With [Mamori](https://kazuo404.github.io/Kaku/mamori/en/mamori) on every server, its `/staff` panel adds two directories that travel over this same link:
 
 - **Staff directory**: every staff member online, their tier, server and world, with one-click teleport.
 - **Players by server**: player heads with rank, balance, world, game mode, ping and AFK state; click to teleport, even to another server.
@@ -152,13 +152,13 @@ Vanished players never appear in these directories. Cross-server teleport needs 
 
 ## Staff tools across the network
 
-- [Punishment announcements](https://kazuo404.github.io/Chatalyst-source/mamori/en/staff-suite#punishment-announcements) are shown on every server.
-- With a shared database, mutes, bans and [reports](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports) are the same everywhere.
-- [`/lockdown`](https://kazuo404.github.io/Chatalyst-source/mamori/en/staff-suite#lockdown) closes every server that shares the same storage to non-staff.
+- [Punishment announcements](https://kazuo404.github.io/Kaku/mamori/en/staff-suite#punishment-announcements) are shown on every server.
+- With a shared database, mutes, bans and [reports](https://kazuo404.github.io/Kaku/mamori/en/reports) are the same everywhere.
+- [`/lockdown`](https://kazuo404.github.io/Kaku/mamori/en/staff-suite#lockdown) closes every server that shares the same storage to non-staff.
 
 ## Rule commands on other servers
 
-A [rule](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/rules-engine) can run a console command on a specific other server with `Actions.Proxy_Commands`. Because that is remote console access, it is off by default and each command must be allowed on **every** receiving server:
+A [rule](https://kazuo404.github.io/Kaku/chatalyst/en/rules-engine) can run a console command on a specific other server with `Actions.Proxy_Commands`. Because that is remote console access, it is off by default and each command must be allowed on **every** receiving server:
 
 ```yaml
 Proxy:
@@ -174,4 +174,4 @@ Only the listed command names are accepted; wildcards are not. Every execution i
 - `legacy` and `native` modes need at least one player online on the sending server to carry a message. Use `redis` if you need messages to flow on empty servers.
 - Redis-only networks cannot see the proxy's server list, so a server appears in the admin center once it has had some activity. Use manual server names if you need them fixed.
 - Cross-server teleport only works with the native bridge on the proxy.
-- The staff help desk that routes questions across the network is covered in [reports & support](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports#support-requests).
+- The staff help desk that routes questions across the network is covered in [reports & support](https://kazuo404.github.io/Kaku/mamori/en/reports#support-requests).

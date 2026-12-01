@@ -12,13 +12,13 @@ This page answers two questions: will the Kaku family of plugins run on my serve
 | Minecraft | 1.21.1 to 26.3. |
 | Java | Java 21 for 1.21.1 to 1.21.11. Java 25 for 26.1 and newer. |
 | Proxies | Velocity and BungeeCord, see [Proxy & Redis networks](network.md). |
-| Bedrock players (Geyser) | Yes. Menus have no filler items and animated rank tags (in [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban)) fall back to the plain tag. |
+| Bedrock players (Geyser) | Yes. Menus have no filler items and animated rank tags (in [Kanban](https://kazuo404.github.io/Kaku/kanban/en/kanban)) fall back to the plain tag. |
 
 Every plugin of the family (Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari) needs Kaku, the free core: download it from the [latest release](https://github.com/Kazuo404/Kaku/releases/latest) and put it in `plugins/` next to them. If Kaku is missing, the server still loads each plugin, which says so in the console with the download link and turns itself off. No other plugin is required, and ProtocolLib is not used. On the first start Paper downloads a few libraries the family needs (the database drivers, for example), so the server needs internet for that download.
 
 ## Folia
 
-Every plugin of the family is marked as Folia compatible. These are the tests behind that claim, run on real servers on 2026-10-31 with the release jar of Chatalyst from before the split, when it was still a single all-in-one plugin. Reports, mutes, freezes, vanish, kicks, bans, `/invsee`, `/tpto` and `/tphere` were part of that jar; today they belong to [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori), the staff moderation plugin:
+Every plugin of the family is marked as Folia compatible. These are the tests behind that claim, run on real servers on 2026-10-31 with the release jar of Chatalyst from before the split, when it was still a single all-in-one plugin. Reports, mutes, freezes, vanish, kicks, bans, `/invsee`, `/tpto` and `/tphere` were part of that jar; today they belong to [Mamori](https://kazuo404.github.io/Kaku/mamori/en/mamori), the staff moderation plugin:
 
 | Server | What was tested | Result |
 |---|---|---|
@@ -27,8 +27,8 @@ Every plugin of the family is marked as Folia compatible. These are the tests be
 
 Limits on Folia:
 
-- Folia does not support scoreboard teams, so the classic [nametags](https://kazuo404.github.io/Chatalyst-source/kanban/en/nametags) of [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban) stay off. Fancy nametags work, but the vanilla name shows behind them.
-- The sidebar of [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban) needs PacketEvents on Folia, because Folia has no scoreboard API.
+- Folia does not support scoreboard teams, so the classic [nametags](https://kazuo404.github.io/Kaku/kanban/en/nametags) of [Kanban](https://kazuo404.github.io/Kaku/kanban/en/kanban) stay off. Fancy nametags work, but the vanilla name shows behind them.
+- The sidebar of [Kanban](https://kazuo404.github.io/Kaku/kanban/en/kanban) needs PacketEvents on Folia, because Folia has no scoreboard API.
 - Not tested on Folia yet: MySQL, Redis, proxies, the Discord bot, Tebex, proximity voice and third-party integrations. The table above does not cover Mamori as a separate plugin, nor Ichiba, Matsuri, Kanban, Mado, Hashi or Kazari. Check that each plugin you use also supports Folia.
 
 ## How Chatalyst handles each message
@@ -37,7 +37,7 @@ Paper lets several plugins look at a chat message in order of priority. Chatalys
 
 | Priority | What happens |
 |---|---|
-| LOWEST | Mutes stop the message; [rules](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/rules-engine) block or rewrite it. |
+| LOWEST | Mutes stop the message; [rules](https://kazuo404.github.io/Kaku/chatalyst/en/rules-engine) block or rewrite it. |
 | LOW | The swear filter and anti-spam stop bad words, repeats and flooding; grammar assist fixes the text; the channel router sends the message to its channel. |
 | NORMAL | The final format is built and sent to each player. |
 | HIGH | Chat games of Matsuri read the finished message. |
@@ -56,7 +56,7 @@ Chat:
   Enabled: false
 ```
 
-With the format off, [channels](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/channels) still filter who reads what: a message sent to a channel with a shortcut, a channel command or a joined channel stays in that channel.
+With the format off, [channels](https://kazuo404.github.io/Kaku/chatalyst/en/channels) still filter who reads what: a message sent to a channel with a shortcut, a channel command or a joined channel stays in that channel.
 
 ## Command conflicts
 
@@ -73,7 +73,7 @@ Commands_Owned_Elsewhere: []
 For example `Commands_Owned_Elsewhere: [trade]` when another plugin handles trading. `/kaku doctor` still lists them.
 
 - Any command can always be reached with the name of its plugin in front, such as `/chatalyst:msg`.
-- The [staff suite](https://kazuo404.github.io/Chatalyst-source/mamori/en/staff-suite) takes `/ban`, `/kick` and `/vanish` over from other plugins only while it is on (`Staff_Moderation.Command_Priority` in `plugins/Mamori/staff.yml`; the suite is part of [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori)).
+- The [staff suite](https://kazuo404.github.io/Kaku/mamori/en/staff-suite) takes `/ban`, `/kick` and `/vanish` over from other plugins only while it is on (`Staff_Moderation.Command_Priority` in `plugins/Mamori/staff.yml`; the suite is part of [Mamori](https://kazuo404.github.io/Kaku/mamori/en/mamori)).
 
 ## Hiding and blocking commands
 
@@ -103,4 +103,4 @@ Command_Blocker:
 
 ## Plugins Chatalyst works with
 
-LuckPerms, Vault, PlaceholderAPI, TAB, EssentialsX, WorldGuard, Parties, ItemsAdder, Nexo, dynmap, Simple Voice Chat, Plasmo Voice, PacketEvents and Lib's Disguises are detected automatically when present. See [Integrations](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/integrations).
+LuckPerms, Vault, PlaceholderAPI, TAB, EssentialsX, WorldGuard, Parties, ItemsAdder, Nexo, dynmap, Simple Voice Chat, Plasmo Voice, PacketEvents and Lib's Disguises are detected automatically when present. See [Integrations](https://kazuo404.github.io/Kaku/chatalyst/en/integrations).

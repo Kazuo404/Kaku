@@ -4,7 +4,7 @@ See which plugins of the family are running, read their commands in one place, d
 
 Chatalyst is one plugin of a family of nine: Kaku (the free core), Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari. You do not have to learn nine sets of commands to look after them. **Kaku is the front desk**: one command, `/kaku`, shows what is installed and whether it is healthy, lists the commands of every plugin, diagnoses them and reloads them for you.
 
-This page covers the family as a whole. Each plugin keeps its own page: [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori), [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot) and [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/en/kazari).
+This page covers the family as a whole. Each plugin keeps its own page: [Mamori](https://kazuo404.github.io/Kaku/mamori/en/mamori), [Ichiba](https://kazuo404.github.io/Kaku/ichiba/en/ichiba), [Matsuri](https://kazuo404.github.io/Kaku/matsuri/en/matsuri), [Kanban](https://kazuo404.github.io/Kaku/kanban/en/kanban), [Mado](https://kazuo404.github.io/Kaku/mado/en/mado), [Hashi](https://kazuo404.github.io/Kaku/hashi/en/discord-bot) and [Kazari](https://kazuo404.github.io/Kaku/kazari/en/kazari).
 
 ## What the family is
 
@@ -12,13 +12,13 @@ This page covers the family as a whole. Each plugin keeps its own page: [Mamori]
 |---|---|---|
 | Kaku | The free core: the shared [storage](storage.md), the rank catalog, the family's texts and this front desk. | `plugins/Kaku/` |
 | Chatalyst | The chat: formats, channels, the chat filter, private messages, mail and nicknames. | `plugins/Chatalyst/` |
-| [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori) | Staff moderation: [mutes, bans and warnings](https://kazuo404.github.io/Chatalyst-source/mamori/en/punishments), the [staff suite](https://kazuo404.github.io/Chatalyst-source/mamori/en/staff-suite) (`/staff`), [reports](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports) and detection. | `plugins/Mamori/` |
-| [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba) | Auction house, trade, balance top, gift boxes, rentals, the item store and Tebex. | `plugins/Ichiba/` |
-| [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri) | The chat quiz, [giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways), scheduled events and live minigames. | `plugins/Matsuri/` |
-| [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban) | Everything the player sees: tab list, [nametags](https://kazuo404.github.io/Chatalyst-source/kanban/en/nametags), [tags and titles](https://kazuo404.github.io/Chatalyst-source/kanban/en/tags), scoreboard, MOTD, boss bar, action bar and [floating signs](https://kazuo404.github.io/Chatalyst-source/kanban/en/signs). | `plugins/Kanban/` |
-| [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado) | The [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel). | `plugins/Mado/` |
-| [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot) | The [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot): chat bridge, account linking and ranks in Discord. | `plugins/Hashi/` |
-| [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/en/kazari) | Free particle cosmetics: auras and trails. | `plugins/Kazari/` |
+| [Mamori](https://kazuo404.github.io/Kaku/mamori/en/mamori) | Staff moderation: [mutes, bans and warnings](https://kazuo404.github.io/Kaku/mamori/en/punishments), the [staff suite](https://kazuo404.github.io/Kaku/mamori/en/staff-suite) (`/staff`), [reports](https://kazuo404.github.io/Kaku/mamori/en/reports) and detection. | `plugins/Mamori/` |
+| [Ichiba](https://kazuo404.github.io/Kaku/ichiba/en/ichiba) | Auction house, trade, balance top, gift boxes, rentals, the item store and Tebex. | `plugins/Ichiba/` |
+| [Matsuri](https://kazuo404.github.io/Kaku/matsuri/en/matsuri) | The chat quiz, [giveaways](https://kazuo404.github.io/Kaku/matsuri/en/giveaways), scheduled events and live minigames. | `plugins/Matsuri/` |
+| [Kanban](https://kazuo404.github.io/Kaku/kanban/en/kanban) | Everything the player sees: tab list, [nametags](https://kazuo404.github.io/Kaku/kanban/en/nametags), [tags and titles](https://kazuo404.github.io/Kaku/kanban/en/tags), scoreboard, MOTD, boss bar, action bar and [floating signs](https://kazuo404.github.io/Kaku/kanban/en/signs). | `plugins/Kanban/` |
+| [Mado](https://kazuo404.github.io/Kaku/mado/en/mado) | The [web panel](https://kazuo404.github.io/Kaku/mado/en/web-panel). | `plugins/Mado/` |
+| [Hashi](https://kazuo404.github.io/Kaku/hashi/en/discord-bot) | The [Discord bot](https://kazuo404.github.io/Kaku/hashi/en/discord-bot): chat bridge, account linking and ranks in Discord. | `plugins/Hashi/` |
+| [Kazari](https://kazuo404.github.io/Kaku/kazari/en/kazari) | Free particle cosmetics: auras and trails. | `plugins/Kazari/` |
 
 They are separate jars and each one asks only for Kaku. Install the ones you want. When the server finishes loading, Kaku writes one line in the console with the plugins that are running:
 
@@ -123,7 +123,7 @@ The doctor asks every plugin to check itself and prints one section for each:
 | `/kaku reload <plugin>` | One plugin: `chatalyst`, `mamori`, `ichiba`, `matsuri`, `kanban`, `mado`, `hashi` or `kazari`. |
 | `/kaku reload all` | The whole family, one plugin at a time. |
 | `/chatalyst reload` | Chatalyst only. It ends by telling you that `/kaku reload all` reloads everything. |
-| The "Reload configuration" button of the [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) | The whole family, like `/kaku reload all`. |
+| The "Reload configuration" button of the [web panel](https://kazuo404.github.io/Kaku/mado/en/web-panel) | The whole family, like `/kaku reload all`. |
 
 `/kaku reload all` goes plugin by plugin and **Mado is always the last**, because reloading it can restart the web server that carries the request. You get one line per plugin:
 

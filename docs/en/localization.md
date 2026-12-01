@@ -77,7 +77,7 @@ A Spanish client (any Spanish variant) sees the `_es` version; every other clien
 
 ## Minecraft's own messages
 
-With [PacketEvents](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/integrations#packetevents) installed and `PacketEvents.Enabled: true` in `integrations.yml` (it ships `false`), Chatalyst restyles Minecraft's plain grey command feedback (`/tp`, `/give`, `/gamemode`, `/time`…) in each client's language. The templates are in the `vanilla:` section of each lang file. Set a template to `""` to keep the original Minecraft text for that message. To leave specific messages alone, list their keys in `chat.yml`:
+With [PacketEvents](https://kazuo404.github.io/Kaku/chatalyst/en/integrations#packetevents) installed and `PacketEvents.Enabled: true` in `integrations.yml` (it ships `false`), Chatalyst restyles Minecraft's plain grey command feedback (`/tp`, `/give`, `/gamemode`, `/time`…) in each client's language. The templates are in the `vanilla:` section of each lang file. Set a template to `""` to keep the original Minecraft text for that message. To leave specific messages alone, list their keys in `chat.yml`:
 
 ```yaml
 Vanilla_Messages:
@@ -89,7 +89,7 @@ The unknown-command message (`Unknown_Command` in `chat.yml`) is also taken from
 
 ## Bilingual commands
 
-Many commands answer to both an English and a Spanish name: `/anonymous` and `/anonimo`, `/ah` and `/subastas`, `/support` and `/soporte`, `/freeze` and `/congelar`. See [all commands](https://kazuo404.github.io/Chatalyst-source/kaku/en/commands) for the full list of aliases.
+Many commands answer to both an English and a Spanish name: `/anonymous` and `/anonimo`, `/ah` and `/subastas`, `/support` and `/soporte`, `/freeze` and `/congelar`. See [all commands](https://kazuo404.github.io/Kaku/kaku/en/commands) for the full list of aliases.
 
 ## Limits
 

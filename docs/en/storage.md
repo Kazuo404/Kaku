@@ -87,7 +87,7 @@ With several servers on the same MySQL, `Network_Shared` decides how they behave
 - **`true`**: reports, mutes, nicknames, mail, tickets and toggles are the same on every server. Best for one network.
 - **`false`**: each server keeps its own data on the same database, kept apart by `Server_Id`.
 
-Every server needs its own `Server_Id`, automatic or written by you. Even with sharing on, some data stays per server on purpose, such as the [market](https://kazuo404.github.io/Chatalyst-source/ichiba/en/market), so the same listing can never be sold on two servers.
+Every server needs its own `Server_Id`, automatic or written by you. Even with sharing on, some data stays per server on purpose, such as the [market](https://kazuo404.github.io/Kaku/ichiba/en/market), so the same listing can never be sold on two servers.
 
 With sharing on, each server re-reads the database every `Shared_Refresh_Seconds`. Add [Redis](network.md#redis) for instant updates: a report claimed on one server shows on the others right away.
 
@@ -188,7 +188,7 @@ Nothing is written or changed while Kaku refuses to start. Fix the cause and res
 | Folder | What is inside |
 | --- | --- |
 | The data folder (`Data_Folder`) | Player data when using YAML, the SQLite file `chatalyst.db` and `server-id.txt` |
-| `plugins/Chatalyst/logs/` | Daily audit logs `chat-YYYY-MM-DD.log` (see [spy & logs](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/spying#chat-logs)) |
+| `plugins/Chatalyst/logs/` | Daily audit logs `chat-YYYY-MM-DD.log` (see [spy & logs](https://kazuo404.github.io/Kaku/chatalyst/en/spying#chat-logs)) |
 
 ## Limits
 
