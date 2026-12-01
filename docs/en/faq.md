@@ -14,7 +14,7 @@ Minecraft 1.21.1 to 26.3. Use Java 21 for 1.21.1 to 1.21.11, and Java 25 for 26.
 
 ## Do I need the other plugins of the family?
 
-Only Kaku, the free core that every plugin of the family runs on. Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari are separate jars: add only the ones you want, in any combination. See [Install in 5 minutes](install.md) and [Manage the family](family.md).
+Only Kaku, the free core that every plugin of the family runs on. Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari are separate jars: add only the ones you want, in any combination. See [Install in 5 minutes](install.md) and [Manage the family](family.md).
 
 ## Do I need PlaceholderAPI or LuckPerms?
 

@@ -59,7 +59,7 @@ Actualiza Kaku y los plugins de la familia a la vez, para que todos se apunten a
 - **El botón "Reload configuration" del panel web recarga toda la familia**, una línea por plugin.
 - **Un solo comando de almacenamiento.** `/cht storage` y `/kaku storage` son el mismo comando con un solo candado, y después de importar cada plugin de la familia refresca sus datos. Mira [Almacenamiento](storage.md#pasar-de-yaml-a-una-base-de-datos).
 - **Si Ichiba no arranca, tus compras de Tebex se guardan** y se entregan cuando arranque. Mira [Gestionar la familia](family.md#tus-compras-de-tebex-no-se-pierden).
-- **Un módulo que falla no tumba el plugin.** En Ichiba o Matsuri solo se apaga ese módulo, y `/kaku status` lo dice. Mira los [módulos aislados](family.md#modulos-aislados).
+- **Un módulo que falla no tumba el plugin.** En Ichiba o Matsuri solo se apaga ese módulo, y `/kaku status` lo dice. Mira los [módulos aislados](family.md#módulos-aislados).
 
 ## Todos los jars de la familia en la misma versión
 
@@ -176,7 +176,7 @@ El panel web es ahora el plugin **[Mado](https://kazuo404.github.io/Chatalyst-so
 Imported what you had set up for the web panel in plugins/Chatalyst into plugins/Mado: Panel (config.yml), language (config.yml), panel-audit.log, panel-textures, texts in 1 language file(s). Nothing was removed from plugins/Chatalyst; from now on Mado only reads its own folder.
 ```
 
-- **Si una parte falla** (un error de YAML en `config.yml`, por ejemplo), Mado arranca con su archivo de fábrica, la consola dice cuál, y el siguiente arranque lo reintenta. Las marcas son `.imported-from-chatalyst` y `.chatalyst-import-pending` en `plugins/Mado/` (mira [las marcas de la importación](#las-marcas-de-la-importacion)).
+- **Si una parte falla** (un error de YAML en `config.yml`, por ejemplo), Mado arranca con su archivo de fábrica, la consola dice cuál, y el siguiente arranque lo reintenta. Las marcas son `.imported-from-chatalyst` y `.chatalyst-import-pending` en `plugins/Mado/` (mira [las marcas de la importación](#las-marcas-de-la-importación)).
 - **El staff entra igual.** `/chatalyst panel` sigue dando el código, y también `/mado panel`. Los permisos ahora son `mado.panel`, `mado.panel.features`, `mado.panel.live`, `mado.panel.alerts`, `mado.panel.audit`, `mado.panel.offline` y `mado.panel.console`; los antiguos `chatalyst.panel...` siguen valiendo como alias. Mado añade `mado.admin` para `/mado reload`.
 - **Lo que se queda en Chatalyst:** los comandos que dan el código. `Staff_Activity` (las horas de servicio que enseña el panel) es ahora de Mamori, en `plugins/Mamori/staff.yml`.
 
@@ -187,7 +187,7 @@ Los detalles están en [Panel web](https://kazuo404.github.io/Chatalyst-source/m
 El bot de Discord es ahora el plugin **Hashi** (mira [Bot de Discord](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html)). Hashi necesita Kaku y no necesita Chatalyst: con Chatalyst instalado el bot también enseña tus canales de chat, sanciones y reportes. Si usabas el bot y actualizas Chatalyst sin añadir Hashi, el bot desaparece: pon `Hashi-<versión>.jar` en `plugins/`.
 
 - **Ajustes:** están en la sección `Discord` de `plugins/Hashi/config.yml`, ya no en el `integrations.yml` de Chatalyst. Recarga con `/hashi reload`, no con `/cht reload`.
-- **El primer arranque trae tu trabajo, una sola vez.** Hashi copia la sección `Discord` (con el token del bot) de `plugins/Chatalyst/integrations.yml` (o de un `config.yml` o `moved-out.yml` antiguos), los textos de Discord que cambiaste en `plugins/Chatalyst/lang/` y, si tenías uno, el archivo del emisor de licencias. De `plugins/Chatalyst/` no se borra nada. Si algo no se puede leer, Hashi lo reintenta en el siguiente arranque (las marcas están en [las marcas de la importación](#las-marcas-de-la-importacion)).
+- **El primer arranque trae tu trabajo, una sola vez.** Hashi copia la sección `Discord` (con el token del bot) de `plugins/Chatalyst/integrations.yml` (o de un `config.yml` o `moved-out.yml` antiguos) y los textos de Discord que cambiaste en `plugins/Chatalyst/lang/`. De `plugins/Chatalyst/` no se borra nada. Si algo no se puede leer, Hashi lo reintenta en el siguiente arranque (las marcas están en [las marcas de la importación](#las-marcas-de-la-importación)).
 - **Permisos:** los nombres nuevos son `hashi.command.discord`, `hashi.discord.exempt` y `hashi.discord.mention`; los antiguos `chatalyst.command.discord`, `chatalyst.discord.exempt` y `chatalyst.discord.mention` siguen valiendo como alias. Hashi añade `hashi.admin` para `/hashi status`, `/hashi doctor` y `/hashi reload`.
 - **Prueba la conexión** con `/hashi doctor`. `/chatalyst doctor discord` es un atajo hacia él.
 
@@ -237,7 +237,7 @@ Left over from before the family split and ignored by Chatalyst (each plugin cop
 
 Cubre dos clases de restos: **una sección que se mudó, dentro de un archivo que se queda** (como `Market` en `economy.yml` o `Rank_Catalog` en `integrations.yml`) y **un archivo entero que ya no se lee** (como `gifts.yml`). Una sección vacía del archivo de fábrica, como el `Rank_Catalog: {}` que traía Chatalyst 1.0.0, no aparece: no hay nada tuyo que mudar. Haz los cambios en los archivos nuevos.
 
-Puedes borrar esas secciones y archivos cuando el otro plugin ya los haya importado. Mira [Problemas comunes](troubleshooting.md#cambie-market-o-rankcatalog-en-pluginschatalyst-y-no-pasa-nada).
+Puedes borrar esas secciones y archivos cuando el otro plugin ya los haya importado. Mira [Problemas comunes](troubleshooting.md#cambié-market-o-rank_catalog-en-pluginschatalyst-y-no-pasa-nada).
 
 ### Las marcas de la importación
 

@@ -2,6 +2,9 @@
 
 Dónde vive cada ajuste de Chatalyst, cómo se reparten los archivos por tema y cómo recargar, revisar y reparar tu configuración sin riesgos.
 
+> [!NOTE]
+> Cada plugin de la familia guarda sus ajustes en su propia carpeta. Lo que comparte toda la familia es de **Kaku**, el core gratuito: `plugins/Kaku/config.yml` (el [almacenamiento](storage.md)) y `plugins/Kaku/ranks.yml` (el [catálogo de rangos](https://kazuo404.github.io/Chatalyst-source/ichiba/es/store.html#el-catalogo-de-rangos)), que se recargan con `/kaku reload`. Los demás plugins tienen su propia carpeta y su propio comando de recarga (`plugins/Mamori/` y `/mamori reload`, `plugins/Ichiba/` y `/ichiba reload`...): mira [Gestionar la familia](family.md). El resto de esta página trata de **Chatalyst**, el plugin de chat, en `plugins/Chatalyst/`.
+
 Chatalyst guarda sus ajustes en varios archivos YAML pequeños en lugar de un `config.yml` enorme. Cada archivo cubre un tema (chat, moderación, jugadores, red…), así que solo abres el del apartado que quieres cambiar, y cada opción lleva un comentario que explica para qué sirve.
 
 Todos los archivos están en `plugins/Chatalyst/`. Se crean con valores por defecto comentados la primera vez que arranca el servidor, y las opciones nuevas se añaden solas cuando actualizas el plugin.

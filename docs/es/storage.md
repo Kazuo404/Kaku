@@ -18,7 +18,7 @@ Kaku trae los controladores de SQLite y MySQL (Paper los descarga para Kaku en e
 
 | Sistema | Ajuste | Ideal para |
 | --- | --- | --- |
-| YAML | `Enabled: false` (por defecto) | Servidores pequeños y medianos. Archivos en la carpeta de datos (mira [dónde están los datos](#donde-estan-los-datos)) |
+| YAML | `Enabled: false` (por defecto) | Servidores pequeños y medianos. Archivos en la carpeta de datos (mira [dónde están los datos](#dónde-están-los-datos)) |
 | SQLite | `Enabled: true`, `Type: SQLITE` | Un solo servidor con muchos datos. Un archivo, `chatalyst.db`, en la carpeta de datos, sin servidor de base de datos |
 | MySQL / MariaDB | `Enabled: true`, `Type: MYSQL` | Redes que quieren compartir datos entre servidores |
 
@@ -53,7 +53,7 @@ Database:
 | `Shared_Refresh_Seconds` | `30` | Cada cuánto se vuelve a leer una base de datos compartida, como red de seguridad |
 | `Server_Id` | `""` | El nombre de este servidor para el almacenamiento. Vacío crea uno al azar y lo guarda en `server-id.txt` dentro de la carpeta de datos |
 | `Import_Yaml_On_Start` | `true` | Copia tus datos YAML a la base de datos en el primer arranque con ella. Mira [pasar de YAML a una base de datos](#pasar-de-yaml-a-una-base-de-datos) |
-| `Data_Folder` | `""` | Dónde están los archivos de datos, relativa a la carpeta del servidor. Vacía deja que Kaku lo decida una vez y escriba aquí la respuesta. Mira [dónde están los datos](#donde-estan-los-datos) |
+| `Data_Folder` | `""` | Dónde están los archivos de datos, relativa a la carpeta del servidor. Vacía deja que Kaku lo decida una vez y escriba aquí la respuesta. Mira [dónde están los datos](#dónde-están-los-datos) |
 
 ## Dónde están los datos
 
@@ -145,7 +145,7 @@ Chatalyst 1.0.0 guardaba la sección `Database` en `plugins/Chatalyst/config.yml
    ```
 
    Kaku deja un archivo pequeño, `plugins/Kaku/.imported-from-chatalyst`, para recordar que ya está hecho. La importación ocurre una sola vez.
-2. **No se borra nada** de `plugins/Chatalyst/` y **no se mueve ningún dato**. Los datos se quedan donde estaban (mira [dónde están los datos](#donde-estan-los-datos)).
+2. **No se borra nada** de `plugins/Chatalyst/` y **no se mueve ningún dato**. Los datos se quedan donde estaban (mira [dónde están los datos](#dónde-están-los-datos)).
 3. **Desde entonces se ignora la copia del `config.yml` de Chatalyst.** Si difiere de la de Kaku, Kaku te avisa al arrancar y con `/kaku reload`, y `/chatalyst reload` se lo dice igual a quien lo ejecute. Cambia los ajustes en el archivo de Kaku. Puedes borrar la sección `Database` antigua del archivo de Chatalyst cuando quieras; no hace nada.
 
 Si la importación no puede terminar, Kaku deja `plugins/Kaku/.chatalyst-import-pending` y lo vuelve a intentar en el siguiente arranque.

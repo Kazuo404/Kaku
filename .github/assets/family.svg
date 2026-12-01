@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="en" width="1280" height="459" viewBox="0 0 1280 459" role="img" aria-labelledby="title desc" font-family="Sora, Inter, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="title">The Kaku plugin family</title><desc id="desc">Kaku is the free core. Chatalyst, Ichiba, Matsuri and Mamori are paid. Kanban, Mado, Hashi and Kazari are free.</desc><rect x="0" y="0" width="1280" height="459" rx="0" fill="#000" stroke="#000"/><text x="48" y="66" font-size="45" font-weight="600" fill="#F4F3F0" >The Kaku family</text><text x="1232" y="62" font-size="23" font-weight="450" fill="#BDBDBA" text-anchor="end">Every plugin runs on Kaku.</text><rect x="48" y="106" width="277" height="322" rx="12" fill="#111212" stroke="#545657"/><g aria-hidden="true" transform="translate(103 136.0000) scale(0.2699408) translate(-81.23999 -95.16001)"><g xmlns="http://www.w3.org/2000/svg" fill="#F5F5F3" color="#F5F5F3">
+<g transform="translate(384 384) scale(3.4800) translate(-101 -88)">
+<path fill-rule="evenodd" d="M14 118 C19 100 24 58 49 34 C72 11 114 12 148 5 C134 25 113 36 94 44 C78 51 66 67 60 82 C81 68 103 60 126 59 C105 49 128 36 151 32 C165 30 179 24 191 14 C184 40 170 55 150 65 C174 71 188 85 193 102 C177 92 167 89 155 90 C121 92 96 112 74 135 C60 149 44 161 20 170 C31 154 39 137 43 123 C31 124 20 123 14 118 Z M64 105 C88 104 116 92 138 76 C110 78 86 89 64 105 Z" />
+<path fill-rule="evenodd" d="M72 140 C101 114 125 101 149 101 C134 106 130 115 133 123 C138 137 159 140 185 130 C174 151 153 169 130 166 C103 163 94 143 72 140 Z" />
+</g>
+</g>
+</g><text x="73" y="350" font-size="40" font-weight="650" fill="#F5F5F3" >Kaku</text><text x="73" y="393" font-size="22" font-weight="400" fill="#CBCAC7" >Free core</text><text x="260" y="391" font-size="24" font-weight="500" fill="#DDDBD9" lang="ja" font-family="Yu Gothic, Hiragino Sans, Noto Sans CJK JP, Meiryo, sans-serif">核</text><rect x="345" y="106" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(363 122.6245) scale(0.1460659) translate(-185.49760 -220.23969)"><g xmlns="http://www.w3.org/2000/svg" fill="#2CA9E1" color="#2CA9E1"><g transform="translate(-14 72)"><path d="M200 388 L239 263 C253 215 285 181 338 171 L489 149 C521 144 551 164 553 199 C542 174 527 159 505 161 L364 222 C320 241 308 269 294 315 C284 348 278 358 254 373 L218 395 C208 401 197 397 200 388 Z" />
+<path d="M553 230 C583 244 600 263 596 283 C590 316 553 345 528 361 L525 365 C493 389 449 401 395 413 L359 424 L273 482 L295 400 L274 400 C271 400 270 396 274 394 L317 374 Q321 372 325 374 L356 389 Q360 391 359 396 C436 375 511 341 551 309 C586 280 582 264 553 238 Q548 232 553 230 Z" />
+<path d="M424 216 C433 260 450 276 500 287 C450 298 433 314 424 359 C415 314 398 298 348 287 C398 276 415 260 424 216 Z" /></g></g></g><text x="364" y="205" font-size="29" font-weight="600" fill="#F5F5F3" >Chatalyst</text><text x="365" y="238" font-size="19" font-weight="400" fill="#BCBCB9" >Paid plugin</text><rect x="571" y="106" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(589 121.4674) scale(0.1007084) translate(-92.91000 -127.34000)"><g xmlns="http://www.w3.org/2000/svg" fill="#F8B500" color="#F8B500">
+<g transform="translate(384 384) scale(3.1300) translate(-100 -89)">
+<path fill-rule="evenodd" d="M92 39 C95 26 91 15 86 7 C102 9 119 21 118 32 C117 39 105 44 96 48 Z" />
+<path fill-rule="evenodd" d="M7 82 C21 59 47 50 81 52 C116 54 157 47 191 28 C181 51 167 63 146 69 C115 78 91 65 62 68 C39 70 21 77 7 82 Z" />
+<path fill-rule="evenodd" d="M47 81 C58 74 70 74 81 76 C72 82 70 95 66 107 C62 120 51 129 35 135 C42 126 39 116 39 106 C39 96 42 88 47 81 Z" />
+<path fill-rule="evenodd" d="M92 83 C108 86 121 84 135 80 C122 92 116 109 110 128 C104 147 93 157 81 169 C88 148 83 137 82 124 C80 108 84 93 92 83 Z" />
+<path fill-rule="evenodd" d="M145 78 C158 75 169 67 178 60 C178 77 173 89 169 102 C165 115 166 120 170 125 C156 122 143 113 143 101 C144 91 150 86 145 78 Z" />
+</g>
+</g>
+</g><text x="590" y="205" font-size="29" font-weight="600" fill="#F5F5F3" >Ichiba</text><text x="591" y="238" font-size="19" font-weight="400" fill="#BCBCB9" >Paid plugin</text><rect x="797" y="106" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(815 121.4921) scale(0.0998898) translate(-95.20000 -128.64001)"><g xmlns="http://www.w3.org/2000/svg" fill="#C3D825" color="#C3D825">
+<g transform="translate(384 384) scale(3.0400) translate(-100 -91)">
+<path fill-rule="evenodd" d="M91 136 C70 125 41 116 19 99 C11 93 6 86 5 79 C18 79 30 70 36 57 C48 65 52 82 62 98 C70 112 80 125 91 136 Z" />
+<path fill-rule="evenodd" d="M96 130 C75 112 60 82 46 62 C42 55 36 51 31 50 C50 49 65 36 72 22 C88 28 90 44 90 62 C89 88 91 111 96 130 Z" />
+<path fill-rule="evenodd" d="M103 126 C97 108 99 80 100 59 C102 37 97 24 91 17 C110 22 131 17 145 7 C150 23 143 39 134 57 C121 84 111 105 103 126 Z" />
+<path fill-rule="evenodd" d="M110 132 C117 113 131 91 142 71 C157 44 161 31 160 20 C168 31 183 37 196 35 C190 50 179 60 165 73 C140 95 124 116 110 132 Z" />
+<path fill-rule="evenodd" d="M108 139 C111 143 111 149 107 154 C99 163 83 164 73 175 C76 161 83 148 94 141 C100 137 104 136 108 139 Z" />
+</g>
+</g>
+</g><text x="816" y="205" font-size="29" font-weight="600" fill="#F5F5F3" >Matsuri</text><text x="817" y="238" font-size="19" font-weight="400" fill="#BCBCB9" >Paid plugin</text><rect x="1023" y="106" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(1041 121.0275) scale(0.1018151) translate(-96.03999 -124.20999)"><g xmlns="http://www.w3.org/2000/svg" fill="#EB6101" color="#EB6101">
+<g transform="translate(384 384) scale(3.1300) translate(-97 -90)">
+<path fill-rule="evenodd" d="M91 34 C98 23 99 14 95 7 C109 9 123 22 122 30 C121 37 109 39 97 41 Z" />
+<path fill-rule="evenodd" d="M5 101 C19 88 30 60 54 49 C81 37 123 46 154 37 C169 33 178 27 187 20 C185 40 171 56 150 60 C122 66 99 59 77 62 C49 65 41 84 24 94 C16 99 10 100 5 101 Z" />
+<path fill-rule="evenodd" d="M43 88 C66 88 90 79 109 69 C132 57 151 61 164 73 C145 73 137 83 132 99 L119 140 C113 159 98 170 79 170 C81 160 74 147 61 135 C70 138 78 141 86 142 C91 142 94 139 96 133 L110 91 C89 103 66 108 43 88 Z" />
+</g>
+</g>
+</g><text x="1042" y="205" font-size="29" font-weight="600" fill="#F5F5F3" >Mamori</text><text x="1043" y="238" font-size="19" font-weight="400" fill="#BCBCB9" >Paid plugin</text><rect x="345" y="275" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(363 289.0000) scale(0.1039301) translate(-111.68999 -121.07999)"><g xmlns="http://www.w3.org/2000/svg" fill="#CBB994" color="#CBB994">
+<g transform="translate(384 384) scale(3.1300) translate(-101 -91)">
+<path fill-rule="evenodd" d="M33 86 C46 74 66 55 83 32 C90 22 94 13 95 7 C104 8 112 13 111 21 C109 32 97 40 86 47 C64 60 50 71 42 85 Z" />
+<path fill-rule="evenodd" d="M113 30 C126 40 140 43 153 46 C168 49 174 56 172 68 L157 74 C160 64 155 60 146 55 C131 48 121 40 113 30 Z" />
+<path fill-rule="evenodd" d="M14 81 C47 89 83 80 119 68 C146 59 169 58 190 60 C178 73 174 88 172 104 C170 119 164 128 147 133 C153 134 159 133 164 131 C159 141 152 146 141 148 C126 151 111 148 95 150 C62 153 37 161 14 173 C25 154 29 135 29 115 C29 100 24 90 14 81 Z M47 125 C64 111 85 101 109 99 C125 97 137 94 152 87 C143 101 128 109 111 112 C86 115 67 118 49 132 C51 127 51 125 47 125 Z" />
+</g>
+</g>
+</g><text x="364" y="374" font-size="29" font-weight="600" fill="#F5F5F3" >Kanban</text><text x="365" y="407" font-size="19" font-weight="400" fill="#BCBCB9" >Free plugin</text><rect x="571" y="275" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(589 289.0000) scale(0.1081948) translate(-139.28000 -132.84001)"><g xmlns="http://www.w3.org/2000/svg" fill="#A0D8EF" color="#A0D8EF">
+<g transform="translate(384 384) scale(3.2200) translate(-96 -90)">
+<path fill-rule="evenodd" d="M20 133 C33 106 26 76 39 56 C49 41 68 37 95 35 C117 33 141 23 155 12 C153 35 141 48 119 54 C99 59 81 54 69 65 C56 78 58 99 46 114 C40 122 30 130 20 133 Z" />
+<path fill-rule="evenodd" d="M56 145 C67 136 80 126 87 116 C92 120 100 124 110 122 C127 117 136 103 143 85 C149 67 152 53 171 40 C170 62 181 80 172 105 C165 126 151 140 126 145 C105 149 83 145 61 155 C54 158 48 164 44 167 Z" />
+</g>
+</g>
+</g><text x="590" y="374" font-size="29" font-weight="600" fill="#F5F5F3" >Mado</text><text x="591" y="407" font-size="19" font-weight="400" fill="#BCBCB9" >Free plugin</text><rect x="797" y="275" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(815 299.9301) scale(0.0959471) translate(-80.20000 -210.51927)"><g xmlns="http://www.w3.org/2000/svg" fill="#68BE8D" color="#68BE8D">
+<g transform="translate(384 384) scale(3.1000) translate(-100 -84)">
+<path fill-rule="evenodd" d="M2 131 C18 122 25 100 41 78 C57 55 80 37 108 30 C130 25 149 30 161 40 C136 37 119 44 98 55 C69 70 56 93 41 110 C29 124 15 131 2 131 Z" />
+<path fill-rule="evenodd" d="M56 111 C77 77 112 51 147 47 C167 45 183 49 197 40 C189 58 172 66 153 67 C116 71 87 92 63 116 Z" />
+<path fill-rule="evenodd" d="M126 79 C135 74 144 72 153 72 C147 88 146 102 151 110 C156 118 170 118 187 111 C179 126 165 135 148 136 C132 137 119 130 114 119 C121 111 129 93 126 79 Z" />
+</g>
+</g>
+</g><text x="816" y="374" font-size="29" font-weight="600" fill="#F5F5F3" >Hashi</text><text x="817" y="407" font-size="19" font-weight="400" fill="#BCBCB9" >Free plugin</text><rect x="1023" y="275" width="209" height="153" rx="12" fill="#0A0B0B" stroke="#2D2F30"/><g aria-hidden="true" transform="translate(1041 289.0000) scale(0.1019330) translate(-165.32001 -116.04002)"><g xmlns="http://www.w3.org/2000/svg" fill="#A59ACA" color="#A59ACA">
+<g transform="translate(384 384) scale(3.0800) translate(-108 -92)">
+<path fill-rule="evenodd" d="M37 160 C49 141 49 119 59 96 C68 76 85 63 106 49 C128 34 140 21 145 5 C150 27 145 45 129 59 C118 69 104 77 93 86 C75 101 66 122 57 138 C49 150 42 156 37 160 Z" />
+<path fill-rule="evenodd" d="M68 66 C56 63 49 52 52 40 C55 30 64 21 64 12 C83 26 86 43 79 55 C75 61 72 64 68 66 Z" />
+<path fill-rule="evenodd" d="M100 89 C115 76 128 73 141 74 C155 75 169 74 180 66 C176 83 161 96 143 98 C127 99 115 94 100 89 Z" />
+<path fill-rule="evenodd" d="M76 112 C89 102 102 101 115 106 C128 112 143 114 155 110 C148 127 132 134 117 131 C102 128 94 116 76 112 Z" />
+<path fill-rule="evenodd" d="M65 130 C79 127 91 134 94 147 C97 158 91 169 84 177 C83 165 77 157 70 150 C64 143 63 138 65 130 Z" />
+</g>
+</g>
+</g><text x="1042" y="374" font-size="29" font-weight="600" fill="#F5F5F3" >Kazari</text><text x="1043" y="407" font-size="19" font-weight="400" fill="#BCBCB9" >Free plugin</text></svg>

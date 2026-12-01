@@ -14,11 +14,11 @@ Esta página responde dos preguntas: si la familia de plugins Kaku funcionará e
 | Proxies | Velocity y BungeeCord; mira [Redes con proxy y Redis](network.md). |
 | Jugadores de Bedrock (Geyser) | Sí. Los menús no tienen objetos de relleno y las etiquetas de rango animadas (en [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html)) pasan a la etiqueta fija. |
 
-Todos los plugins de la familia (Chatalyst, Ichiba, Matsuri, Kanban, Mado, Hashi y Kazari) necesitan Kaku, el core gratuito: descárgalo de la [última versión publicada](https://github.com/Kazuo404/Kaku/releases/latest) y ponlo en `plugins/` junto a ellos. Si falta Kaku, el servidor carga cada plugin igualmente, y el plugin lo dice en la consola con el enlace de descarga y se desactiva. No necesita ningún otro plugin y no usa ProtocolLib. En el primer arranque Paper descarga unas librerías que la familia necesita (los controladores de la base de datos, por ejemplo), así que el servidor necesita internet para esa descarga.
+Todos los plugins de la familia (Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi y Kazari) necesitan Kaku, el core gratuito: descárgalo de la [última versión publicada](https://github.com/Kazuo404/Kaku/releases/latest) y ponlo en `plugins/` junto a ellos. Si falta Kaku, el servidor carga cada plugin igualmente, y el plugin lo dice en la consola con el enlace de descarga y se desactiva. No necesita ningún otro plugin y no usa ProtocolLib. En el primer arranque Paper descarga unas librerías que la familia necesita (los controladores de la base de datos, por ejemplo), así que el servidor necesita internet para esa descarga.
 
 ## Folia
 
-Todos los plugins de la familia están marcados como compatibles con Folia. Estas son las pruebas que lo respaldan para Chatalyst, el plugin de chat, hechas en servidores reales el 2026-10-31 con el jar de la versión publicada:
+Todos los plugins de la familia están marcados como compatibles con Folia. Estas son las pruebas que lo respaldan, hechas en servidores reales el 2026-10-31 con el jar publicado de Chatalyst de antes del reparto, cuando aún era un único plugin todo en uno. Los reportes, muteos, congelar, vanish, expulsiones, baneos, `/invsee`, `/tpto` y `/tphere` iban en ese jar; hoy son de [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori.html), el plugin de moderación del staff:
 
 | Servidor | Qué se probó | Resultado |
 |---|---|---|
@@ -29,7 +29,7 @@ Límites en Folia:
 
 - Folia no admite los teams del scoreboard, así que los [nametags](https://kazuo404.github.io/Chatalyst-source/kanban/es/nametags.html) clásicos de [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html) se quedan apagados. Los nametags fancy funcionan, pero el nombre vanilla se ve detrás.
 - El scoreboard lateral de [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html) necesita PacketEvents en Folia, porque Folia no tiene API de scoreboard.
-- Aún sin probar en Folia: MySQL, Redis, proxies, el bot de Discord, Tebex, la voz por proximidad y las integraciones con otros plugins. La tabla de arriba tampoco cubre Ichiba, Matsuri, Kanban, Mado, Hashi ni Kazari. Comprueba que cada plugin que uses también admita Folia.
+- Aún sin probar en Folia: MySQL, Redis, proxies, el bot de Discord, Tebex, la voz por proximidad y las integraciones con otros plugins. La tabla de arriba tampoco cubre Mamori como plugin aparte, ni Ichiba, Matsuri, Kanban, Mado, Hashi o Kazari. Comprueba que cada plugin que uses también admita Folia.
 
 ## Cómo trata Chatalyst cada mensaje
 

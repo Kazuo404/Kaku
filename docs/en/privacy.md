@@ -1,10 +1,10 @@
 # Privacy
 
-What Chatalyst sends outside your server, who receives it, how long it is kept and how to ask for it to be deleted.
+What the paid plugins of the Kaku family send outside your server, who receives it, how long it is kept and how to ask for it to be deleted.
 
 This page covers the data that reaches the author or BuiltByBit because of your license. It does not cover what your own server stores about your players. That data stays on your server and you decide what to keep. See [Spy & logs](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/spying.html) and [Storage & database](storage.md).
 
-The licence check and the update check described below belong to Chatalyst, the paid plugin. Kaku, Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari have neither and send nothing to the author. The optional connections to other services are listed [further down](#connections-made-by-optional-features).
+The license check described below belongs to the paid plugins: Chatalyst, Ichiba, Matsuri and Mamori. Each one has its own license and reads its own `License.Key` in its `config.yml` (`plugins/Chatalyst/config.yml`, `plugins/Ichiba/config.yml`, `plugins/Matsuri/config.yml` or `plugins/Mamori/config.yml`). The update check is only in Chatalyst. Kaku, Kanban, Kazari, Mado and Hashi are free, have neither and send nothing to the author. See [License & activation](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/license.html). The optional connections to other services are listed [further down](#connections-made-by-optional-features).
 
 ## Who is responsible
 
@@ -14,14 +14,14 @@ Chatalyst and the rest of the Kaku family are made by DevKazuo. For any privacy 
 
 Nothing is sent to the author. Your server contacts only BuiltByBit:
 
-- **License check:** once at startup, with the resource id and your BuiltByBit member id.
-- **Update check:** at startup, if `Updates.Check` is `true`. It asks BuiltByBit for the latest version, or your own address if you set `Updates.Url`. Set `Updates.Check` to `false` in `plugins/Chatalyst/config.yml` to turn it off.
+- **License check:** once at startup, with the resource id and your BuiltByBit member id. Each paid plugin checks its own resource.
+- **Update check (Chatalyst only):** at startup, if `Updates.Check` is `true`. It asks BuiltByBit for the latest version, or your own address if you set `Updates.Url`. Set `Updates.Check` to `false` in `plugins/Chatalyst/config.yml` to turn it off.
 
-BuiltByBit handles these requests under its own privacy policy. Chatalyst keeps the last signed answer on your server so it can start during a BuiltByBit outage.
+BuiltByBit handles these requests under its own privacy policy. Each paid plugin keeps the last signed answer on your server so it can start during a BuiltByBit outage.
 
 ## Keys issued by the author
 
-If you use a key from the author, the plugin contacts the author's license service on startup, every 6 hours and once a day. This service runs on Cloudflare and posts notices to a private Discord channel.
+If you use a key from the author in a paid plugin, that plugin contacts the author's license service on startup, every 6 hours and once a day. This service runs on Cloudflare and posts notices to a private Discord channel.
 
 | Data | Why |
 |---|---|
@@ -60,7 +60,7 @@ Some features that ship off contact other services once you turn them on. This a
 
 ## Modified jars
 
-If the integrity check fails, Chatalyst tries once to notify the license service before refusing to start. The notice carries whatever `License.Key` holds, plus the same server details listed above. It is kept only when that key is valid. Without a valid key it is discarded.
+If the integrity check of a paid plugin fails, the plugin tries once to notify the license service before refusing to start. The notice carries whatever its `License.Key` holds, plus the same server details listed above. It is kept only when that key is valid. Without a valid key it is discarded.
 
 ## Your options
 

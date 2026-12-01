@@ -89,7 +89,7 @@ El mensaje de comando desconocido (`Unknown_Command` en `chat.yml`) también sal
 
 ## Comandos bilingües
 
-Muchos comandos responden a un nombre en inglés y otro en español: `/anonymous` y `/anonimo`, `/ah` y `/subastas`, `/support` y `/soporte`, `/freeze` y `/congelar`. Consulta [todos los comandos](commands.md) para ver la lista completa de alias.
+Muchos comandos responden a un nombre en inglés y otro en español: `/anonymous` y `/anonimo`, `/ah` y `/subastas`, `/support` y `/soporte`, `/freeze` y `/congelar`. Consulta [todos los comandos](https://kazuo404.github.io/Chatalyst-source/kaku/es/commands.html) para ver la lista completa de alias.
 
 ## Límites
 

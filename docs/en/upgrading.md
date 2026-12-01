@@ -187,7 +187,7 @@ The details are in [Web panel](https://kazuo404.github.io/Chatalyst-source/mado/
 The Discord bot is now the **Hashi** plugin (see [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html)). Hashi needs Kaku and does not need Chatalyst: with Chatalyst installed the bot also shows your chat channels, sanctions and reports. If you used the bot and update Chatalyst without adding Hashi, the bot is gone: put `Hashi-<version>.jar` in `plugins/`.
 
 - **Settings:** they are in the `Discord` section of `plugins/Hashi/config.yml`, no longer in `integrations.yml` of Chatalyst. Reload with `/hashi reload`, not `/cht reload`.
-- **The first start brings your work over, once.** Hashi copies the `Discord` section (the bot token included) from `plugins/Chatalyst/integrations.yml` (or from an old `config.yml` or `moved-out.yml`), the Discord texts you changed in `plugins/Chatalyst/lang/` and, if you had one, the license-issuer file. Nothing is removed from `plugins/Chatalyst/`. If something cannot be read, Hashi tries again on the next start (marks in [the import marks](#the-import-marks)).
+- **The first start brings your work over, once.** Hashi copies the `Discord` section (the bot token included) from `plugins/Chatalyst/integrations.yml` (or from an old `config.yml` or `moved-out.yml`) and the Discord texts you changed in `plugins/Chatalyst/lang/`. Nothing is removed from `plugins/Chatalyst/`. If something cannot be read, Hashi tries again on the next start (marks in [the import marks](#the-import-marks)).
 - **Permissions:** the new names are `hashi.command.discord`, `hashi.discord.exempt` and `hashi.discord.mention`; the old `chatalyst.command.discord`, `chatalyst.discord.exempt` and `chatalyst.discord.mention` still work as aliases. Hashi adds `hashi.admin` for `/hashi status`, `/hashi doctor` and `/hashi reload`.
 - **Test the connection** with `/hashi doctor`. `/chatalyst doctor discord` is a shortcut for it.
 
@@ -237,7 +237,7 @@ Left over from before the family split and ignored by Chatalyst (each plugin cop
 
 It covers two kinds of leftovers: **a section that moved, inside a file that stays** (such as `Market` in `economy.yml` or `Rank_Catalog` in `integrations.yml`), and **a whole file that is no longer read** (such as `gifts.yml`). An empty section from the factory file, like the `Rank_Catalog: {}` that Chatalyst 1.0.0 shipped, is not listed: there is nothing of yours to move. Make the changes in the new files.
 
-You can delete those sections and files once the other plugin has imported them. See [Common problems](troubleshooting.md#i-changed-market-or-rankcatalog-in-pluginschatalyst-and-nothing-happens).
+You can delete those sections and files once the other plugin has imported them. See [Common problems](troubleshooting.md#i-changed-market-or-rank_catalog-in-pluginschatalyst-and-nothing-happens).
 
 ### The import marks
 

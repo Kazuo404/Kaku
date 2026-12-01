@@ -2,7 +2,10 @@
 
 For plugin developers - the Chatalyst service, the titles and achievements API, its events and the PlaceholderAPI values.
 
-This page is for developers who want to connect their own plugin to Chatalyst. Server owners do not need it.
+This page is for developers who want to connect their own plugin to the family. Server owners do not need it.
+
+> [!NOTE]
+> The API is split between two plugins. **Kaku**, the free core, holds the titles and achievements API: `TitlesApi` and the `Title*Event` classes, in the package `dev.kaku.core.api` of `Kaku-<version>.jar` (implemented by [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html)). **Chatalyst**, the chat plugin, holds everything else on this page: `ChatalystApi`, `ChatalystParties` and the chat events, in the package `dev.kaku.chatalyst.api` of `Chatalyst-API-<version>.jar`. If you only use titles, you can compile against Kaku alone and get `TitlesApi` from Bukkit's `ServicesManager`, without depending on Chatalyst.
 
 Chatalyst offers a versioned service, a separate compile-time API jar, events that fire after data is saved, and PlaceholderAPI values.
 
@@ -131,7 +134,7 @@ Channels:
 
 | Method | Answers |
 |---|---|
-| `isMuted(UUID)` | The player cannot chat, by a Chatalyst mute or another mute plugin. |
+| `isMuted(UUID)` | The player cannot chat, by a [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html) mute or another mute plugin (`External_Mutes` in `integrations.yml`). |
 | `isChatLocked()` | Chat is locked with `/chatlock`. |
 | `channelExists(String)` | That channel is loaded. |
 
@@ -141,7 +144,7 @@ All of these can be cancelled.
 
 | Event | When |
 |---|---|
-| `PlayerMuteEvent` | Before Chatalyst mutes a player. `getUntil()` is `-1` for a permanent mute. |
+| `PlayerMuteEvent` | Before [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html) mutes a player. Chatalyst fires it, so it needs both plugins installed. `getUntil()` is `-1` for a permanent mute. |
 | `PlayerMentionEvent` | Before a mentioned player is notified. Cancelling skips the sound. |
 | `PrivateMessageEvent` | Before a private message is delivered. |
 

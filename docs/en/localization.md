@@ -89,7 +89,7 @@ The unknown-command message (`Unknown_Command` in `chat.yml`) is also taken from
 
 ## Bilingual commands
 
-Many commands answer to both an English and a Spanish name: `/anonymous` and `/anonimo`, `/ah` and `/subastas`, `/support` and `/soporte`, `/freeze` and `/congelar`. See [all commands](commands.md) for the full list of aliases.
+Many commands answer to both an English and a Spanish name: `/anonymous` and `/anonimo`, `/ah` and `/subastas`, `/support` and `/soporte`, `/freeze` and `/congelar`. See [all commands](https://kazuo404.github.io/Chatalyst-source/kaku/en/commands.html) for the full list of aliases.
 
 ## Limits
 

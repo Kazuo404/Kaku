@@ -14,21 +14,21 @@ Chatalyst corre sobre Kaku, el core gratuito. Cuando falta Kaku, el servidor car
  Kaku is not installed.
 
  Chatalyst needs Kaku, the free core the whole family runs on.
- Download the latest Kaku.jar: https://kazuo404.github.io/Chatalyst-source/en/install.html
+ Download the latest Kaku jar (Kaku-<version>.jar): https://kazuo404.github.io/Chatalyst-source/en/install.html
  Put it in your plugins folder, next to Chatalyst, and restart the server.
 ==============================================================
 ```
 
-Descarga `Kaku.jar` de la [última versión publicada](https://github.com/Kazuo404/Kaku/releases/latest), ponlo en `plugins/` junto a Chatalyst y reinicia.
+Descarga `Kaku-<versión>.jar` de la [última versión publicada](https://github.com/Kazuo404/Kaku/releases/latest), ponlo en `plugins/` junto a Chatalyst y reinicia.
 
 - Si la segunda línea dice `Kaku is installed but did not start: see its own lines above.`, Kaku está pero ha fallado: lee las líneas del propio Kaku más arriba en la consola (mira [Kaku no arranca](#kaku-no-arranca)).
 - Si la segunda línea dice `The installed Kaku is from an older download than this plugin.`, o las líneas del propio Kaku dicen que un plugin `is from an older download than this Kaku and will not start with it`, actualiza el jar que nombre: todos los jars de la familia se actualizan a la vez.
-- [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/es/ichiba.html), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/es/matsuri.html), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/es/mado.html), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html) y [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/es/kazari.html) escriben el mismo aviso con su nombre cuando se instalan sin Kaku.
+- [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori.html), [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/es/ichiba.html), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/es/matsuri.html), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/es/mado.html), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html) y [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/es/kazari.html) escriben el mismo aviso con su nombre cuando se instalan sin Kaku.
 - Mientras un plugin de la familia está apagado por esto, ninguno de sus comandos queda registrado: al escribirlos responden como un comando desconocido. Vuelven en cuanto instalas Kaku y reinicias el servidor.
 
 ## Kaku no arranca
 
-Kaku es el dueño del [almacenamiento](storage.md) que usa toda la familia. Si no puede abrirlo, escribe este bloque en la consola (en inglés) y se desactiva, y **tampoco arranca ningún otro plugin de la familia** (Chatalyst, Ichiba, Matsuri, Kanban, Mado, Hashi, Kazari):
+Kaku es el dueño del [almacenamiento](storage.md) que usa toda la familia. Si no puede abrirlo, escribe este bloque en la consola (en inglés) y se desactiva, y **tampoco arranca ningún otro plugin de la familia** (Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi, Kazari):
 
 ```text
 Kaku did NOT start.
@@ -57,7 +57,7 @@ Mientras está apagado, sus comandos no existen. Si es Ichiba, tus compras de Te
 
 ## Un módulo no arrancó pero el plugin sí
 
-En Ichiba y Matsuri, un módulo que falla al arrancar se apaga solo y los demás siguen. La consola dice `Module '<nombre>' failed to start and was switched off (<motivo>)`, `/kaku status` lo lista bajo el plugin como `! <módulo> did not start: <motivo>`, y sus comandos desaparecen de `/kaku help`. Arregla el motivo (normalmente su archivo) y reinicia: un módulo que falló se intenta de nuevo en el siguiente arranque. Mira los [módulos aislados](family.md#modulos-aislados).
+En Ichiba y Matsuri, un módulo que falla al arrancar se apaga solo y los demás siguen. La consola dice `Module '<nombre>' failed to start and was switched off (<motivo>)`, `/kaku status` lo lista bajo el plugin como `! <módulo> did not start: <motivo>`, y sus comandos desaparecen de `/kaku help`. Arregla el motivo (normalmente su archivo) y reinicia: un módulo que falló se intenta de nuevo en el siguiente arranque. Mira los [módulos aislados](family.md#módulos-aislados).
 
 ## No sé qué está mal
 

@@ -14,21 +14,21 @@ Chatalyst runs on Kaku, the free core. When Kaku is missing, the server still lo
  Kaku is not installed.
 
  Chatalyst needs Kaku, the free core the whole family runs on.
- Download the latest Kaku.jar: https://kazuo404.github.io/Chatalyst-source/en/install.html
+ Download the latest Kaku jar (Kaku-<version>.jar): https://kazuo404.github.io/Chatalyst-source/en/install.html
  Put it in your plugins folder, next to Chatalyst, and restart the server.
 ==============================================================
 ```
 
-Download `Kaku.jar` from the [latest release](https://github.com/Kazuo404/Kaku/releases/latest), put it in `plugins/` next to Chatalyst and restart.
+Download `Kaku-<version>.jar` from the [latest release](https://github.com/Kazuo404/Kaku/releases/latest), put it in `plugins/` next to Chatalyst and restart.
 
 - If the second line says `Kaku is installed but did not start: see its own lines above.`, Kaku is there but failed: read Kaku's own lines higher up in the console (see [Kaku did NOT start](#kaku-did-not-start)).
 - If the second line says `The installed Kaku is from an older download than this plugin.`, or Kaku's own lines say a plugin `is from an older download than this Kaku and will not start with it`, update the jar it names: every jar of the family is updated together.
-- [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri.html), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado.html), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html) and [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/en/kazari.html) write the same notice with their own name when they are installed without Kaku.
+- [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html), [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri.html), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado.html), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html) and [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/en/kazari.html) write the same notice with their own name when they are installed without Kaku.
 - While a plugin of the family is off because of this, none of its commands are registered: typing them answers as an unknown command. They come back once Kaku is installed and the server restarts.
 
 ## Kaku did NOT start
 
-Kaku owns the [storage](storage.md) the whole family uses. If it cannot open it, Kaku writes this block to the console and turns itself off, and **no other plugin of the family starts either** (Chatalyst, Ichiba, Matsuri, Kanban, Mado, Hashi, Kazari):
+Kaku owns the [storage](storage.md) the whole family uses. If it cannot open it, Kaku writes this block to the console and turns itself off, and **no other plugin of the family starts either** (Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi, Kazari):
 
 ```text
 Kaku did NOT start.
