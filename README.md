@@ -1,6 +1,6 @@
 <!-- kaku:header -->
 <p align="center">
-  <a href="https://kazuo404.github.io/Chatalyst-source/en/index.html"><img src=".github/assets/banner.svg" alt="Kaku — The free core every plugin of the family runs on" width="100%"></a>
+  <a href="https://kazuo404.github.io/Chatalyst-source/"><img src=".github/assets/banner.svg" alt="Kaku — The free core every plugin of the family runs on" width="100%"></a>
 </p>
 
 <p align="center">
@@ -8,7 +8,7 @@
   <img src="https://img.shields.io/badge/Java-21-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Java: 21">
   <img src="https://img.shields.io/badge/Kaku-core-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Kaku: core">
   <img src="https://img.shields.io/badge/License-free%20core-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="License: free core">
-  <a href="https://kazuo404.github.io/Chatalyst-source/en/index.html"><img src="https://img.shields.io/badge/Docs-English%20%7C%20Espa%C3%B1ol-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Docs: English | Español"></a>
+  <a href="https://kazuo404.github.io/Chatalyst-source/"><img src="https://img.shields.io/badge/Docs-English%20%7C%20Espa%C3%B1ol-F5F5F5?style=flat-square&labelColor=0A0A0A" alt="Docs: English | Español"></a>
 </p>
 <!-- /kaku:header -->
 
@@ -94,5 +94,5 @@ de compilación ni tests. Mira [LICENSE](LICENSE).
   <img src=".github/assets/family.svg" alt="The Kaku family: Kaku, the free core; Chatalyst, Ichiba, Matsuri and Mamori (paid); Kanban, Mado, Hashi and Kazari (free)" width="100%">
 </p>
 
-<p align="center"><a href="https://kazuo404.github.io/Chatalyst-source/en/index.html">Documentation of the whole family</a> · <a href="https://discord.gg/uWTNeBmMT3">Support on Discord</a></p>
+<p align="center"><a href="https://kazuo404.github.io/Chatalyst-source/">Documentation of the whole family</a> · <a href="https://discord.gg/uWTNeBmMT3">Support on Discord</a></p>
 <!-- /kaku:family -->
