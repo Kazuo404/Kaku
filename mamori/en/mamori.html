@@ -214,7 +214,7 @@
 <div class="callout callout-note"><p class="callout-title">Note</p><p>These permissions were born inside Chatalyst. Their old names (<code>chatalyst.command.ban</code>, <code>chatalyst.staff.*</code>, <code>chatalyst.report.manage</code>...) still work: each grants its <code>mamori.*</code> node, and so do the old wildcards (<code>chatalyst.*</code>, <code>chatalyst.command.*</code>, <code>chatalyst.bypass.*</code>...). You do not have to change anything in LuckPerms. The old names are never given by default, so a plugin or a check that asks for them by name should ask for the <code>mamori.*</code> node instead.</p>
 </div>
 <h2 id="records-and-detection"><a class="anchor" href="#records-and-detection" aria-hidden="true">#</a>Records and detection</h2>
-<p>Each of these ships off and has its own <code>Enabled</code> switch. They work with or without the staff suite.</p>
+<p>The detectors (staff security, staff item audit, item watch, autoclick, the x-ray <code>Detector</code> and anti-exploit) ship off, each with its own <code>Enabled</code> switch, and work with or without the staff suite. The container and combat logs ship on (<code>Spy.Containers.Enabled</code> and <code>Spy.Combat.Enabled</code> are <code>true</code>) but only write when Chatalyst is installed. X-ray vision (<code>Xray.Vision.Enabled</code>) also ships on, but it comes only with the staff suite.</p>
 <div class="table-wrap"><table>
 <thead>
 <tr>
