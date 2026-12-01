@@ -77,7 +77,7 @@ Un cliente en español (cualquier variante) ve la versión `_es`; el resto ve la
 
 ## Los mensajes propios de Minecraft
 
-Con [PacketEvents](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/integrations.html#packetevents) instalado y `PacketEvents.Enabled: true` en `integrations.yml` (viene en `false`), Chatalyst da estilo a las respuestas grises de Minecraft (`/tp`, `/give`, `/gamemode`, `/time`…) en el idioma de cada cliente. Las plantillas están en la sección `vanilla:` de cada archivo de idioma. Deja una plantilla en `""` para mantener el texto original de Minecraft en ese mensaje. Para no tocar mensajes concretos, pon sus claves en `chat.yml`:
+Con [PacketEvents](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/integrations#packetevents) instalado y `PacketEvents.Enabled: true` en `integrations.yml` (viene en `false`), Chatalyst da estilo a las respuestas grises de Minecraft (`/tp`, `/give`, `/gamemode`, `/time`…) en el idioma de cada cliente. Las plantillas están en la sección `vanilla:` de cada archivo de idioma. Deja una plantilla en `""` para mantener el texto original de Minecraft en ese mensaje. Para no tocar mensajes concretos, pon sus claves en `chat.yml`:
 
 ```yaml
 Vanilla_Messages:
@@ -89,7 +89,7 @@ El mensaje de comando desconocido (`Unknown_Command` en `chat.yml`) también sal
 
 ## Comandos bilingües
 
-Muchos comandos responden a un nombre en inglés y otro en español: `/anonymous` y `/anonimo`, `/ah` y `/subastas`, `/support` y `/soporte`, `/freeze` y `/congelar`. Consulta [todos los comandos](https://kazuo404.github.io/Chatalyst-source/kaku/es/commands.html) para ver la lista completa de alias.
+Muchos comandos responden a un nombre en inglés y otro en español: `/anonymous` y `/anonimo`, `/ah` y `/subastas`, `/support` y `/soporte`, `/freeze` y `/congelar`. Consulta [todos los comandos](https://kazuo404.github.io/Chatalyst-source/kaku/es/commands) para ver la lista completa de alias.
 
 ## Límites
 

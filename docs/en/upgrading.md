@@ -38,16 +38,16 @@ Chatalyst 2.0.0 removes three features:
 
 Your files stay on disk: `books.yml`, `chestlocks.yml` and the `Translation` section of `integrations.yml` are not deleted or changed, and Chatalyst no longer reads them. The first time it starts, the console says which of them it found. You can delete them whenever you want.
 
-- **Check your own commands.** A [custom command](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/custom-commands.html), a [newcomer](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/newcomers.html) command or a rule action that runs `book ...` stops working. Remove it or replace it.
-- **[Custom commands](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/custom-commands.html) stay.** Nothing changes in them.
+- **Check your own commands.** A [custom command](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/custom-commands), a [newcomer](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/newcomers) command or a rule action that runs `book ...` stops working. Remove it or replace it.
+- **[Custom commands](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/custom-commands) stay.** Nothing changes in them.
 - **Your language files are kept as they are**, so a menu description of an older install may still mention books or translation.
 
 ## Updating to 1.0.1
 
 - **New colors on new installs only.** The shipped messages now use white, grey and the standard Minecraft colors. Your server keeps its files as they are. To take the new look for one file, rename it (for example `formats/chat.yml` to `chat.yml.old`) and restart: a fresh copy is created. Copy your own changes back from the old one.
-- **Update every server of a network.** [Private messages across servers](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/private-messages.html#across-servers) are new, so all of them need this version.
+- **Update every server of a network.** [Private messages across servers](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/private-messages#across-servers) are new, so all of them need this version.
 - **Muted players** can no longer talk through `/sc`, `/channel send` or `/minecraft:me`.
-- **New:** the [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel.html) (off until you turn it on), `/giveall` for [giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways.html) to everyone (giveaways are now in Matsuri, see below), and tickets that can be passed to a higher rank, see [Reports](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports.html).
+- **New:** the [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) (off until you turn it on), `/giveall` for [giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways) to everyone (giveaways are now in Matsuri, see below), and tickets that can be passed to a higher rank, see [Reports](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports).
 
 ## The family now works together
 
@@ -85,14 +85,14 @@ Some features that used to be part of Chatalyst now live in their own plugin of 
 
 | Feature | Now in | Its folder |
 |---|---|---|
-| [Auction house and trade](https://kazuo404.github.io/Chatalyst-source/ichiba/en/market.html) (`/ah`, `/trade`), [balance top](https://kazuo404.github.io/Chatalyst-source/ichiba/en/economy.html), [gift boxes](https://kazuo404.github.io/Chatalyst-source/ichiba/en/gifts.html), [perk rentals](https://kazuo404.github.io/Chatalyst-source/ichiba/en/rentals.html) | [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html) | `plugins/Ichiba/` |
-| The [item store and Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store.html) (paid ranks, `/ranks`, purchase celebrations) | [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html) | `plugins/Ichiba/` (`store.yml`, `tebex.yml`) |
-| The [rank catalog](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store.html#the-rank-catalog) (`Rank_Catalog`) | Kaku | `plugins/Kaku/ranks.yml` |
-| [Chat quiz](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri.html#chat-quiz), [giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways.html) (`/giveaway`, `/giveall`, `/streamgiveaway`), [scheduled events](https://kazuo404.github.io/Chatalyst-source/matsuri/en/events.html) | [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri.html) | `plugins/Matsuri/` |
-| [Tab list, nametags](https://kazuo404.github.io/Chatalyst-source/kanban/en/nametags.html), [tags, titles & animated rank effects](https://kazuo404.github.io/Chatalyst-source/kanban/en/tags.html) (`/tag`, `/tagcontador`), [floating signs and colored signs](https://kazuo404.github.io/Chatalyst-source/kanban/en/signs.html) (`/cartel`) | [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html) | `plugins/Kanban/` (`nametag.yml`, `tags.yml`, `tagfx.yml`, `holograms.yml`, `signs.yml`, `data/`, `images/`) |
-| The [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel.html) (`Panel` in `config.yml`, the activity log and the textures) | [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado.html) | `plugins/Mado/` |
-| The [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html) (the `Discord` section, with the bot token) | Hashi | `plugins/Hashi/config.yml` |
-| Staff moderation: [mutes, bans and warning points](https://kazuo404.github.io/Chatalyst-source/mamori/en/punishments.html), the [staff suite](https://kazuo404.github.io/Chatalyst-source/mamori/en/staff-suite.html) (`/staff`, freeze, vanish...), [reports and tickets](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports.html), the detection (x-ray, autoclick, item watch, anti-exploit, staff item audit), the container and combat logs and staff security | [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html) | `plugins/Mamori/` (`staff.yml`, `detection.yml`, `reports.yml`) |
+| [Auction house and trade](https://kazuo404.github.io/Chatalyst-source/ichiba/en/market) (`/ah`, `/trade`), [balance top](https://kazuo404.github.io/Chatalyst-source/ichiba/en/economy), [gift boxes](https://kazuo404.github.io/Chatalyst-source/ichiba/en/gifts), [perk rentals](https://kazuo404.github.io/Chatalyst-source/ichiba/en/rentals) | [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba) | `plugins/Ichiba/` |
+| The [item store and Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store) (paid ranks, `/ranks`, purchase celebrations) | [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba) | `plugins/Ichiba/` (`store.yml`, `tebex.yml`) |
+| The [rank catalog](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store#the-rank-catalog) (`Rank_Catalog`) | Kaku | `plugins/Kaku/ranks.yml` |
+| [Chat quiz](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri#chat-quiz), [giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways) (`/giveaway`, `/giveall`, `/streamgiveaway`), [scheduled events](https://kazuo404.github.io/Chatalyst-source/matsuri/en/events) | [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri) | `plugins/Matsuri/` |
+| [Tab list, nametags](https://kazuo404.github.io/Chatalyst-source/kanban/en/nametags), [tags, titles & animated rank effects](https://kazuo404.github.io/Chatalyst-source/kanban/en/tags) (`/tag`, `/tagcontador`), [floating signs and colored signs](https://kazuo404.github.io/Chatalyst-source/kanban/en/signs) (`/cartel`) | [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban) | `plugins/Kanban/` (`nametag.yml`, `tags.yml`, `tagfx.yml`, `holograms.yml`, `signs.yml`, `data/`, `images/`) |
+| The [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) (`Panel` in `config.yml`, the activity log and the textures) | [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado) | `plugins/Mado/` |
+| The [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot) (the `Discord` section, with the bot token) | Hashi | `plugins/Hashi/config.yml` |
+| Staff moderation: [mutes, bans and warning points](https://kazuo404.github.io/Chatalyst-source/mamori/en/punishments), the [staff suite](https://kazuo404.github.io/Chatalyst-source/mamori/en/staff-suite) (`/staff`, freeze, vanish...), [reports and tickets](https://kazuo404.github.io/Chatalyst-source/mamori/en/reports), the detection (x-ray, autoclick, item watch, anti-exploit, staff item audit), the container and combat logs and staff security | [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori) | `plugins/Mamori/` (`staff.yml`, `detection.yml`, `reports.yml`) |
 
 To keep using them, add `Ichiba-<version>.jar`, `Matsuri-<version>.jar`, `Kanban-<version>.jar`, `Mado-<version>.jar`, `Hashi-<version>.jar` and/or `Mamori-<version>.jar` to `plugins/` next to Kaku and Chatalyst. Chatalyst no longer runs these features and `/chatalyst reload` no longer reloads them. Use `/ichiba reload`, `/matsuri reload`, `/kanban reload`, `/mado reload`, `/hashi reload` and `/mamori reload` instead.
 
@@ -108,11 +108,11 @@ The giveaways (`/giveaway`), the prize for everyone (`/giveall`) and the streame
 - **Rank and store prizes** still come out of the store, which is now Ichiba's, when Ichiba is installed. Without Ichiba, a rank prize is given directly in LuckPerms with the name of the group.
 - **What was saved stays where it was.** Prizes in play, the history and the streamer deposits live in the common storage of Kaku. Nothing is moved.
 
-The details are in [Giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways.html) and [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri.html#coming-from-an-older-chatalyst).
+The details are in [Giveaways](https://kazuo404.github.io/Chatalyst-source/matsuri/en/giveaways) and [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/en/matsuri#coming-from-an-older-chatalyst).
 
 ### The auction house and trade now belong to Ichiba
 
-`/ah` (auction house, also `/auctionhouse`, `/subastas`, `/subasta`) and `/trade` (direct trade, also `/intercambio`, `/intercambiar`) are now part of [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html). Ichiba needs Kaku and does not need Chatalyst. If you used them, add `Ichiba-<version>.jar` next to Kaku. Then:
+`/ah` (auction house, also `/auctionhouse`, `/subastas`, `/subasta`) and `/trade` (direct trade, also `/intercambio`, `/intercambiar`) are now part of [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba). Ichiba needs Kaku and does not need Chatalyst. If you used them, add `Ichiba-<version>.jar` next to Kaku. Then:
 
 - **Settings:** the `Market` and `Trade` sections are in `plugins/Ichiba/market.yml` (both off by default). After editing, run `/ichiba reload`. `/chatalyst reload` no longer reloads the market.
 - **What stays in Chatalyst:** `Trade_Plugins`, the announcement in chat of the markets of *other* plugins (AuctionHouse, QuickShop...), stays in `plugins/Chatalyst/economy.yml`.
@@ -126,7 +126,7 @@ Imported your auction house and trade settings from plugins/Chatalyst into plugi
 - **What was saved stays where it was.** Open listings, the stash (`/ah claim`) and the history live in the common storage of Kaku. Nothing is moved.
 - **Without Chatalyst** `/ah` and `/trade` work: the announcements go to all players and there are no Discord cards. With Chatalyst, they go to its `trade` and `auction` channels, and with Hashi the sales reach Discord.
 
-The details are in [Market & trading](https://kazuo404.github.io/Chatalyst-source/ichiba/en/market.html) and [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html#coming-from-an-older-chatalyst).
+The details are in [Market & trading](https://kazuo404.github.io/Chatalyst-source/ichiba/en/market) and [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba#coming-from-an-older-chatalyst).
 
 ### The rank catalog now belongs to Kaku
 
@@ -143,11 +143,11 @@ Imported the rank catalog (2 rank(s)) from plugins/Chatalyst/integrations.yml in
 - **If the Chatalyst file cannot be read**, Kaku starts with no catalog, says so as SEVERE in the console, and tries again on every start and on `/kaku reload`. While the catalog is empty Tebex rejects the deliveries, which is why it warns you. Fix the file and run `/kaku reload`.
 - **The purchase celebration editor** (`/ichiba tebex gui`) saves what belongs to each rank in `plugins/Kaku/ranks.yml`. The global design is saved in `Tebex.Presentation` of `plugins/Ichiba/tebex.yml`.
 
-The details are in [Store, ranks & Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store.html#the-rank-catalog) and [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html#rank-sync).
+The details are in [Store, ranks & Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store#the-rank-catalog) and [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot#rank-sync).
 
 ### The store and Tebex now belong to Ichiba
 
-The one-time item store (`Store`, `Store_Catalog`, `Store_Sections`), Tebex (paid ranks, the `/ranks` storefront and the purchase celebrations) and their commands `/store` and `/ranks` are now part of [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html). Ichiba needs Kaku and does not need Chatalyst. If you sell with them, add `Ichiba-<version>.jar` next to Kaku. Then:
+The one-time item store (`Store`, `Store_Catalog`, `Store_Sections`), Tebex (paid ranks, the `/ranks` storefront and the purchase celebrations) and their commands `/store` and `/ranks` are now part of [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba). Ichiba needs Kaku and does not need Chatalyst. If you sell with them, add `Ichiba-<version>.jar` next to Kaku. Then:
 
 - **Settings:** the item store is in `plugins/Ichiba/store.yml` and Tebex in `plugins/Ichiba/tebex.yml`, both off by default. After editing, run `/ichiba reload`. `/chatalyst reload` no longer reloads them. The rank catalog stays in `plugins/Kaku/ranks.yml`.
 - **The first start brings your work over, once.** Ichiba copies `store.yml` from `plugins/Chatalyst/` as it is, with your comments; the `Tebex` section of `integrations.yml` (or of an old `config.yml` or `moved-out.yml`) into `tebex.yml`; and the store texts you changed in `plugins/Chatalyst/lang/`. It leaves `plugins/Ichiba/.imported-store-from-chatalyst` (and `.chatalyst-store-import-pending` while a part is still to be retried). The console says:
@@ -158,16 +158,16 @@ Imported your store and Tebex settings from plugins/Chatalyst into plugins/Ichib
 
 - **If a file cannot be read** (a YAML error in `store.yml`, for example), the console says the catalog you had is **not** active, Ichiba does not replace it with the factory one and tries again on the next start. Fix the file in `plugins/Chatalyst/` and restart.
 - **Your Tebex commands keep working.** `chatalyst store give ...` and `chatalyst tebex grant ...` are still valid in your Tebex panel: with Chatalyst, its bridge answers them; without it, Ichiba does (`Chatalyst is not installed: /chatalyst store|tebex ... is answered by Ichiba, so the commands in your Tebex panel keep working.`). New packages should use `ichiba store give ...` and `ichiba tebex grant ...`.
-- **A purchase that arrives while the store is not running is saved, never lost.** See [Store, ranks & Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store.html#a-purchase-that-arrives-when-no-store-is-running).
+- **A purchase that arrives while the store is not running is saved, never lost.** See [Store, ranks & Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store#a-purchase-that-arrives-when-no-store-is-running).
 - **Permissions:** the new names are `ichiba.command.ranks`, `ichiba.command.store`, `ichiba.admin.store`, `ichiba.admin.tebex`, `ichiba.admin.tebex.presentation` and `ichiba.sign.shop`. The old `chatalyst.*` names (`chatalyst.command.ranks`, `chatalyst.command.store`, `chatalyst.admin.store`, `chatalyst.admin.tebex`, `chatalyst.admin.tebex.presentation`, `chatalyst.sign.shop`) still work as aliases, so your LuckPerms setup keeps working.
 - **What was saved stays where it was.** The Tebex entitlements, the pending deliveries and the history live in the common storage of Kaku. Nothing is moved. A shop sign placed before still works.
 - **The Discord side is Hashi's:** the Discord account link, the rank sync with Discord, the reward for linking (`Discord.Linking.Reward.Product`) and for boosting (`Discord.Boost.Product`), and the mandatory-link gate for buyers are set in `plugins/Hashi/config.yml`. The two rewards name a product of Ichiba's store by its id: without Ichiba there is no store and the reward waits.
 
-The details are in [Store, ranks & Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store.html#coming-from-an-older-chatalyst) and [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba.html#the-store-and-tebex).
+The details are in [Store, ranks & Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/en/store#coming-from-an-older-chatalyst) and [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/en/ichiba#the-store-and-tebex).
 
 ### The web panel now belongs to Mado
 
-The web panel is now the **[Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado.html)** plugin. Mado needs Kaku and does not need Chatalyst, but the sanctions and reports it shows come from [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html) and the chat from Chatalyst, so keep them. If you used the panel and update Chatalyst without adding Mado, the panel is gone: `/chatalyst panel` answers that there is no web panel on the server until you put `Mado-<version>.jar` in `plugins/`.
+The web panel is now the **[Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado)** plugin. Mado needs Kaku and does not need Chatalyst, but the sanctions and reports it shows come from [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori) and the chat from Chatalyst, so keep them. If you used the panel and update Chatalyst without adding Mado, the panel is gone: `/chatalyst panel` answers that there is no web panel on the server until you put `Mado-<version>.jar` in `plugins/`.
 
 - **Settings:** they are in `plugins/Mado/config.yml`, no longer in the `Panel` section of `plugins/Chatalyst/config.yml`. Reload with `/mado reload`, not `/cht reload`.
 - **The first start brings your work over, once.** Mado copies the `Panel` section (with the service token and the Discord secret), your language setting, the activity log (`panel-audit.log`), the textures you had downloaded (`panel-textures/`) and the panel texts you changed in `plugins/Chatalyst/lang/`. Nothing is removed from `plugins/Chatalyst/`. The console says:
@@ -180,11 +180,11 @@ Imported what you had set up for the web panel in plugins/Chatalyst into plugins
 - **Staff sign in the same way.** `/chatalyst panel` still gives the code, and so does `/mado panel`. The permissions are now `mado.panel`, `mado.panel.features`, `mado.panel.live`, `mado.panel.alerts`, `mado.panel.audit`, `mado.panel.offline` and `mado.panel.console`; the old `chatalyst.panel...` names still work as aliases. Mado adds `mado.admin` for `/mado reload`.
 - **What stays in Chatalyst:** the commands that give the code. `Staff_Activity` (the service hours the panel shows) is now Mamori's, in `plugins/Mamori/staff.yml`.
 
-The details are in [Web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel.html) and [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado.html#coming-from-an-older-chatalyst).
+The details are in [Web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel) and [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado#coming-from-an-older-chatalyst).
 
 ### The Discord bot now belongs to Hashi
 
-The Discord bot is now the **Hashi** plugin (see [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html)). Hashi needs Kaku and does not need Chatalyst: with Chatalyst installed the bot also shows your chat channels, sanctions and reports. If you used the bot and update Chatalyst without adding Hashi, the bot is gone: put `Hashi-<version>.jar` in `plugins/`.
+The Discord bot is now the **Hashi** plugin (see [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot)). Hashi needs Kaku and does not need Chatalyst: with Chatalyst installed the bot also shows your chat channels, sanctions and reports. If you used the bot and update Chatalyst without adding Hashi, the bot is gone: put `Hashi-<version>.jar` in `plugins/`.
 
 - **Settings:** they are in the `Discord` section of `plugins/Hashi/config.yml`, no longer in `integrations.yml` of Chatalyst. Reload with `/hashi reload`, not `/cht reload`.
 - **The first start brings your work over, once.** Hashi copies the `Discord` section (the bot token included) from `plugins/Chatalyst/integrations.yml` (or from an old `config.yml` or `moved-out.yml`) and the Discord texts you changed in `plugins/Chatalyst/lang/`. Nothing is removed from `plugins/Chatalyst/`. If something cannot be read, Hashi tries again on the next start (marks in [the import marks](#the-import-marks)).
@@ -193,29 +193,29 @@ The Discord bot is now the **Hashi** plugin (see [Discord bot](https://kazuo404.
 
 ### Tags, titles & effects now belong to Kanban
 
-The unlockable title catalog (`/tag`), personal prefix/suffix tags, title counters (`/tagcontador`) and animated rank tags (`tagfx.yml`) are now part of **[Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html)**, alongside the tab list and nametags. Kanban needs only Kaku and does not need Chatalyst. If you used tags, titles or animated rank effects, add `Kanban-<version>.jar` next to Kaku. Then:
+The unlockable title catalog (`/tag`), personal prefix/suffix tags, title counters (`/tagcontador`) and animated rank tags (`tagfx.yml`) are now part of **[Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban)**, alongside the tab list and nametags. Kanban needs only Kaku and does not need Chatalyst. If you used tags, titles or animated rank effects, add `Kanban-<version>.jar` next to Kaku. Then:
 
 - **Settings:** they live in `plugins/Kanban/tags.yml`, `plugins/Kanban/tagfx.yml` and `Tag.Max_Length` in `plugins/Kanban/config.yml`, no longer in `plugins/Chatalyst/`. Reload with `/kanban reload`, not `/cht reload`.
 - **The first start brings your work over, once.** Kanban copies `tags.yml`, `tagfx.yml`, the `Tag` section from `players.yml` and the `tag.*` texts you changed in `plugins/Chatalyst/lang/`, using its own import mark (so servers where Kanban was already running still get this import once). Nothing is removed from `plugins/Chatalyst/`.
 - **Permissions and placeholders keep working.** The new permissions are `kanban.tag`, `kanban.tag.color`, `kanban.tag.others`, `kanban.tag.admin`, `kanban.admin.tags` and `kanban.tag.realname`, and the old `chatalyst.tag*` and `chatalyst.admin.tags` nodes still work as aliases. Kanban registers `%kanban_title_*%`, `%kanban_counter_*%`, `%kanban_achievement_*%`, `%kanban_collections_*%` and `%kanban_fx_*%`, and when Chatalyst is installed, `{tag_prefix}`, `{tag_suffix}` and the legacy `%chatalyst_*%` title/effect placeholders keep working too.
 - **What was saved stays where it was.** Unlocked titles, equipped titles, personal tags, counters, points and pending rewards live in Kaku's shared storage. Nothing is moved.
 
-The details are in [Tags, titles & effects](https://kazuo404.github.io/Chatalyst-source/kanban/en/tags.html#coming-from-chatalyst) and [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html#coming-from-chatalyst).
+The details are in [Tags, titles & effects](https://kazuo404.github.io/Chatalyst-source/kanban/en/tags#coming-from-chatalyst) and [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban#coming-from-chatalyst).
 
 ### Floating signs and colored signs now belong to Kanban
 
-The floating signs (`/cartel`, with their pixel art, map murals and animations) and the colored text on real signs (`Fancy_Signs`) are now part of **[Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html)**, with the other things players read. Kanban needs only Kaku and does not need Chatalyst. If you used them, add `Kanban-<version>.jar` next to Kaku. Then:
+The floating signs (`/cartel`, with their pixel art, map murals and animations) and the colored text on real signs (`Fancy_Signs`) are now part of **[Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban)**, with the other things players read. Kanban needs only Kaku and does not need Chatalyst. If you used them, add `Kanban-<version>.jar` next to Kaku. Then:
 
 - **Settings:** `holograms.yml` and `signs.yml` live in `plugins/Kanban/`. `Fancy_Signs` is no longer in `players.yml`. Reload with `/kanban reload`, not `/cht reload`.
 - **The first start brings your work over, once.** Kanban copies your signs and murals (`data/holograms.yml`, `data/murals.yml`), the `images/` folder, the settings that differ from the factory ones and the texts you changed, using its own import mark. Nothing is removed from `plugins/Chatalyst/`, and the signs already placed in your worlds are recognized, not duplicated.
 - **Permissions keep working.** The new ones are `kanban.command.hologram`, `kanban.hologram.*` and `kanban.sign.*`; the old `chatalyst.command.hologram`, `chatalyst.hologram.*` and `chatalyst.sign.*` nodes still work as aliases. The click commands of the signs are now `/kanban:cartel`.
 - **Moderation reasons:** the named styles (`<galaxy>Reason`) in kick, ban and mute reasons now come from Kanban. Without it those reasons still take colors and gradients.
 
-The details are in [Signs and holograms](https://kazuo404.github.io/Chatalyst-source/kanban/en/signs.html#coming-from-chatalyst).
+The details are in [Signs and holograms](https://kazuo404.github.io/Chatalyst-source/kanban/en/signs#coming-from-chatalyst).
 
 ### Staff moderation now belongs to Mamori
 
-Chatalyst is now only the chat. Everything the staff uses to moderate players is the **[Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html)** plugin: `/mute` and warning points, the staff suite (`/staff`, `/ban`, `/kick`, `/freeze`, `/vanish`, inventory checks, alts, history, lockdown), reports and tickets, the detection, the container and combat logs and staff security. Mamori needs only Kaku and does not need Chatalyst. **If you update Chatalyst without adding Mamori, there is no `/ban`, `/mute` or `/staff` on the server any more**: put `Mamori-<version>.jar` in `plugins/` next to Kaku. Then:
+Chatalyst is now only the chat. Everything the staff uses to moderate players is the **[Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori)** plugin: `/mute` and warning points, the staff suite (`/staff`, `/ban`, `/kick`, `/freeze`, `/vanish`, inventory checks, alts, history, lockdown), reports and tickets, the detection, the container and combat logs and staff security. Mamori needs only Kaku and does not need Chatalyst. **If you update Chatalyst without adding Mamori, there is no `/ban`, `/mute` or `/staff` on the server any more**: put `Mamori-<version>.jar` in `plugins/` next to Kaku. Then:
 
 - **Settings:** they are in `plugins/Mamori/`: `staff.yml` (`Mute`, `Warning_Points`, `Staff_Moderation`, `Staff_Activity`, `Staff_Security` and the live alerts of the container and combat logs), `detection.yml` and `reports.yml`. `moderation.yml` of Chatalyst keeps only the chat moderation (anti-spam, anti-bot, chat security, command blocker, chat log, command cooldowns). Reload with `/mamori reload`, not `/cht reload`.
 - **The first start brings your work over, once,** in three parts (detection, reports, staff), each with its own import mark: the sections above, the texts you changed in `plugins/Chatalyst/lang/`, the old item audit logs and the service hours (`staff-activity.json`). Nothing is removed from `plugins/Chatalyst/`.
@@ -225,7 +225,7 @@ Chatalyst is now only the chat. Everything the staff uses to moderate players is
 - **What stays in Chatalyst:** the chat filter and its warning points (they reach Mamori when it is installed), `/clearchat`, `/chatlock`, `/slowmode`, `/chatlog`, private messages and `/spy`, the staff channel (`/staffchat`) and the detection of the question that opens a support request ("any admin?"). `/support` itself and the staff and player directories of a network are Mamori's.
 - **Update both together.** An old Chatalyst that still has the staff moderation inside and the new Mamori would fight over the same bans, so Mamori does not start those parts while it sees one (`/mamori status` says so).
 
-The details are in [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori.html#coming-from-an-older-chatalyst).
+The details are in [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/en/mamori#coming-from-an-older-chatalyst).
 
 ### What `/cht doctor` tells you after updating
 

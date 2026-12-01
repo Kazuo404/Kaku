@@ -87,7 +87,7 @@ Con varios servidores en el mismo MySQL, `Network_Shared` decide cómo se compor
 - **`true`**: reportes, muteos, apodos, correo, tickets y preferencias son los mismos en todos los servidores. Lo mejor para una red.
 - **`false`**: cada servidor guarda sus propios datos en la misma base de datos, separados por `Server_Id`.
 
-Cada servidor necesita su propio `Server_Id`, automático o escrito por ti. Incluso compartiendo, algunos datos se quedan por servidor a propósito, como el [mercado](https://kazuo404.github.io/Chatalyst-source/ichiba/es/market.html), para que la misma publicación no se pueda vender en dos servidores.
+Cada servidor necesita su propio `Server_Id`, automático o escrito por ti. Incluso compartiendo, algunos datos se quedan por servidor a propósito, como el [mercado](https://kazuo404.github.io/Chatalyst-source/ichiba/es/market), para que la misma publicación no se pueda vender en dos servidores.
 
 Compartiendo, cada servidor vuelve a leer la base de datos cada `Shared_Refresh_Seconds`. Añade [Redis](network.md#redis) para que los cambios lleguen al instante: un reporte atendido en un servidor se ve en los demás en el momento.
 
@@ -188,7 +188,7 @@ No se escribe ni se cambia nada mientras Kaku se niega a arrancar. Arregla la ca
 | Carpeta | Qué contiene |
 | --- | --- |
 | La carpeta de datos (`Data_Folder`) | Los datos de los jugadores al usar YAML, el archivo de SQLite `chatalyst.db` y `server-id.txt` |
-| `plugins/Chatalyst/logs/` | Registros diarios de auditoría `chat-AAAA-MM-DD.log` (ver [espía y registros](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/spying.html#registros-del-chat)) |
+| `plugins/Chatalyst/logs/` | Registros diarios de auditoría `chat-AAAA-MM-DD.log` (ver [espía y registros](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/spying#registros-del-chat)) |
 
 ## Límites
 

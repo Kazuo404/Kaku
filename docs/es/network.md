@@ -6,7 +6,7 @@ En una red, Chatalyst hace que tus servidores hablen entre sí. El chat global p
 
 Se usa un único jar universal: instala el mismo `Chatalyst-<versión>.jar` en todos los backends Paper/Purpur y, si usas el modo nativo, también en la carpeta `plugins` del proxy. Paper, Velocity y BungeeCord cargan cada uno solo su parte.
 
-Todos los ajustes están en `plugins/Chatalyst/network.yml`, que también contiene la mesa de ayuda del staff (ver [reportes y soporte](https://kazuo404.github.io/Chatalyst-source/mamori/es/reports.html#peticiones-de-soporte)).
+Todos los ajustes están en `plugins/Chatalyst/network.yml`, que también contiene la mesa de ayuda del staff (ver [reportes y soporte](https://kazuo404.github.io/Chatalyst-source/mamori/es/reports#peticiones-de-soporte)).
 
 ## Elegir el transporte
 
@@ -23,7 +23,7 @@ Proxy:
 | `redis` | Un servidor Redis | Los mensajes llegan aunque un servidor no tenga jugadores |
 | `both` | El jar en el proxy y Redis | Solo para migrar o probar; puede duplicar mensajes |
 
-Un canal de chat solo cruza servidores si tiene `Proxy: true` en `chat.yml` (ver [canales](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/channels.html)). Los canales locales (mundo, región, grupo, frecuencia) se quedan en su servidor salvo que los marques.
+Un canal de chat solo cruza servidores si tiene `Proxy: true` en `chat.yml` (ver [canales](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/channels)). Los canales locales (mundo, región, grupo, frecuencia) se quedan en su servidor salvo que los marques.
 
 ## Mensajes privados entre servidores
 
@@ -37,7 +37,7 @@ Con `Proxy.Enabled: true`, `/msg <jugador> <mensaje>` llega también a un jugado
 - A un jugador en modo anónimo no se le llega por su nombre real.
 - Si nadie contesta en unos dos segundos, a quien escribe se le dice que ese jugador no está conectado.
 
-Mira [mensajes privados](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/private-messages.html).
+Mira [mensajes privados](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/private-messages).
 
 ## Seguridad de la red
 
@@ -133,7 +133,7 @@ El monitor solo transmite el chat público y de canales que gestiona Chatalyst. 
 
 El centro de administración también tiene **chats en directo**: refleja el chat de otro servidor en el tuyo (clic derecho en la tarjeta del servidor).
 
-Con [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori.html) en todos los servidores, su panel `/staff` añade dos directorios que viajan por este mismo enlace:
+Con [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori) en todos los servidores, su panel `/staff` añade dos directorios que viajan por este mismo enlace:
 
 - **Directorio de staff**: todo el staff conectado, su nivel, servidor y mundo, con teletransporte en un clic.
 - **Jugadores por servidor**: cabezas de jugador con rango, dinero, mundo, modo de juego, ping y estado AFK; haz clic para teletransportarte, aunque esté en otro servidor.
@@ -152,13 +152,13 @@ Los jugadores en vanish nunca aparecen en estos directorios. El teletransporte e
 
 ## Herramientas del staff en la red
 
-- Los [anuncios de castigos](https://kazuo404.github.io/Chatalyst-source/mamori/es/staff-suite.html#anuncios-de-castigos) se ven en todos los servidores.
-- Con una base de datos compartida, los muteos, los baneos y los [reportes](https://kazuo404.github.io/Chatalyst-source/mamori/es/reports.html) son los mismos en todas partes.
-- [`/lockdown`](https://kazuo404.github.io/Chatalyst-source/mamori/es/staff-suite.html#cierre-de-emergencia) cierra a quien no sea del staff todos los servidores que compartan el mismo almacenamiento.
+- Los [anuncios de castigos](https://kazuo404.github.io/Chatalyst-source/mamori/es/staff-suite#anuncios-de-castigos) se ven en todos los servidores.
+- Con una base de datos compartida, los muteos, los baneos y los [reportes](https://kazuo404.github.io/Chatalyst-source/mamori/es/reports) son los mismos en todas partes.
+- [`/lockdown`](https://kazuo404.github.io/Chatalyst-source/mamori/es/staff-suite#cierre-de-emergencia) cierra a quien no sea del staff todos los servidores que compartan el mismo almacenamiento.
 
 ## Comandos de reglas en otros servidores
 
-Una [regla](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/rules-engine.html) puede ejecutar un comando de consola en otro servidor concreto con `Actions.Proxy_Commands`. Como eso es acceso remoto a la consola, viene apagado y cada comando tiene que estar permitido en **todos** los servidores que lo reciben:
+Una [regla](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/rules-engine) puede ejecutar un comando de consola en otro servidor concreto con `Actions.Proxy_Commands`. Como eso es acceso remoto a la consola, viene apagado y cada comando tiene que estar permitido en **todos** los servidores que lo reciben:
 
 ```yaml
 Proxy:
@@ -174,4 +174,4 @@ Solo se aceptan los nombres de comando de la lista; no se admiten comodines. Cad
 - Los modos `legacy` y `native` necesitan al menos un jugador conectado en el servidor que envía para llevar el mensaje. Usa `redis` si necesitas que los mensajes circulen con servidores vacíos.
 - Una red solo con Redis no puede ver la lista de servidores del proxy, así que un servidor aparece en el centro de administración cuando ha tenido algo de actividad. Usa nombres manuales si los necesitas fijos.
 - El teletransporte entre servidores solo funciona con el puente nativo en el proxy.
-- La mesa de ayuda del staff, que reparte las preguntas por la red, está en [reportes y soporte](https://kazuo404.github.io/Chatalyst-source/mamori/es/reports.html#peticiones-de-soporte).
+- La mesa de ayuda del staff, que reparte las preguntas por la red, está en [reportes y soporte](https://kazuo404.github.io/Chatalyst-source/mamori/es/reports#peticiones-de-soporte).

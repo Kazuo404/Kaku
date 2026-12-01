@@ -50,7 +50,7 @@ Get **`Kaku-<version>.jar`** from the [latest release](../../releases/latest). I
 3. Run `/kaku` to see which plugins are running on it.
 
 Needs Paper or Purpur 1.21.1 or newer (Folia supported) and Java 21. Full guide:
-[kazuo404.github.io/Chatalyst-source/kaku/en/install.html](https://kazuo404.github.io/Chatalyst-source/kaku/en/install.html).
+[kazuo404.github.io/Chatalyst-source/kaku/en/install](https://kazuo404.github.io/Chatalyst-source/kaku/en/install).
 
 ## The source
 
@@ -81,7 +81,7 @@ se queda en reposo: solo abre su almacenamiento cuando hay un plugin de la famil
 **Instalación:** pon el jar en `plugins/` junto a los plugins de la familia que uses, reinicia
 el servidor (no `/reload`) y escribe `/kaku`. Necesita Paper o Purpur 1.21.1 o superior (Folia
 compatible) y Java 21. Guía completa:
-[kazuo404.github.io/Chatalyst-source/kaku/es/install.html](https://kazuo404.github.io/Chatalyst-source/kaku/es/install.html).
+[kazuo404.github.io/Chatalyst-source/kaku/es/install](https://kazuo404.github.io/Chatalyst-source/kaku/es/install).
 
 **El código:** este repositorio publica el código de Kaku para leerlo, revisar lo que hace en
 tu servidor y crear plugins sobre su API pública. Es una copia de solo lectura, sin archivos

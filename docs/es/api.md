@@ -5,7 +5,7 @@ Para desarrolladores de plugins - el servicio de Chatalyst, la API de títulos y
 Esta página es para desarrolladores que quieren conectar su propio plugin con la familia. Los dueños de servidores no la necesitan.
 
 > [!NOTE]
-> La API se reparte entre dos plugins. **Kaku**, el core gratuito, tiene la API de títulos y logros: `TitlesApi` y las clases `Title*Event`, en el paquete `dev.kaku.core.api` de `Kaku-<versión>.jar` (la implementa [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html)). **Chatalyst**, el plugin de chat, tiene todo lo demás de esta página: `ChatalystApi`, `ChatalystParties` y los eventos del chat, en el paquete `dev.kaku.chatalyst.api` de `Chatalyst-API-<versión>.jar`. Si solo usas títulos, puedes compilar solo contra Kaku y obtener `TitlesApi` del `ServicesManager` de Bukkit, sin depender de Chatalyst.
+> La API se reparte entre dos plugins. **Kaku**, el core gratuito, tiene la API de títulos y logros: `TitlesApi` y las clases `Title*Event`, en el paquete `dev.kaku.core.api` de `Kaku-<versión>.jar` (la implementa [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban)). **Chatalyst**, el plugin de chat, tiene todo lo demás de esta página: `ChatalystApi`, `ChatalystParties` y los eventos del chat, en el paquete `dev.kaku.chatalyst.api` de `Chatalyst-API-<versión>.jar`. Si solo usas títulos, puedes compilar solo contra Kaku y obtener `TitlesApi` del `ServicesManager` de Bukkit, sin depender de Chatalyst.
 
 Chatalyst ofrece un servicio versionado, un jar de API aparte para compilar, eventos que saltan después de guardar los datos y valores de PlaceholderAPI.
 
@@ -45,7 +45,7 @@ titles.equipped(player.getUniqueId()).ifPresent(title ->
 
 ## Servicio de títulos y logros
 
-Las interfaces públicas de `TitlesApi` y los eventos `Title*Event` viven en **Kaku**, en el paquete `dev.kaku.core.api` (antes de la API 4 de Kaku era `dev.chatalyst.api`: vuelve a compilar con los nombres nuevos), y los implementa **[Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html)**. Cuando Kanban está instalado, `ChatalystApi.titles()` delega en él; sin Kanban devuelve una implementación no disponible (catálogo vacío y mutaciones con estado de fallo). Los plugins que no dependen de Chatalyst también pueden pedir `TitlesApi` directamente al `ServicesManager` de Bukkit.
+Las interfaces públicas de `TitlesApi` y los eventos `Title*Event` viven en **Kaku**, en el paquete `dev.kaku.core.api` (antes de la API 4 de Kaku era `dev.chatalyst.api`: vuelve a compilar con los nombres nuevos), y los implementa **[Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban)**. Cuando Kanban está instalado, `ChatalystApi.titles()` delega en él; sin Kanban devuelve una implementación no disponible (catálogo vacío y mutaciones con estado de fallo). Los plugins que no dependen de Chatalyst también pueden pedir `TitlesApi` directamente al `ServicesManager` de Bukkit.
 
 | Área | Operaciones |
 |---|---|
@@ -134,7 +134,7 @@ Channels:
 
 | Método | Responde |
 |---|---|
-| `isMuted(UUID)` | El jugador no puede hablar, por un muteo de [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori.html) o de otro plugin de muteos (`External_Mutes` en `integrations.yml`). |
+| `isMuted(UUID)` | El jugador no puede hablar, por un muteo de [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori) o de otro plugin de muteos (`External_Mutes` en `integrations.yml`). |
 | `isChatLocked()` | El chat está bloqueado con `/chatlock`. |
 | `channelExists(String)` | Ese canal está cargado. |
 
@@ -144,10 +144,10 @@ Todos se pueden cancelar.
 
 | Evento | Cuándo |
 |---|---|
-| `PlayerMuteEvent` | Antes de que [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori.html) mutee a un jugador. Lo lanza Chatalyst, así que necesita los dos plugins instalados. `getUntil()` vale `-1` si es permanente. |
+| `PlayerMuteEvent` | Antes de que [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori) mutee a un jugador. Lo lanza Chatalyst, así que necesita los dos plugins instalados. `getUntil()` vale `-1` si es permanente. |
 | `PlayerMentionEvent` | Antes de avisar a un jugador mencionado. Cancelarlo quita el sonido. |
 | `PrivateMessageEvent` | Antes de entregar un mensaje privado. |
 
 ## PlaceholderAPI
 
-Los placeholders de Chatalyst funcionan en cualquier plugin que soporte PlaceholderAPI, y de forma nativa en TAB. La lista completa está en [Placeholders](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/placeholders.html).
+Los placeholders de Chatalyst funcionan en cualquier plugin que soporte PlaceholderAPI, y de forma nativa en TAB. La lista completa está en [Placeholders](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/placeholders).

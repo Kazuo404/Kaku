@@ -2,9 +2,9 @@
 
 Qué envían los plugins de pago de la familia Kaku fuera de tu servidor, quién lo recibe, cuánto tiempo se guarda y cómo pedir que se borre.
 
-Esta página explica los datos que llegan al autor o a BuiltByBit por tu licencia. No cubre lo que tu propio servidor guarda sobre tus jugadores. Esos datos se quedan en tu servidor y tú decides qué conservar. Mira [Espía y registros](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/spying.html) y [Almacenamiento y base de datos](storage.md).
+Esta página explica los datos que llegan al autor o a BuiltByBit por tu licencia. No cubre lo que tu propio servidor guarda sobre tus jugadores. Esos datos se quedan en tu servidor y tú decides qué conservar. Mira [Espía y registros](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/spying) y [Almacenamiento y base de datos](storage.md).
 
-La comprobación de licencia que se describe más abajo es de los plugins de pago: Chatalyst, Ichiba, Matsuri y Mamori. Cada uno tiene su propia licencia y lee su propio `License.Key` en su `config.yml` (`plugins/Chatalyst/config.yml`, `plugins/Ichiba/config.yml`, `plugins/Matsuri/config.yml` o `plugins/Mamori/config.yml`). La comprobación de actualizaciones solo la tiene Chatalyst. Kaku, Kanban, Kazari, Mado y Hashi son gratuitos, no tienen ninguna de las dos y no envían nada al autor. Mira [Licencia y activación](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/license.html). Las conexiones opcionales con otros servicios están [más abajo](#conexiones-de-las-funciones-opcionales).
+La comprobación de licencia que se describe más abajo es de los plugins de pago: Chatalyst, Ichiba, Matsuri y Mamori. Cada uno tiene su propia licencia y lee su propio `License.Key` en su `config.yml` (`plugins/Chatalyst/config.yml`, `plugins/Ichiba/config.yml`, `plugins/Matsuri/config.yml` o `plugins/Mamori/config.yml`). La comprobación de actualizaciones solo la tiene Chatalyst. Kaku, Kanban, Kazari, Mado y Hashi son gratuitos, no tienen ninguna de las dos y no envían nada al autor. Mira [Licencia y activación](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/license). Las conexiones opcionales con otros servicios están [más abajo](#conexiones-de-las-funciones-opcionales).
 
 ## Quién es responsable
 
@@ -51,12 +51,12 @@ Algunas funciones que vienen apagadas contactan con otros servicios cuando las e
 
 | Función | Con quién contacta tu servidor |
 |---|---|
-| [Modo anónimo](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/anonymous.html) | Mojang, para descargar las skins de las cuentas de disfraz. |
-| [Panel web](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel.html) (Mado) con `Panel.Textures.Download: true` | Mojang, para descargar una vez el cliente de Minecraft y sacar sus texturas. |
-| [Panel web](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel.html) (Mado) | El servidor de texturas de Mojang (textures.minecraft.net), para mostrar la skin de un jugador. |
-| [Panel web](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel.html) (Mado) con `Panel.Discord_OAuth` rellenado | Discord, para el botón «Iniciar sesión con Discord». |
-| [Bot de Discord](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html) | Discord. Algunos de sus mensajes usan imágenes de cabezas de mc-heads.net. |
-| [Hologramas](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html) (Kanban) con una imagen de una dirección web | Esa dirección, para descargar la imagen. Se rechazan las direcciones de redes privadas. |
+| [Modo anónimo](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/anonymous) | Mojang, para descargar las skins de las cuentas de disfraz. |
+| [Panel web](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel) (Mado) con `Panel.Textures.Download: true` | Mojang, para descargar una vez el cliente de Minecraft y sacar sus texturas. |
+| [Panel web](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel) (Mado) | El servidor de texturas de Mojang (textures.minecraft.net), para mostrar la skin de un jugador. |
+| [Panel web](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel) (Mado) con `Panel.Discord_OAuth` rellenado | Discord, para el botón «Iniciar sesión con Discord». |
+| [Bot de Discord](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot) | Discord. Algunos de sus mensajes usan imágenes de cabezas de mc-heads.net. |
+| [Hologramas](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban) (Kanban) con una imagen de una dirección web | Esa dirección, para descargar la imagen. Se rechazan las direcciones de redes privadas. |
 
 ## Jars modificados
 

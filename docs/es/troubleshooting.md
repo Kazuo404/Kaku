@@ -14,7 +14,7 @@ Chatalyst corre sobre Kaku, el core gratuito. Cuando falta Kaku, el servidor car
  Kaku is not installed.
 
  Chatalyst needs Kaku, the free core the whole family runs on.
- Download the latest Kaku jar (Kaku-<version>.jar): https://kazuo404.github.io/Chatalyst-source/en/install.html
+ Download the latest Kaku jar (Kaku-<version>.jar): https://kazuo404.github.io/Chatalyst-source/kaku/en/install
  Put it in your plugins folder, next to Chatalyst, and restart the server.
 ==============================================================
 ```
@@ -23,7 +23,7 @@ Descarga `Kaku-<versión>.jar` de la [última versión publicada](https://github
 
 - Si la segunda línea dice `Kaku is installed but did not start: see its own lines above.`, Kaku está pero ha fallado: lee las líneas del propio Kaku más arriba en la consola (mira [Kaku no arranca](#kaku-no-arranca)).
 - Si la segunda línea dice `The installed Kaku is from an older download than this plugin.`, o las líneas del propio Kaku dicen que un plugin `is from an older download than this Kaku and will not start with it`, actualiza el jar que nombre: todos los jars de la familia se actualizan a la vez.
-- [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori.html), [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/es/ichiba.html), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/es/matsuri.html), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/es/mado.html), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html) y [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/es/kazari.html) escriben el mismo aviso con su nombre cuando se instalan sin Kaku.
+- [Mamori](https://kazuo404.github.io/Chatalyst-source/mamori/es/mamori), [Ichiba](https://kazuo404.github.io/Chatalyst-source/ichiba/es/ichiba), [Matsuri](https://kazuo404.github.io/Chatalyst-source/matsuri/es/matsuri), [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban), [Mado](https://kazuo404.github.io/Chatalyst-source/mado/es/mado), [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot) y [Kazari](https://kazuo404.github.io/Chatalyst-source/kazari/es/kazari) escriben el mismo aviso con su nombre cuando se instalan sin Kaku.
 - Mientras un plugin de la familia está apagado por esto, ninguno de sus comandos queda registrado: al escribirlos responden como un comando desconocido. Vuelven en cuanto instalas Kaku y reinicias el servidor.
 
 ## Kaku no arranca
@@ -89,11 +89,11 @@ Los privados solo cruzan servidores con `Proxy.Enabled: true` en `network.yml`, 
 
 ## Falta el canal de party o el de región
 
-Un canal que no puede funcionar no se carga. `party` necesita el plugin Parties (o el que indique su campo `Party:`) y `region` necesita WorldGuard o una región de chat creada con `/cht region add`. La consola dice por qué. Mira [Canales](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/channels.html).
+Un canal que no puede funcionar no se carga. `party` necesita el plugin Parties (o el que indique su campo `Party:`) y `region` necesita WorldGuard o una región de chat creada con `/cht region add`. La consola dice por qué. Mira [Canales](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/channels).
 
 ## Al pulsar un nombre se sugiere /inbox en vez de /msg
 
-Con el [correo](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/mail.html) activado, el clic sigue `Chat.Name_Click_Prefer` en `chat.yml`. Ponlo en `msg` y ejecuta `/cht reload`.
+Con el [correo](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/mail) activado, el clic sigue `Chat.Name_Click_Prefer` en `chat.yml`. Ponlo en `msg` y ejecuta `/cht reload`.
 
 ## Los colores no son los de esta wiki
 
@@ -123,11 +123,11 @@ Desde Minecraft 1.13 el juego construye esa lista en el lado del jugador, así q
 
 ## No sale ningún nombre encima de la cabeza
 
-El nombre de vanilla está oculto (por TAB o por el nametag flotante), pero el nametag flotante no está funcionando. Los nametags los pinta [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban.html): comprueba que esté instalado y que `Nametag.Fancy.Enabled: true` en `plugins/Kanban/nametag.yml`. Es un ajuste distinto del `Nametag.Enabled` clásico. Mira [Tab y nametags](https://kazuo404.github.io/Chatalyst-source/kanban/es/nametags.html).
+El nombre de vanilla está oculto (por TAB o por el nametag flotante), pero el nametag flotante no está funcionando. Los nametags los pinta [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/es/kanban): comprueba que esté instalado y que `Nametag.Fancy.Enabled: true` en `plugins/Kanban/nametag.yml`. Es un ajuste distinto del `Nametag.Enabled` clásico. Mira [Tab y nametags](https://kazuo404.github.io/Chatalyst-source/kanban/es/nametags).
 
 ## Los mensajes de Discord no llegan al juego
 
-El bot es el plugin [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html), así que comprueba que esté instalado y revisa sus ajustes en `plugins/Hashi/config.yml` (no en el `integrations.yml` de Chatalyst): `Discord.Enabled: true`, el token del bot, los ids del servidor y del canal, y que **Message Content Intent** esté activado en el portal de desarrolladores de Discord. Después ejecuta `/hashi reload` y `/hashi doctor`. Mira [Bot de Discord](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot.html).
+El bot es el plugin [Hashi](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot), así que comprueba que esté instalado y revisa sus ajustes en `plugins/Hashi/config.yml` (no en el `integrations.yml` de Chatalyst): `Discord.Enabled: true`, el token del bot, los ids del servidor y del canal, y que **Message Content Intent** esté activado en el portal de desarrolladores de Discord. Después ejecuta `/hashi reload` y `/hashi doctor`. Mira [Bot de Discord](https://kazuo404.github.io/Chatalyst-source/hashi/es/discord-bot).
 
 ## La configuración se rompió pero el servidor arrancó
 
@@ -135,16 +135,16 @@ Es a propósito. Cuando un YAML no se puede leer, Chatalyst guarda una copia com
 
 ## Una función no hace nada
 
-La mayoría de extras vienen apagados. Ejecuta `/cht features`: lista lo que está apagado y el ajuste exacto que hay que cambiar. Mira [Activar extras](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/features.html).
+La mayoría de extras vienen apagados. Ejecuta `/cht features`: lista lo que está apagado y el ajuste exacto que hay que cambiar. Mira [Activar extras](https://kazuo404.github.io/Chatalyst-source/chatalyst/es/features).
 
 ## El panel web no abre
 
-El panel es el plugin [Mado](https://kazuo404.github.io/Chatalyst-source/mado/es/mado.html), así que revisa esto por orden:
+El panel es el plugin [Mado](https://kazuo404.github.io/Chatalyst-source/mado/es/mado), así que revisa esto por orden:
 
 1. **¿Está instalado Mado?** `/chatalyst panel` responde que el servidor no tiene panel web cuando no lo está. Pon `Mado-<versión>.jar` en `plugins/` junto a Kaku y reinicia.
 2. **¿Está encendido?** `Panel.Enabled` viene en `false`. Ponlo en `true` en `plugins/Mado/config.yml` (no en el `config.yml` de Chatalyst) y ejecuta `/mado reload`. El banner de Mado muestra `Panel: listening on ...` cuando está en marcha.
 3. **¿Está libre el puerto?** Si otro programa lo usa, la consola dice `[Panel] Could not start on 127.0.0.1:8765 (...). Is the port in use? The panel stays off.` Cambia `Panel.Port` y ejecuta `/mado reload`.
-4. **¿Abres la dirección correcta?** Con `Bind: "127.0.0.1"` el panel solo responde en la propia máquina del servidor. Mira [Abrirlo a tu staff](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel.html#abrirlo-a-tu-staff).
+4. **¿Abres la dirección correcta?** Con `Bind: "127.0.0.1"` el panel solo responde en la propia máquina del servidor. Mira [Abrirlo a tu staff](https://kazuo404.github.io/Chatalyst-source/mado/es/web-panel#abrirlo-a-tu-staff).
 5. **¿Arrancó Kaku?** Si la consola nombra a Kaku, Mado se desactivó: mira [el primer problema de esta página](#chatalyst-no-arranca-y-la-consola-nombra-a-kaku).
 
 Si actualizaste desde un Chatalyst antiguo y los ajustes del panel no vinieron, busca en la consola `Imported what you had set up for the web panel` y las marcas en `plugins/Mado/`: mira [Actualizar](upgrading.md#el-panel-web-ahora-es-de-mado).
@@ -177,7 +177,7 @@ Tebex da un comando por hecho en cuanto lo envía y nunca lo reenvía, así que 
 | `... AND the purchase could NOT be saved ... It was NOT recorded: deliver it by hand.` | No había tienda **y** la compra ni siquiera se pudo guardar (falló el almacenamiento). La consola imprime el comando entero. | Ejecuta ese comando a mano (`ichiba store give ...` o `ichiba tebex grant ...`) cuando la tienda funcione, y mira [Kaku no arranca](#kaku-no-arranca). |
 | Nada sobre la compra | Tebex no ejecutó el comando. | Revisa los comandos del paquete en el panel de Tebex y que el plugin oficial de Tebex esté conectado a tu tienda. |
 
-Si la tienda está en marcha y la consola no muestra ninguna línea, ejecuta `ichiba store status` o `ichiba tebex status` y comprueba que el id del producto (`Store_Catalog`) o del rango (`Rank_Catalog` en `plugins/Kaku/ranks.yml`) del comando de Tebex existe, escrito igual. Los comandos `chatalyst store give ...` y `chatalyst tebex grant ...` siguen funcionando y se guardan del mismo modo. Mira [Tienda, rangos y Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/es/store.html#una-compra-que-llega-sin-tienda-en-marcha).
+Si la tienda está en marcha y la consola no muestra ninguna línea, ejecuta `ichiba store status` o `ichiba tebex status` y comprueba que el id del producto (`Store_Catalog`) o del rango (`Rank_Catalog` en `plugins/Kaku/ranks.yml`) del comando de Tebex existe, escrito igual. Los comandos `chatalyst store give ...` y `chatalyst tebex grant ...` siguen funcionando y se guardan del mismo modo. Mira [Tienda, rangos y Tebex](https://kazuo404.github.io/Chatalyst-source/ichiba/es/store#una-compra-que-llega-sin-tienda-en-marcha).
 
 ## Sigo atascado
 

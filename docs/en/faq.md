@@ -30,15 +30,15 @@ No. It works next to EssentialsX. Chatalyst loads first and takes the chat comma
 
 ## Why are so many features off?
 
-On purpose. A new install only turns on the chat and its protections, so your server runs only what you use. `/cht features` lists the extras and how to turn each one on. See [Turn on extras](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/features.html).
+On purpose. A new install only turns on the chat and its protections, so your server runs only what you use. `/cht features` lists the extras and how to turn each one on. See [Turn on extras](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/features).
 
 ## Can I use my own colors?
 
-Yes. The shipped messages use the normal Minecraft colors so they fit any server. Change them in the files, with color names, hex colors or gradients. Start with [Your first chat](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/first-chat.html).
+Yes. The shipped messages use the normal Minecraft colors so they fit any server. Change them in the files, with color names, hex colors or gradients. Start with [Your first chat](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/first-chat).
 
 ## Can I moderate from a browser?
 
-Yes, with the [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel.html), which is the [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado.html) plugin. It ships off.
+Yes, with the [web panel](https://kazuo404.github.io/Chatalyst-source/mado/en/web-panel), which is the [Mado](https://kazuo404.github.io/Chatalyst-source/mado/en/mado) plugin. It ships off.
 
 ## Is it in my language?
 
@@ -46,11 +46,11 @@ Every message is translated to each player's Minecraft language when a language 
 
 ## Do Bedrock players (Geyser) see it correctly?
 
-Yes. Menus have no filler items, which keeps them clean on touch screens, and animated rank tags (part of [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban.html)) fall back to the plain tag for Bedrock players.
+Yes. Menus have no filler items, which keeps them clean on touch screens, and animated rank tags (part of [Kanban](https://kazuo404.github.io/Chatalyst-source/kanban/en/kanban)) fall back to the plain tag for Bedrock players.
 
 ## Does it work on a network?
 
-Yes. Chat channels, [private messages](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/private-messages.html#across-servers), staff tools, mail and moderation can be shared across servers through Velocity or BungeeCord, Redis and MySQL. See [Proxy & Redis networks](network.md).
+Yes. Chat channels, [private messages](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/private-messages#across-servers), staff tools, mail and moderation can be shared across servers through Velocity or BungeeCord, Redis and MySQL. See [Proxy & Redis networks](network.md).
 
 ## Will it slow my server down?
 
@@ -58,11 +58,11 @@ Chatalyst does its work off the main thread wherever it can and only runs the fe
 
 ## Does it send data anywhere?
 
-Bought on BuiltByBit: nothing to the author; the license and update checks go to BuiltByBit, and some optional features contact their own services (see [Privacy](privacy.md)). With a key issued by the author: a license notice with the key id, server address, versions and similar server details, never players, chat or files. See [License & activation](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/license.html) and [Privacy](privacy.md).
+Bought on BuiltByBit: nothing to the author; the license and update checks go to BuiltByBit, and some optional features contact their own services (see [Privacy](privacy.md)). With a key issued by the author: a license notice with the key id, server address, versions and similar server details, never players, chat or files. See [License & activation](https://kazuo404.github.io/Chatalyst-source/chatalyst/en/license) and [Privacy](privacy.md).
 
 ## Is Kagi the same as the Discord bot in Chatalyst?
 
-No. The bot of the family, Hashi, is one you create for your own community. See [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot.html). Kagi is the support bot of the [Kazuo Community Discord](https://discord.gg/uWTNeBmMT3): it handles tickets and author-issued licenses, is not part of the plugin and never connects to your server.
+No. The bot of the family, Hashi, is one you create for your own community. See [Discord bot](https://kazuo404.github.io/Chatalyst-source/hashi/en/discord-bot). Kagi is the support bot of the [Kazuo Community Discord](https://discord.gg/uWTNeBmMT3): it handles tickets and author-issued licenses, is not part of the plugin and never connects to your server.
 
 ## Where do I get help?
 
