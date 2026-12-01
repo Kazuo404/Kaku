@@ -1,0 +1,175 @@
+# Kaku - base texts shared by every plugin of the family (menus, common answers).
+# A plugin that has the same key in its own lang/ folder wins over this file.
+gui:
+  shulker-title: <dark_gray>Shulker <gray>· {player}
+common:
+  items-dropped: '<dark_gray>» <gray>It did not all fit in your inventory: the rest is on the ground at your feet.'
+  items-held: '<dark_gray>» <gray>You have items waiting: you will get them when you respawn.'
+  items-held-delivered: '<dark_gray>» <gray>You received the items that were waiting for you.'
+  no-permission: <gray>You don't have permission.
+  players-only: <gray>Players only.
+  invalid-number: <gray>Invalid number.
+  unknown-player: '<gray>Unknown player: <white>{player}'
+  player-offline: <gray>That player is not online.
+ui-navigation:
+  home:
+    name: '<white><bold>✦ Command center</bold></white>'
+    lore:
+    - ''
+    - '<gray>Return to the main categorized hub.'
+    - '<dark_gray>◆ <white>Click to go home'
+  back:
+    name: '<white><bold>← Back</bold></white>'
+    lore:
+    - ''
+    - '<gray>Return to the previous view.'
+    - '<dark_gray>◆ <white>Click to go back'
+  previous:
+    name: '<white><bold>← Previous page</bold></white>'
+    lore:
+    - ''
+    - '<gray>Explore the previous results.'
+    - '<dark_gray>◆ <white>Page {page} of {pages}'
+  next:
+    name: '<white><bold>Next page →</bold></white>'
+    lore:
+    - ''
+    - '<gray>Continue through the available results.'
+    - '<dark_gray>◆ <white>Page {page} of {pages}'
+  no-previous:
+    name: '<dark_gray><bold>← First page</bold>'
+    lore:
+    - ''
+    - '<dark_gray>There are no earlier results.'
+    - '<dark_gray>◆ <dark_gray>Page {page} of {pages}'
+  no-next:
+    name: '<dark_gray><bold>Last page →</bold>'
+    lore:
+    - ''
+    - '<dark_gray>There are no more results.'
+    - '<dark_gray>◆ <dark_gray>Page {page} of {pages}'
+  page:
+    name: '<white><bold>✦ Page {page} / {pages}</bold></white>'
+    lore:
+    - ''
+    - '<gray>Your current position in this collection.'
+    - '<dark_gray>◆ <yellow>Use the arrows to navigate'
+  unavailable:
+    name: '<dark_gray>Unavailable'
+    lore:
+    - ''
+    - '<dark_gray>You cannot use this option or it is not active on this server.'
+  preview:
+    name: '<yellow>Preview'
+    lore:
+    - ''
+    - '<gray>See the final result before applying it.'
+    - '<dark_gray>◆ <white>Click to preview'
+  close:
+    name: '<gray>Close'
+    lore:
+    - ''
+    - '<gray>Close this menu.'
+    - '<dark_gray>◆ <white>Click to close'
+  refresh:
+    name: '<white><bold>⟳ Refresh data</bold></white>'
+    lore:
+    - ''
+    - '<gray>Request the latest available information.'
+    - '<dark_gray>◆ <white>Click to refresh'
+menu:
+  category-count: '<dark_gray>{count} inside'
+  category-more: '…and {count} more'
+  category-open: Click to open
+  category-other: Uncategorised
+pagination:
+  previous: '<yellow>[← Previous]'
+  next: '<yellow>[Next →]'
+  page: '<dark_gray>Page <white>{page}<dark_gray>/<white>{pages}'
+  hover-page: '<gray>Go to page <white>{page}'
+kaku:
+  usage: '<gray>Usage: <white>/{label} [status | doctor [piece] | help [piece] [page] | reload [all | piece] | storage [status | import [--dry-run] [--changed]]]'
+  unknown-piece: '<gray>No piece called <white>{piece}<gray>. Available: <white>{pieces}<gray>.'
+  status:
+    header: '<dark_gray>✦ <white><bold>Kaku</bold></white> <gray>{version} <dark_gray>· <gray>API {api} <dark_gray>· <gray>{count} piece(s) of the family'
+    line: ' <dark_gray>- <white>{name} <gray>{version} <dark_gray>· {state}'
+    fault: '     <red>! <gray>{fault}'
+    none: ' <gray>No plugin of the family is installed yet. Kaku does nothing on its own.'
+    storage: ' <gray>Storage: <white>{backend} <dark_gray>· <gray>{folder} <dark_gray>· <gray>server <white>{server}'
+  state:
+    running: '<green>running'
+    faulty: '<red>running with errors'
+    legacy: '<yellow>running, but it does not report to /kaku'
+    not-started: '<red>did not start'
+  doctor:
+    header: '<dark_gray>✦ <white><bold>Family doctor</bold></white>'
+    section: '<dark_gray>» <white>{name}'
+    ok: '   <green>✓ <gray>Nothing to report.'
+    problem: '   <yellow>! <gray>{problem}'
+    could-not-run: '   <red>✗ <gray>Some checks could not run: {reason}'
+  help:
+    title: '<dark_gray>✦ <white><bold>Family commands</bold></white> <dark_gray>· <gray>{count} available <dark_gray>· <gray>page <white>{page}<gray>/<white>{pages}'
+    piece: '<dark_gray>✦ <white><bold>{piece}</bold>'
+    row: '   <yellow>{command} <dark_gray>· <gray>{description}'
+    hover: '<white>Click to place this command in chat'
+    empty: '<gray>There are no commands to show you.'
+  help-status: '<gray>see the pieces of the family, their version and state'
+  help-doctor: '<gray>diagnose Kaku and every piece'
+  help-help: '<gray>the commands of the whole family'
+  help-reload: '<gray>reload Kaku, one piece or the whole family'
+  help-storage: '<gray>the shared storage and the YAML import'
+  reload:
+    reloaded: ' <green>✓ <white>{name} <dark_gray>· <gray>reloaded in {ms} ms'
+    failed: ' <red>✗ <white>{name} <dark_gray>· <gray>failed after {ms} ms: {detail}'
+    not-reloadable: ' <gray>- <white>{name} <dark_gray>· <gray>has nothing to reload from here'
+    not-running: ' <gray>- <white>{name} <dark_gray>· <gray>is not running'
+    busy: '<gray>Another reload is still running; try again in a moment.'
+    failed-all: '<red>The reload could not run; see the console.'
+  core:
+    config-reloaded: '<gray>Kaku''s config.yml was reloaded.'
+    config-broken: '<red>{problem}. <gray>config.yml was not reloaded; fix it and try again.'
+    ranks-reloaded: '<gray>Ranks: <white>{file}<gray> was reloaded ({count} rank(s)).'
+    ranks-problem: '<gray>Ranks: {problem}'
+    storage-reconnected: '<gray>Storage: reconnected to the new database settings; every plugin refreshed its data.'
+    storage-polling: '<gray>Storage: the polling interval was updated.'
+    storage-failed: '<red>Storage: the new database settings did not work; the previous connection is still in use (see the console).'
+    storage-restart: '<yellow>Storage: {keys} changed. That decides where the data lives, so it only applies after a full server restart.'
+  storage:
+    usage: '<gray>Usage: <white>/{label} storage [status | import [--dry-run] [--changed]]'
+    not-running: '<red>Kaku''s storage is not running.'
+    summary: '<gray>Storage: <white>{backend} <gray>({scope}) <dark_gray>· <gray>data folder {folder} <dark_gray>· <gray>server <white>{server}'
+    scope-network: shared across the network
+    scope-server: this server only
+    scope-files: local files
+    nothing-to-import: '<gray>Database.Enabled is false: there is nothing to import into.'
+    busy: '<gray>Another storage task is still running; try again in a moment.'
+    simulating: '<gray>Simulating the YAML -> database import...'
+    importing: '<gray>Importing YAML files into the database...'
+    task-failed: '<red>The storage task failed; see the console.'
+    nothing-waiting: '<gray>No YAML data files are waiting to be imported.'
+    dry-run-result: '<gray>Dry run: {done} file(s) would be imported, {failed} failed, {conflicts} conflict(s).'
+    import-result: '<gray>Import: {done} file(s) imported, {failed} failed, {conflicts} conflict(s).'
+    restart-advice: '<yellow>Restart the server when you can, so every feature starts from the imported data.'
+    status-line: '<dark_gray>   · <white>{namespace}<dark_gray> → <gray>{target}<dark_gray>: <gray>YAML {yaml} · SQL {sql} · {state}'
+    state-imported: '<green>imported {date}'
+    state-changed: '<gold>YAML changed after the import of {date}'
+    state-pending: '<gold>not imported'
+    state-empty: '<dark_gray>empty'
+    state-invalid: '<red>unreadable: {problem}'
+    result-line: '<dark_gray>   · <white>{namespace}<dark_gray>: {outcome}<dark_gray> — <green>{new} new<dark_gray>, <gray>{equal} identical<dark_gray>, <gold>{conflicts} conflicts'
+    outcome-imported: '<green>imported'
+    outcome-would-import: '<gold>would be imported'
+    outcome-already: '<gray>already imported'
+    outcome-changed: '<gold>changed after import, skipped (add --changed)'
+    outcome-empty: '<dark_gray>empty'
+    outcome-ignored: '<dark_gray>not a data file, ignored'
+    outcome-failed: '<red>not imported: {problem}'
+  reserve:
+    not-started: '<red>» {plugin} did not start, so {command} was not handled. Read the console from the very beginning to see why.'
+    parked: '<red>» The store is not running, so this purchase was SAVED, not delivered: <white>{command}<red>. It will be delivered when the store starts.'
+    lost: '<red>» The store is not running AND this purchase could not be saved: <white>{command}<red>. It was NOT recorded: give it by hand.'
+
+permissions-list:
+  descriptions:
+    kaku-admin: 'See which pieces of the family are running, diagnose them, reload them and manage the shared storage (/kaku)'
+    kaku-help: 'Read the commands of the whole family with /kaku help (not given to players by default; the owner can grant it)'

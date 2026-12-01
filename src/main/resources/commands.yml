@@ -1,0 +1,9 @@
+# Kaku - the commands with a fixed name. Kaku registers them itself when it has really
+# started (storage open), instead of the server doing it from plugin.yml before that.
+# This file is read from inside the jar; it is not copied to the plugin folder.
+commands:
+  kaku:
+    description: The front desk of the family - what is installed, its health and commands; reloads Kaku or any piece; shared storage
+    usage: /kaku [status | doctor [piece] | help [piece] [page] | reload [all | piece] | storage [status | import [--dry-run] [--changed]]]
+    # kaku.help only lets someone read the help; everything else needs kaku.admin.
+    permission: kaku.admin;kaku.help

@@ -1,0 +1,66 @@
+# =====================================================================================
+#  Kaku - the free core the whole family runs on (Chatalyst, Ichiba, Matsuri...).
+#  This file holds what the plugins SHARE. Today that is the storage: one storage per
+#  server, owned by Kaku, so every plugin reads and writes the same data.
+#
+#  Upgrading from a Chatalyst that kept these settings itself? The first time Kaku starts
+#  it copies the Database section of plugins/Chatalyst/config.yml here (nothing is removed
+#  there), and keeps using the data folder Chatalyst already had. Nothing is moved.
+#
+#  After editing: /kaku reload (connection settings) or a restart (see below).
+# =====================================================================================
+
+# -------------------------------------------------------------------------------------
+#  Database. If Enabled is false, everything is stored in YAML files (default).
+#  With Enabled true, player data (mutes, warnings, nicknames, chat color, toggles...) is
+#  stored in a database:
+#    Type SQLITE  local file <Data_Folder>/chatalyst.db (no server required).
+#    Type MYSQL   MySQL/MariaDB server (useful to SHARE data across multiple servers).
+#  /kaku reload can safely rotate MySQL Host/Port/Database/User/Password/SSL and
+#  Shared_Refresh_Seconds. Enabled, Type, Network_Shared, Server_Id and Data_Folder change
+#  where the data lives and therefore still require a full server restart.
+# -------------------------------------------------------------------------------------
+Database:
+  Enabled: false
+  Type: SQLITE
+  Host: localhost
+  Port: 3306
+  Database: chatalyst
+  User: root
+  Password: ""
+  # TLS for MySQL connections. One of: DISABLED, PREFERRED, REQUIRED, VERIFY_CA,
+  # VERIFY_IDENTITY. PREFERRED uses TLS when the server offers it (safe default that does
+  # not break local setups). For a remote MySQL use REQUIRED or stronger.
+  SSL_Mode: PREFERRED
+  # Network mode (only matters with a shared MySQL). YOU decide how it behaves:
+  #   Network_Shared: true   -> all servers share the same data. Reports, mutes, nicks,
+  #                             tickets, etc. are network-wide. Best for a single network.
+  #   Network_Shared: false  -> each server keeps its OWN data even on the same MySQL,
+  #                             kept apart by Server_Id. Best if servers should not mix.
+  # SQLite is always per-server (its own file). Leave Server_Id empty and it gets
+  # a random id saved in <Data_Folder>/server-id.txt: copy that file if you move the server.
+  # With Network_Shared true Redis gives immediate cache invalidations. A DB reconciliation
+  # poll also runs as a safety net, so temporary Redis outages never leave stale data forever.
+  Network_Shared: true
+  # Safety-net DB polling: every stored namespace is re-read once per this many seconds, one
+  # at a time. Changes already arrive at once through the proxy or Redis; this only catches a
+  # lost update. Use a lower value only if your servers share a database with neither of them.
+  Shared_Refresh_Seconds: 30
+  Server_Id: ""
+  # One-time YAML -> database import. When the database is enabled and <Data_Folder>/*.yml
+  # still holds data that was never imported, each file is copied into its real SQL
+  # namespace on startup, before any plugin reads it. Existing SQL rows are NEVER
+  # overwritten (a different value is kept and logged as a conflict), the YAML files are
+  # never modified, and each file is imported all-or-nothing. Imports are recorded in the
+  # database and in <Data_Folder>/.sql-import.json so they never repeat; a YAML file edited
+  # after its import is reported, not re-imported. Check it with /kaku storage and preview
+  # with /kaku storage import --dry-run. false = only import by command.
+  Import_Yaml_On_Start: true
+  # Where the data files live (YAML files, chatalyst.db, server-id.txt), relative to the
+  # server folder. Leave it empty and Kaku decides ONCE, on its first start, and writes the
+  # answer here so it never changes on its own:
+  #   - plugins/Chatalyst/data if Chatalyst already had data there (upgrades keep their data
+  #     exactly where it was: nothing is moved or copied);
+  #   - plugins/Kaku/data on a new server.
+  # Change it only with the server stopped, after moving the files yourself.
+  Data_Folder: ""

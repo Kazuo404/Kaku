@@ -1,0 +1,77 @@
+# =====================================================================================
+#  Kaku — rank catalog. The ranks of your server, described ONCE for the whole family.
+# =====================================================================================
+#  Who reads this file:
+#    - Chatalyst: the Discord rank sync, the rank shop and the Tebex delivery.
+#    - Matsuri: the LuckPerms group behind a rank prize of a giveaway.
+#  Every plugin reads it from here, so none of them needs another one installed. Edit it
+#  here and run /kaku reload (the plugins that read it refresh by themselves).
+#
+#  If you came from a Chatalyst that had this section in plugins/Chatalyst/integrations.yml,
+#  Kaku copied it here once, the first time it started. Nothing was removed from there.
+# =====================================================================================
+
+# -------------------------------------------------------------------------------------
+#  CENTRAL RANK CATALOG — one source of truth for LuckPerms, Discord and Tebex.
+#
+#  The YAML key is the stable Rank ID. LuckPerms_Group is the exact group created
+#  in LuckPerms; Discord_Role_Id is copied from Discord Developer Mode. Higher
+#  Discord_Priority orders the ranks (and picks the single role when
+#  Discord.Rank_Sync.Exclusive_Discord_Roles is true). Tebex_Enabled decides which IDs may be
+#  delivered by store commands.
+#  Discord_Control (optional, default FULL) limits what a Discord role edit does to this rank
+#  in LuckPerms: FULL = adding the role gives the rank and removing it takes it away;
+#  REMOVE = only removing works; NONE = Discord never changes it (use it for owner ranks).
+#  Minecraft always pushes to Discord whatever this says.
+#
+#  Example:
+#  Rank_Catalog:
+#    owner:
+#      LuckPerms_Group: "owner"
+#      Discord_Role_Id: "111111111111111111"
+#      Discord_Priority: 1000
+#      Tebex_Enabled: false
+#      Tebex_Duration: "permanent"
+#      Presentation:
+#        Use_Global: true
+#      Shop:
+#        Visible: false
+#    vip:
+#      LuckPerms_Group: "vip"
+#      Discord_Role_Id: "222222222222222222"
+#      Discord_Priority: 100
+#      Tebex_Enabled: true
+#      Tebex_Duration: "permanent"
+#      # Set Use_Global: false and override only the desired leaves for this Rank ID.
+#      Presentation:
+#        Use_Global: false
+#        Preset: "FANCY"
+#        Audience: "GLOBAL"
+#        Chat:
+#          Message: "<white>✦ {player} upgraded to {rank_id}!</white>"
+#      # Player-facing card shown by /ranks. Use the exact HTTPS URL of this package.
+#      Shop:
+#        Visible: true
+#        Display_Name: "<white><bold>VIP</bold></white>"
+#        Description:
+#          - "<gray>Exclusive chat colors and cosmetics"
+#          - "<gray>Supports the server"
+#        # Vanilla material (EMERALD) or ItemsAdder namespaced ID (myserver:vip_icon).
+#        Icon: EMERALD
+#        Price: "$9.99 USD"
+#        Purchase_Url: "https://your-store.tebex.io/package/1234567"
+#        Order: 10
+#        Featured: true
+#        View_Permission: ""
+#        # Preview: what the buyer sees BEFORE paying. Clicking a card opens it; the
+#        # purchase button lives inside, so a misclick in the shop cannot fire a link.
+#        # A rank's perks live in LuckPerms and other plugins, so there is nothing to
+#        # derive automatically — write here exactly what you are promising. A good with
+#        # no Preview gets one generated from the items it really delivers.
+#        Preview:
+#          - Icon: DIAMOND_HELMET
+#            Name: "<white>Rank prefix"
+#            Lore:
+#              - "<gray>Shown in chat and the tab list"
+# -------------------------------------------------------------------------------------
+Rank_Catalog: {}

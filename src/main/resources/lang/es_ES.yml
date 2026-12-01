@@ -1,0 +1,175 @@
+# Kaku - textos base que comparten todos los plugins de la familia (menús, respuestas comunes).
+# Si un plugin tiene la misma clave en su propia carpeta lang/, la suya gana a este archivo.
+gui:
+  shulker-title: <dark_gray>Shulker <gray>· {player}
+common:
+  items-dropped: '<dark_gray>» <gray>No cabía todo en tu inventario: el resto está en el suelo, a tus pies.'
+  items-held: '<dark_gray>» <gray>Tienes objetos esperando: los recibirás al reaparecer.'
+  items-held-delivered: '<dark_gray>» <gray>Recibiste los objetos que te esperaban.'
+  no-permission: <gray>No tienes permiso.
+  players-only: <gray>Solo jugadores.
+  invalid-number: <gray>Número inválido.
+  unknown-player: '<gray>Jugador desconocido: <white>{player}'
+  player-offline: <gray>Ese jugador no está conectado.
+ui-navigation:
+  home:
+    name: '<white><bold>✦ Centro de control</bold></white>'
+    lore:
+    - ''
+    - '<gray>Regresa al centro principal categorizado.'
+    - '<dark_gray>◆ <white>Clic para ir al inicio'
+  back:
+    name: '<white><bold>← Volver</bold></white>'
+    lore:
+    - ''
+    - '<gray>Regresa a la vista anterior.'
+    - '<dark_gray>◆ <white>Clic para volver'
+  previous:
+    name: '<white><bold>← Página anterior</bold></white>'
+    lore:
+    - ''
+    - '<gray>Explora los resultados anteriores.'
+    - '<dark_gray>◆ <white>Página {page} de {pages}'
+  next:
+    name: '<white><bold>Página siguiente →</bold></white>'
+    lore:
+    - ''
+    - '<gray>Continúa por los resultados disponibles.'
+    - '<dark_gray>◆ <white>Página {page} de {pages}'
+  no-previous:
+    name: '<dark_gray><bold>← Primera página</bold>'
+    lore:
+    - ''
+    - '<dark_gray>No hay resultados anteriores.'
+    - '<dark_gray>◆ <dark_gray>Página {page} de {pages}'
+  no-next:
+    name: '<dark_gray><bold>Última página →</bold>'
+    lore:
+    - ''
+    - '<dark_gray>No hay más resultados.'
+    - '<dark_gray>◆ <dark_gray>Página {page} de {pages}'
+  page:
+    name: '<white><bold>✦ Página {page} / {pages}</bold></white>'
+    lore:
+    - ''
+    - '<gray>Tu posición actual dentro de esta colección.'
+    - '<dark_gray>◆ <yellow>Usa las flechas para navegar'
+  unavailable:
+    name: '<dark_gray>No disponible'
+    lore:
+    - ''
+    - '<dark_gray>No tienes acceso a esta opción o no está activa en este servidor.'
+  preview:
+    name: '<yellow>Vista previa'
+    lore:
+    - ''
+    - '<gray>Observa el resultado final antes de aplicarlo.'
+    - '<dark_gray>◆ <white>Clic para previsualizar'
+  close:
+    name: '<gray>Cerrar'
+    lore:
+    - ''
+    - '<gray>Cierra este menú.'
+    - '<dark_gray>◆ <white>Clic para cerrar'
+  refresh:
+    name: '<white><bold>⟳ Actualizar datos</bold></white>'
+    lore:
+    - ''
+    - '<gray>Solicita la información más reciente disponible.'
+    - '<dark_gray>◆ <white>Clic para actualizar'
+menu:
+  category-count: '<dark_gray>{count} dentro'
+  category-more: '…y {count} más'
+  category-open: Clic para abrir
+  category-other: Sin categoría
+pagination:
+  previous: '<yellow>[← Anterior]'
+  next: '<yellow>[Siguiente →]'
+  page: '<dark_gray>Página <white>{page}<dark_gray>/<white>{pages}'
+  hover-page: '<gray>Ir a la página <white>{page}'
+kaku:
+  usage: '<gray>Uso: <white>/{label} [status | doctor [pieza] | help [pieza] [página] | reload [all | pieza] | storage [status | import [--dry-run] [--changed]]]'
+  unknown-piece: '<gray>No hay ninguna pieza llamada <white>{piece}<gray>. Disponibles: <white>{pieces}<gray>.'
+  status:
+    header: '<dark_gray>✦ <white><bold>Kaku</bold></white> <gray>{version} <dark_gray>· <gray>API {api} <dark_gray>· <gray>{count} pieza(s) de la familia'
+    line: ' <dark_gray>- <white>{name} <gray>{version} <dark_gray>· {state}'
+    fault: '     <red>! <gray>{fault}'
+    none: ' <gray>Aún no hay ningún plugin de la familia instalado. Kaku no hace nada por sí solo.'
+    storage: ' <gray>Almacenamiento: <white>{backend} <dark_gray>· <gray>{folder} <dark_gray>· <gray>servidor <white>{server}'
+  state:
+    running: '<green>en marcha'
+    faulty: '<red>en marcha, con errores'
+    legacy: '<yellow>en marcha, pero no informa a /kaku'
+    not-started: '<red>no arrancó'
+  doctor:
+    header: '<dark_gray>✦ <white><bold>Doctor de la familia</bold></white>'
+    section: '<dark_gray>» <white>{name}'
+    ok: '   <green>✓ <gray>Nada que avisar.'
+    problem: '   <yellow>! <gray>{problem}'
+    could-not-run: '   <red>✗ <gray>Alguna comprobación no pudo ejecutarse: {reason}'
+  help:
+    title: '<dark_gray>✦ <white><bold>Comandos de la familia</bold></white> <dark_gray>· <gray>{count} disponibles <dark_gray>· <gray>página <white>{page}<gray>/<white>{pages}'
+    piece: '<dark_gray>✦ <white><bold>{piece}</bold>'
+    row: '   <yellow>{command} <dark_gray>· <gray>{description}'
+    hover: '<white>Clic para poner este comando en el chat'
+    empty: '<gray>No hay comandos que mostrarte.'
+  help-status: '<gray>ver las piezas de la familia, su versión y su estado'
+  help-doctor: '<gray>diagnosticar Kaku y cada pieza'
+  help-help: '<gray>los comandos de toda la familia'
+  help-reload: '<gray>recargar Kaku, una pieza o toda la familia'
+  help-storage: '<gray>el almacenamiento compartido y la importación de YAML'
+  reload:
+    reloaded: ' <green>✓ <white>{name} <dark_gray>· <gray>recargado en {ms} ms'
+    failed: ' <red>✗ <white>{name} <dark_gray>· <gray>falló tras {ms} ms: {detail}'
+    not-reloadable: ' <gray>- <white>{name} <dark_gray>· <gray>no tiene nada que recargar desde aquí'
+    not-running: ' <gray>- <white>{name} <dark_gray>· <gray>no está en marcha'
+    busy: '<gray>Ya hay otra recarga en marcha; prueba de nuevo en un momento.'
+    failed-all: '<red>La recarga no pudo ejecutarse; mira la consola.'
+  core:
+    config-reloaded: '<gray>Se recargó el config.yml de Kaku.'
+    config-broken: '<red>{problem}. <gray>No se recargó config.yml; arréglalo y vuelve a probar.'
+    ranks-reloaded: '<gray>Rangos: se recargó <white>{file}<gray> ({count} rango(s)).'
+    ranks-problem: '<gray>Rangos: {problem}'
+    storage-reconnected: '<gray>Almacenamiento: reconectado con los nuevos ajustes de la base de datos; cada plugin refrescó sus datos.'
+    storage-polling: '<gray>Almacenamiento: se actualizó el intervalo de sondeo.'
+    storage-failed: '<red>Almacenamiento: los nuevos ajustes de la base de datos no funcionaron; se sigue usando la conexión anterior (mira la consola).'
+    storage-restart: '<yellow>Almacenamiento: cambió {keys}. Eso decide dónde viven los datos, así que solo se aplica tras reiniciar el servidor del todo.'
+  storage:
+    usage: '<gray>Uso: <white>/{label} storage [status | import [--dry-run] [--changed]]'
+    not-running: '<red>El almacenamiento de Kaku no está en marcha.'
+    summary: '<gray>Almacenamiento: <white>{backend} <gray>({scope}) <dark_gray>· <gray>carpeta de datos {folder} <dark_gray>· <gray>servidor <white>{server}'
+    scope-network: compartido en toda la red
+    scope-server: solo este servidor
+    scope-files: archivos locales
+    nothing-to-import: '<gray>Database.Enabled es false: no hay dónde importar.'
+    busy: '<gray>Hay otra tarea de almacenamiento en marcha; prueba de nuevo en un momento.'
+    simulating: '<gray>Simulando la importación de YAML a la base de datos...'
+    importing: '<gray>Importando los archivos YAML a la base de datos...'
+    task-failed: '<red>La tarea de almacenamiento falló; mira la consola.'
+    nothing-waiting: '<gray>No hay archivos de datos YAML esperando a importarse.'
+    dry-run-result: '<gray>Simulacro: se importarían {done} archivo(s), {failed} fallaron, {conflicts} conflicto(s).'
+    import-result: '<gray>Importación: {done} archivo(s) importados, {failed} fallaron, {conflicts} conflicto(s).'
+    restart-advice: '<yellow>Reinicia el servidor cuando puedas, para que cada función arranque con los datos importados.'
+    status-line: '<dark_gray>   · <white>{namespace}<dark_gray> → <gray>{target}<dark_gray>: <gray>YAML {yaml} · SQL {sql} · {state}'
+    state-imported: '<green>importado {date}'
+    state-changed: '<gold>YAML cambiado tras la importación del {date}'
+    state-pending: '<gold>sin importar'
+    state-empty: '<dark_gray>vacío'
+    state-invalid: '<red>ilegible: {problem}'
+    result-line: '<dark_gray>   · <white>{namespace}<dark_gray>: {outcome}<dark_gray> — <green>{new} nuevas<dark_gray>, <gray>{equal} iguales<dark_gray>, <gold>{conflicts} conflictos'
+    outcome-imported: '<green>importado'
+    outcome-would-import: '<gold>se importaría'
+    outcome-already: '<gray>ya importado'
+    outcome-changed: '<gold>cambiado tras importar, omitido (añade --changed)'
+    outcome-empty: '<dark_gray>vacío'
+    outcome-ignored: '<dark_gray>no es un archivo de datos, ignorado'
+    outcome-failed: '<red>sin importar: {problem}'
+  reserve:
+    not-started: '<red>» {plugin} no arrancó, así que {command} no se atendió. Mira la consola desde el principio para ver por qué.'
+    parked: '<red>» La tienda no está en marcha, así que esta compra se GUARDÓ, no se entregó: <white>{command}<red>. Se entregará cuando la tienda arranque.'
+    lost: '<red>» La tienda no está en marcha Y esta compra no se pudo guardar: <white>{command}<red>. NO quedó registrada: dala a mano.'
+
+permissions-list:
+  descriptions:
+    kaku-admin: 'Mira qué piezas de la familia están en marcha, las diagnostica, las recarga y gestiona el almacenamiento compartido (/kaku)'
+    kaku-help: 'Lee los comandos de toda la familia con /kaku help (no se da a los jugadores por defecto; el dueño puede concederlo)'

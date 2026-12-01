@@ -1,0 +1,46 @@
+Kaku Free License
+Copyright (c) 2025-2026 DevKazuo. All rights reserved.
+
+Kaku ("the Software") is the free core that the DevKazuo family of Minecraft plugins
+(Chatalyst, Ichiba, Matsuri, Kanban, Mado, Hashi and others) runs on.
+
+1. Using it is free
+   You may download the official build of Kaku from this repository's Releases page and
+   run it, free of charge, on any number of Minecraft servers, commercial or not.
+
+2. Reading the source
+   You may view and read the source code in this repository, and quote short excerpts in
+   discussions, bug reports or reviews, with attribution.
+
+3. Building on it
+   Plugins that only call Kaku's public API (the packages dev.chatalyst.core,
+   dev.chatalyst.core.spi and their sub-packages) are not derivative works and may be
+   written, distributed and sold freely.
+
+4. Not permitted, without prior written permission from the copyright holder
+   a) redistributing the Software, in source or binary form, modified or not (link to this
+      repository's Releases page instead);
+   b) modifying the Software or creating derivative works from it, including porting its
+      code into other plugins or projects;
+   c) selling the Software, or charging for access to it.
+
+5. A fork created by GitHub's own interface exists only because GitHub's Terms of Service
+   allow viewing and forking public repositories on GitHub. It grants no rights beyond
+   sections 1 to 3.
+
+6. THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT SHALL THE
+   COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+   SOFTWARE OR ITS USE.
+
+Any use not expressly permitted above is prohibited.
+
+---------------------------------------------------------------------------------------
+
+Licencia gratuita de Kaku (resumen en español; manda el texto en inglés)
+
+Kaku es gratis: puedes descargar la versión oficial desde la página de Releases de este
+repositorio y usarla sin pagar en cuantos servidores quieras, comerciales o no. Puedes leer
+el código. Los plugins que solo usan la API pública de Kaku (dev.chatalyst.core y
+dev.chatalyst.core.spi) se pueden escribir, distribuir y vender libremente. No puedes
+redistribuir Kaku (enlaza a Releases), modificarlo, hacer obras derivadas ni venderlo sin
+permiso por escrito. Se entrega "tal cual", sin garantía.
