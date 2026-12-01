@@ -1,0 +1,363 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Storage &amp; database · Kaku Docs</title>
+  <meta name="description" content="Where the plugins of the family keep their data. Kaku owns the storage, with YAML by default, SQLite for a single server, or MySQL to share data across a network, with safe live reloads.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/storage">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/storage">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/storage">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/storage">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="Storage &amp; database">
+  <meta property="og:description" content="Where the plugins of the family keep their data. Kaku owns the storage, with YAML by default, SQLite for a single server, or MySQL to share data across a network, with safe live reloads.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/storage.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/storage" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">The core</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link" href="family">Manage the family</a><a class="nav-link" href="upgrading">Updating</a><a class="nav-link" href="privacy">Privacy</a><a class="nav-link" href="faq">FAQ</a><a class="nav-link" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link is-active" aria-current="page" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#kaku-owns-the-storage">Kaku owns the storage</a></li><li class="toc-h2"><a href="#choosing-a-backend">Choosing a backend</a></li><li class="toc-h2"><a href="#configuration">Configuration</a></li><li class="toc-h2"><a href="#where-the-data-lives">Where the data lives</a></li><li class="toc-h2"><a href="#server-identity">Server identity</a></li><li class="toc-h2"><a href="#network-mode">Network mode</a></li><li class="toc-h2"><a href="#how-data-is-kept-safe">How data is kept safe</a></li><li class="toc-h2"><a href="#reload-and-restart">Reload and restart</a></li><li class="toc-h2"><a href="#moving-from-yaml-to-a-database">Moving from YAML to a database</a></li><li class="toc-h2"><a href="#updating-from-chatalyst-100">Updating from Chatalyst 1.0.0</a></li><li class="toc-h3"><a href="#if-you-delete-kakus-config-file">If you delete Kaku's config file</a></li><li class="toc-h2"><a href="#when-kaku-does-not-start">When Kaku does not start</a></li><li class="toc-h2"><a href="#other-changes-of-backend">Other changes of backend</a></li><li class="toc-h2"><a href="#other-files">Other files</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">The core</p><h1>Storage &amp; database</h1><p class="lead">Where the plugins of the family keep their data. Kaku owns the storage, with YAML by default, SQLite for a single server, or MySQL to share data across a network, with safe live reloads.</p></header>
+<article class="prose">
+<p>The plugins of the family save player data such as mutes, warnings, nicknames, chat colors, toggles, mail, reports and purchases. Out of the box they use plain YAML files and need nothing else. For bigger servers you can switch to SQLite, and for a network you can point every server to the same MySQL or MariaDB database so the data is shared.</p>
+<p>Your choice does not change how any feature works; only where the data lives.</p>
+<h2 id="kaku-owns-the-storage"><a class="anchor" href="#kaku-owns-the-storage" aria-hidden="true">#</a>Kaku owns the storage</h2>
+<p>The storage belongs to <strong>Kaku</strong>, the free core, and its settings live in <code>plugins/Kaku/config.yml</code>. There is one storage per server, and every plugin of the family reads and writes through it. You set it up once, in one place.</p>
+<p>Older versions kept these settings in <code>plugins/Chatalyst/config.yml</code>. If you are updating from one of them, see <a href="#updating-from-chatalyst-100">updating from Chatalyst 1.0.0</a>. A new server has nothing to move: Kaku creates its own file.</p>
+<p>Kaku brings the SQLite and MySQL drivers (Paper downloads them for Kaku on the first start), so there is nothing for you to install.</p>
+<h2 id="choosing-a-backend"><a class="anchor" href="#choosing-a-backend" aria-hidden="true">#</a>Choosing a backend</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Backend</th>
+<th>Setting</th>
+<th>Best for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YAML</td>
+<td><code>Enabled: false</code> (default)</td>
+<td>Small and medium servers. Files in the data folder (see <a href="#where-the-data-lives">where the data lives</a>)</td>
+</tr>
+<tr>
+<td>SQLite</td>
+<td><code>Enabled: true</code>, <code>Type: SQLITE</code></td>
+<td>A single server with a lot of data. One file, <code>chatalyst.db</code>, in the data folder, no database server needed</td>
+</tr>
+<tr>
+<td>MySQL / MariaDB</td>
+<td><code>Enabled: true</code>, <code>Type: MYSQL</code></td>
+<td>Networks that want to share data between servers</td>
+</tr>
+</tbody></table></div>
+<h2 id="configuration"><a class="anchor" href="#configuration" aria-hidden="true">#</a>Configuration</h2>
+<p>In <code>plugins/Kaku/config.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Database:
+  Enabled: false
+  Type: SQLITE
+  Host: localhost
+  Port: 3306
+  Database: chatalyst
+  User: root
+  Password: &quot;&quot;
+  SSL_Mode: PREFERRED
+  Network_Shared: true
+  Shared_Refresh_Seconds: 30
+  Server_Id: &quot;&quot;
+  Import_Yaml_On_Start: true
+  Data_Folder: &quot;&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td><code>false</code> stores everything in YAML files</td>
+</tr>
+<tr>
+<td><code>Type</code></td>
+<td><code>SQLITE</code></td>
+<td><code>SQLITE</code> or <code>MYSQL</code></td>
+</tr>
+<tr>
+<td><code>Host</code> / <code>Port</code> / <code>Database</code> / <code>User</code> / <code>Password</code></td>
+<td><code>localhost</code> / <code>3306</code> / <code>chatalyst</code> / <code>root</code> / <code>&quot;&quot;</code></td>
+<td>MySQL connection</td>
+</tr>
+<tr>
+<td><code>SSL_Mode</code></td>
+<td><code>PREFERRED</code></td>
+<td><code>DISABLED</code>, <code>PREFERRED</code>, <code>REQUIRED</code>, <code>VERIFY_CA</code> or <code>VERIFY_IDENTITY</code>. <code>PREFERRED</code> uses TLS when the server offers it. Use <code>REQUIRED</code> or stronger for a remote MySQL</td>
+</tr>
+<tr>
+<td><code>Network_Shared</code></td>
+<td><code>true</code></td>
+<td>With a shared MySQL: <code>true</code> shares the data between servers, <code>false</code> keeps each server&#39;s data apart</td>
+</tr>
+<tr>
+<td><code>Shared_Refresh_Seconds</code></td>
+<td><code>30</code></td>
+<td>How often a shared database is re-read as a safety net</td>
+</tr>
+<tr>
+<td><code>Server_Id</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>This server&#39;s name for storage. Empty creates a random one and saves it in <code>server-id.txt</code> in the data folder</td>
+</tr>
+<tr>
+<td><code>Import_Yaml_On_Start</code></td>
+<td><code>true</code></td>
+<td>Copies your YAML data into the database on the first start with it. See <a href="#moving-from-yaml-to-a-database">moving from YAML to a database</a></td>
+</tr>
+<tr>
+<td><code>Data_Folder</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Where the data files live, relative to the server folder. Empty lets Kaku decide once and write the answer here. See <a href="#where-the-data-lives">where the data lives</a></td>
+</tr>
+</tbody></table></div>
+<h2 id="where-the-data-lives"><a class="anchor" href="#where-the-data-lives" aria-hidden="true">#</a>Where the data lives</h2>
+<p><code>Data_Folder</code> holds the YAML files, the SQLite file <code>chatalyst.db</code> and <code>server-id.txt</code>. Kaku decides it <strong>once</strong>, on its first start, and writes the answer in <code>Data_Folder</code> so it never changes on its own:</p>
+<ul>
+<li><strong><code>plugins/Chatalyst/data</code></strong> if Chatalyst already had data there. An updated server keeps its data exactly where it was. Nothing is moved or copied.</li>
+<li><strong><code>plugins/Kaku/data</code></strong> on a new server.</li>
+</ul>
+<p>The console says which one it chose:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Storage data folder: plugins/Chatalyst/data (the data Chatalyst already had stays where it is; nothing was moved or copied). Saved as Database.Data_Folder in config.yml.</code></pre></div>
+<p>A new server says <code>Storage data folder: plugins/Kaku/data (new). Saved as Database.Data_Folder in config.yml.</code> instead.</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Change <code>Data_Folder</code> only with the server stopped, and only after you have moved the files yourself. Kaku never moves them for you. A change needs a full restart.</p>
+</div>
+<h2 id="server-identity"><a class="anchor" href="#server-identity" aria-hidden="true">#</a>Server identity</h2>
+<p>Some data belongs to one server, so each server needs a name. If you leave <code>Server_Id</code> empty, Kaku creates one the first time it is needed and writes it to <code>server-id.txt</code> in the data folder (<code>plugins/Chatalyst/data/server-id.txt</code> on an updated server, <code>plugins/Kaku/data/server-id.txt</code> on a new one).</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Copy <code>server-id.txt</code> along with the rest of the data folder when you move a server. Without it the server gets a new name and cannot find its own data. Do not copy it to a second server that shares the same database: two servers must never have the same name.</p>
+</div>
+<h2 id="network-mode"><a class="anchor" href="#network-mode" aria-hidden="true">#</a>Network mode</h2>
+<p>With several servers on the same MySQL, <code>Network_Shared</code> decides how they behave:</p>
+<ul>
+<li><strong><code>true</code></strong>: reports, mutes, nicknames, mail, tickets and toggles are the same on every server. Best for one network.</li>
+<li><strong><code>false</code></strong>: each server keeps its own data on the same database, kept apart by <code>Server_Id</code>.</li>
+</ul>
+<p>Every server needs its own <code>Server_Id</code>, automatic or written by you. Even with sharing on, some data stays per server on purpose, such as the <a href="../../ichiba/en/market">market</a>, so the same listing can never be sold on two servers.</p>
+<p>With sharing on, each server re-reads the database every <code>Shared_Refresh_Seconds</code>. Add <a href="network#redis">Redis</a> for instant updates: a report claimed on one server shows on the others right away.</p>
+<p>SQLite is always per server, because it is a local file.</p>
+<h2 id="how-data-is-kept-safe"><a class="anchor" href="#how-data-is-kept-safe" aria-hidden="true">#</a>How data is kept safe</h2>
+<ul>
+<li><strong>Writes are batched.</strong> Changes update memory at once and are written in the background every couple of seconds. A batch that fails stays queued and is retried, and everything is written on shutdown.</li>
+<li><strong>No lost updates between servers.</strong> Operations that two servers might do at the same moment (claiming a report, replying to a ticket, adding mail) are checked against the database and retried with the new value instead of overwriting it.</li>
+<li><strong>Atomic files.</strong> YAML files are written to a temporary file first and then moved into place, so a crash never leaves a half-written file. A file that cannot be read is kept as <code>&lt;name&gt;.corrupt-&lt;time&gt;.yml</code> instead of being overwritten.</li>
+<li><strong>Fail-closed on startup.</strong> If the configured database cannot be reached, Kaku does not start with empty YAML files. That would create a second, empty version of your data and could overwrite the real one when MySQL comes back. See <a href="#when-kaku-does-not-start">when Kaku does not start</a>.</li>
+</ul>
+<h2 id="reload-and-restart"><a class="anchor" href="#reload-and-restart" aria-hidden="true">#</a>Reload and restart</h2>
+<p>After editing <code>plugins/Kaku/config.yml</code>, run <code>/kaku reload</code>. It checks the file before reading it: if the file has a mistake, nothing is reloaded and the command tells you so.</p>
+<p>These MySQL changes apply live, without a restart: <code>Host</code>, <code>Port</code>, <code>Database</code>, <code>User</code>, <code>Password</code>, <code>SSL_Mode</code> and <code>Shared_Refresh_Seconds</code>. Kaku pauses storage for a moment, writes everything pending, tests the new connection and switches to it. If anything fails, the previous connection is restored. Every plugin of the family refreshes its data after a switch.</p>
+<p>These need a full server restart, because they change where the data is or how it is named: <code>Enabled</code>, <code>Type</code>, <code>Network_Shared</code>, <code>Server_Id</code> and <code>Data_Folder</code>. The reload tells you so and keeps the current storage active.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What you see</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Kaku&#39;s config.yml was reloaded.</code></td>
+<td>The file was read and nothing about the connection changed.</td>
+</tr>
+<tr>
+<td><code>Storage: reconnected to the new database settings; every plugin refreshed its data.</code></td>
+<td>The new MySQL settings work and are in use.</td>
+</tr>
+<tr>
+<td><code>Storage: Database.Type changed. That decides where the data lives, so it only applies after a full server restart.</code></td>
+<td>You changed <code>Type</code> (or another setting from the list above). Restart the server.</td>
+</tr>
+<tr>
+<td><code>Storage: the new database settings did not work; the previous connection is still in use (see the console).</code></td>
+<td>The new settings failed. The old connection keeps working. Fix them and reload again.</td>
+</tr>
+</tbody></table></div>
+<p><code>/chatalyst reload</code> no longer touches the storage: it only reloads Chatalyst&#39;s own files.</p>
+<h2 id="moving-from-yaml-to-a-database"><a class="anchor" href="#moving-from-yaml-to-a-database" aria-hidden="true">#</a>Moving from YAML to a database</h2>
+<p>Back up the server, set <code>Database.Enabled: true</code> in <code>plugins/Kaku/config.yml</code> and restart. With <code>Import_Yaml_On_Start: true</code>, Kaku copies each file in the data folder into the database before any plugin reads it.</p>
+<ul>
+<li>Your YAML files are never changed or deleted.</li>
+<li>Data already in the database is never overwritten. A different value is kept and reported as a conflict.</li>
+<li>Each file is copied completely or not at all, and only once.</li>
+</ul>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/kaku storage status</code></td>
+<td>Shows which files are imported and which are pending.</td>
+</tr>
+<tr>
+<td><code>/kaku storage import --dry-run</code></td>
+<td>Shows what an import would do, without writing.</td>
+</tr>
+<tr>
+<td><code>/kaku storage import</code></td>
+<td>Imports the pending files.</td>
+</tr>
+<tr>
+<td><code>/kaku storage import --changed</code></td>
+<td>Also adds new entries from files edited after their import.</td>
+</tr>
+</tbody></table></div>
+<p>These commands need <code>kaku.admin</code> or <code>chatalyst.admin</code> (operators have both). <code>/chatalyst storage</code> and <code>/kaku storage</code> are <strong>one and the same command</strong>, with one lock: two imports can never run at once (the second one answers <code>Another storage task is still running; try again in a moment.</code>). After an import, every plugin of the family refreshes its data, not only Chatalyst. Restart the server after an import by command, so every feature starts from the imported data. Set <code>Import_Yaml_On_Start: false</code> to import only by command.</p>
+<h2 id="updating-from-chatalyst-100"><a class="anchor" href="#updating-from-chatalyst-100" aria-hidden="true">#</a>Updating from Chatalyst 1.0.0</h2>
+<p>Chatalyst 1.0.0 kept the <code>Database</code> section in <code>plugins/Chatalyst/config.yml</code>. Now it lives in Kaku. You do not have to do anything, but this is what happens:</p>
+<ol>
+<li><p><strong>The first time the new Kaku starts</strong>, it copies the whole <code>Database</code> section of <code>plugins/Chatalyst/config.yml</code> into <code>plugins/Kaku/config.yml</code>. The console says:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Imported the Database section from plugins/Chatalyst/config.yml into plugins/Kaku/config.yml. Nothing was removed from plugins/Chatalyst; from now on the storage settings live in Kaku's file (/kaku reload).</code></pre></div>
+<p>Kaku leaves a small file, <code>plugins/Kaku/.imported-from-chatalyst</code>, to remember it is done. The import happens once.</p>
+</li>
+<li><p><strong>Nothing is removed</strong> from <code>plugins/Chatalyst/</code>, and <strong>no data is moved</strong>. The data stays where it was (see <a href="#where-the-data-lives">where the data lives</a>).</p>
+</li>
+<li><p><strong>From then on the copy in Chatalyst&#39;s <code>config.yml</code> is ignored.</strong> If it differs from Kaku&#39;s, Kaku warns you when it starts and on <code>/kaku reload</code>, and <code>/chatalyst reload</code> says the same to whoever ran it. Change the settings in Kaku&#39;s file. You can delete the old <code>Database</code> section from Chatalyst&#39;s file whenever you like; it does nothing.</p>
+</li>
+</ol>
+<p>If the import cannot finish, Kaku leaves <code>plugins/Kaku/.chatalyst-import-pending</code> and tries again on the next start.</p>
+<h3 id="if-you-delete-kakus-config-file"><a class="anchor" href="#if-you-delete-kakus-config-file" aria-hidden="true">#</a>If you delete Kaku&#39;s config file</h3>
+<p>Do not delete <code>plugins/Kaku/config.yml</code>. If you do, Kaku looks at the copy in <code>plugins/Chatalyst/config.yml</code>:</p>
+<ul>
+<li><strong>It says MySQL or SQLite (<code>Enabled: true</code>).</strong> Kaku does <strong>not</strong> start, because starting on empty YAML files would hide your real data. Restore <code>plugins/Kaku/config.yml</code> from your backup, or delete <code>plugins/Kaku/.imported-from-chatalyst</code> and restart to import the Chatalyst copy again.</li>
+<li><strong>It says YAML.</strong> Kaku recreates the factory <code>config.yml</code> and writes a warning in the console. Nothing is lost, because YAML is what the factory file uses.</li>
+</ul>
+<h2 id="when-kaku-does-not-start"><a class="anchor" href="#when-kaku-does-not-start" aria-hidden="true">#</a>When Kaku does not start</h2>
+<p>If Kaku cannot open the storage, it does not start, and <strong>no plugin of the family starts</strong> either, because they all need Kaku and its storage. Kaku writes a block like this in the console:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Kaku did NOT start.
+Kaku could not open its storage (MYSQL, data folder ...): ...</code></pre></div>
+<p>The reason follows, and the database password is never shown. The other plugins then say <code>Kaku is installed but did not start: see its own lines above.</code> and write nothing.</p>
+<p>These are the usual causes:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The MySQL server is down, or <code>Host</code>, <code>Port</code>, <code>User</code> or <code>Password</code> are wrong</td>
+<td>Fix the database or the values in <code>plugins/Kaku/config.yml</code> and restart.</td>
+</tr>
+<tr>
+<td><code>plugins/Kaku/config.yml</code> has a YAML mistake</td>
+<td>Fix the line, or delete the file to get the factory one back (read <a href="#if-you-delete-kakus-config-file">the section above</a> first), and restart.</td>
+</tr>
+<tr>
+<td>On the first import, <code>plugins/Chatalyst/config.yml</code> exists but cannot be read</td>
+<td>Kaku will not guess where your data lives. Repair that file, or create <code>plugins/Kaku/config.yml</code> yourself with the right <code>Database</code> section, and restart.</td>
+</tr>
+</tbody></table></div>
+<p>Nothing is written or changed while Kaku refuses to start. Fix the cause and restart.</p>
+<h2 id="other-changes-of-backend"><a class="anchor" href="#other-changes-of-backend" aria-hidden="true">#</a>Other changes of backend</h2>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>The import only goes from YAML to a database. Switching from SQLite to MySQL, or from a database back to YAML, does <strong>not</strong> copy your data. Back up the server first, or you start with empty or old player data on the new backend.</p>
+</div>
+<h2 id="other-files"><a class="anchor" href="#other-files" aria-hidden="true">#</a>Other files</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Folder</th>
+<th>What is inside</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The data folder (<code>Data_Folder</code>)</td>
+<td>Player data when using YAML, the SQLite file <code>chatalyst.db</code> and <code>server-id.txt</code></td>
+</tr>
+<tr>
+<td><code>plugins/Chatalyst/logs/</code></td>
+<td>Daily audit logs <code>chat-YYYY-MM-DD.log</code> (see <a href="../../chatalyst/en/spying#chat-logs">spy &amp; logs</a>)</td>
+</tr>
+</tbody></table></div>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>The only built-in move is from YAML to SQLite or MySQL.</li>
+<li>A shared database without Redis shows changes from other servers after at most <code>Shared_Refresh_Seconds</code>, not instantly.</li>
+<li>Marriages, with their shared chest and shared balance, are kept per server: even on a shared database, a couple married on one server is not married on the others.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="troubleshooting"><span>Previous</span><strong>Common problems</strong></a><a class="pager-next" href="network"><span>Next</span><strong>Proxy &amp; Redis networks</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

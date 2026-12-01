@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="kanban">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Carteles y hologramas · Docs de Kanban</title>
+  <meta name="description" content="Carteles flotantes que se crean en el juego con /cartel (texto, pixel art, murales de mapas, letras grandes, animaciones y clics) y texto de colores en carteles reales, todo parte de Kanban.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kanban/es/signs">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kanban/en/signs">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kanban/es/signs">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kanban/en/signs">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Kanban">
+  <meta property="og:title" content="Carteles y hologramas">
+  <meta property="og:description" content="Carteles flotantes que se crean en el juego con /cartel (texto, pixel art, murales de mapas, letras grandes, animaciones y clics) y texto de colores en carteles reales, todo parte de Kanban.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kanban/es/signs.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kanban/KANBAN_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#CBB994;--brand-deep:#695633;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kanban/es/" aria-label="Docs de Kanban">
+        <img class="brand-lockup" src="../../theme/brands/kanban/KANBAN_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/signs" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Kanban</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kanban/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Kanban</p><a class="nav-link" href="kanban">Kanban (lo que ven los jugadores)</a><a class="nav-link" href="nametags">Tab y nametags</a><a class="nav-link" href="tags">Tags, títulos y efectos</a><a class="nav-link is-active" aria-current="page" href="signs">Carteles y hologramas</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#carteles-flotantes">Carteles flotantes</a></li><li class="toc-h3"><a href="#presets-y-estilos">Presets y estilos</a></li><li class="toc-h3"><a href="#imagenes">Imágenes</a></li><li class="toc-h3"><a href="#permisos">Permisos</a></li><li class="toc-h2"><a href="#colores-en-carteles-reales">Colores en carteles reales</a></li><li class="toc-h2"><a href="#si-vienes-de-chatalyst">Si vienes de Chatalyst</a></li><li class="toc-h2"><a href="#limites">Límites</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Kanban</p><h1>Carteles y hologramas</h1><p class="lead">Carteles flotantes que se crean en el juego con /cartel (texto, pixel art, murales de mapas, letras grandes, animaciones y clics) y texto de colores en carteles reales, todo parte de Kanban.</p></header>
+<article class="prose">
+<p>Kanban (ver <a href="kanban">Kanban</a>) también dibuja los <strong>carteles</strong> de tu servidor: los <strong>carteles flotantes</strong> que se crean en el juego con <code>/cartel</code> y el <strong>texto de colores en carteles reales</strong> como ventaja de rango. Antes vivían dentro de Chatalyst; mira <a href="#si-vienes-de-chatalyst">Si vienes de Chatalyst</a>. Ninguno necesita Chatalyst: solo <strong>Kaku</strong> y <strong>Kanban</strong>.</p>
+<p>Las dos partes vienen <strong>apagadas</strong>. Enciéndelas en su archivo y ejecuta <code>/kanban reload</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Parte</th>
+<th>Interruptor</th>
+<th>Archivo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Carteles flotantes (<code>/cartel</code>)</td>
+<td><code>Holograms.Enabled: true</code></td>
+<td><code>plugins/Kanban/holograms.yml</code></td>
+</tr>
+<tr>
+<td>Colores en carteles reales</td>
+<td><code>Fancy_Signs.Enabled: true</code></td>
+<td><code>plugins/Kanban/signs.yml</code></td>
+</tr>
+</tbody></table></div>
+<h2 id="carteles-flotantes"><a class="anchor" href="#carteles-flotantes" aria-hidden="true">#</a>Carteles flotantes</h2>
+<p><code>/cartel</code> (también <code>/holo</code>, <code>/holograma</code>, <code>/hologram</code>, <code>/carteles</code>) crea carteles flotantes de texto, objetos, pixel art o un mural de mapas. <code>/cartel</code> sin argumentos abre el menú con la lista y <code>/cartel edit &lt;id&gt;</code> abre el editor de un cartel.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Holograms:
+  Enabled: true
+  Command: cartel
+  Command_Aliases: [holo, holograma, hologram, carteles]
+  Update_Interval_Ticks: 2
+  Activation_Range: 48
+  Default_Bedrock: geyser
+  Max_Holograms: 500</code></pre></div>
+<p>Una etiqueta que otro plugin ya tiene (DecentHolograms, FancyHolograms...) nunca se le quita: <code>/kanban:cartel</code> siempre funciona.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/cartel crear &lt;id&gt; [texto]</code></td>
+<td>Un cartel nuevo donde estás</td>
+</tr>
+<tr>
+<td><code>/cartel añadir</code>, <code>linea</code>, <code>insertar</code>, <code>quitar &lt;id&gt; ...</code></td>
+<td>Edita sus líneas (hasta 32 por cartel). <code>item:diamond</code> o <code>item:ia:espacio:id</code> (ItemsAdder) muestra un objeto</td>
+</tr>
+<tr>
+<td><code>/cartel opcion &lt;id&gt; &lt;opción&gt; &lt;valor&gt;</code></td>
+<td>Aspecto y movimiento: escala, fondo, sombra, alineación, orientación, brillo, distancia, giro, flotar... Mira todas con <code>/cartel opciones</code></td>
+</tr>
+<tr>
+<td><code>/cartel preset &lt;id&gt; &lt;preset&gt;</code></td>
+<td>Aplica un estilo guardado de <code>Hologram_Presets</code> (<code>/cartel presets</code>)</td>
+</tr>
+<tr>
+<td><code>/cartel animar &lt;id&gt; [línea] &lt;animación&gt;</code></td>
+<td><code>typewriter</code>, <code>expand</code>, <code>glitch</code>, <code>marquee</code>, <code>wave</code>, <code>frames</code>, <code>pulse</code>, <code>flash</code> o <code>countdown</code></td>
+</tr>
+<tr>
+<td><code>/cartel grande &lt;id&gt; &lt;color|color-color&gt; &lt;texto&gt; [scale:N]</code></td>
+<td>Letras grandes de fachada en una línea</td>
+</tr>
+<tr>
+<td><code>/cartel imagen &lt;id&gt; &lt;imagen&gt; [ancho]</code></td>
+<td>Pixel art dentro de un cartel flotante</td>
+</tr>
+<tr>
+<td><code>/cartel mural &lt;id&gt; &lt;imagen&gt; &lt;ancho&gt;x&lt;alto&gt; [ajustar|recortar|estirar] [brillo] [dither|sindither]</code></td>
+<td>Una pared de mapas (128x128 píxeles por bloque). <code>dither</code> suaviza los colores y <code>sindither</code> los deja planos. También se ve en Bedrock</td>
+</tr>
+<tr>
+<td><code>/cartel accion &lt;id&gt; &lt;player|console|message|none&gt; [valor]</code></td>
+<td>Qué hace un clic</td>
+</tr>
+<tr>
+<td><code>/cartel espera &lt;id&gt; &lt;segundos&gt;</code></td>
+<td>Cuánto hace esperar el cartel entre clics de un mismo jugador (de 0 a 3600)</td>
+</tr>
+<tr>
+<td><code>/cartel lista</code>, <code>recargar</code>, <code>ayuda</code></td>
+<td>La lista de carteles, recargar las imágenes y los ajustes, y la ayuda integrada</td>
+</tr>
+<tr>
+<td><code>/cartel mover</code>, <code>girar</code>, <code>copiar</code>, <code>tp</code>, <code>cerca</code>, <code>info</code>, <code>borrar</code></td>
+<td>Todo lo demás</td>
+</tr>
+<tr>
+<td><code>/cartel importar [radio] [simular]</code></td>
+<td>Convierte entidades <code>text_display</code> hechas a mano en carteles</td>
+</tr>
+</tbody></table></div>
+<p>Cada subcomando también tiene su nombre en inglés (<code>crear</code>/<code>create</code>, <code>borrar</code>/<code>delete</code>, <code>recargar</code>/<code>reload</code>...); usa el que prefieras. Cada línea es MiniMessage (<code>&lt;yellow&gt;</code>, <code>&lt;gradient:...&gt;</code>), un estilo con nombre (<code>&lt;casino&gt;TEXTO GRANDE</code>; los estilos de los <a href="#colores-en-carteles-reales">carteles de colores</a> también valen) o PlaceholderAPI (<code>%server_online%</code>, cada jugador ve su valor, que se refresca cada pocos segundos).</p>
+<p>Los carteles se guardan <strong>por servidor</strong> en <code>plugins/Kanban/data/holograms.yml</code> y los murales en <code>data/murals.yml</code>, no en la base de datos compartida de la red: un Lobby y un Survival tienen los dos un mundo llamado <code>world</code>. Las entidades nunca se guardan con el mundo: aparecen al cargar su chunk y desaparecen al descargarlo, así que una caída o una recarga no puede dejar duplicados.</p>
+<h3 id="presets-y-estilos"><a class="anchor" href="#presets-y-estilos" aria-hidden="true">#</a>Presets y estilos</h3>
+<p><code>Hologram_Presets</code> en <code>holograms.yml</code> son conjuntos de opciones con nombre: <code>fachada</code> (el cartel enorme de dos caras), <code>neon</code>, <code>informacion</code>, <code>tienda</code>, <code>vitrina</code> y <code>evento</code>. <code>Holograms.Styles</code> añade estilos de texto con nombre como <code>&lt;casino&gt;</code>. Las dos son colecciones tuyas: añade y quita entradas con libertad.</p>
+<h3 id="imagenes"><a class="anchor" href="#imagenes" aria-hidden="true">#</a>Imágenes</h3>
+<p>Pon archivos PNG, JPG o GIF (también animados) en <code>plugins/Kanban/images/</code> y usa el nombre del archivo en <code>/cartel imagen</code> o <code>/cartel mural</code>. Ejecuta <code>/cartel recargar</code> tras cambiar un archivo. Con <code>Images.Allow_Urls: true</code>, el staff con <code>kanban.hologram.image.url</code> también puede usar imágenes <code>https://</code>; se guardan en <code>images/cache/</code>. Los límites de tamaño (<code>Max_File_Kb</code>, <code>Max_Dimension</code>, <code>Max_Frames</code>, <code>Mural.Max_Maps</code>...) están en <code>holograms.yml</code>.</p>
+<h3 id="permisos"><a class="anchor" href="#permisos" aria-hidden="true">#</a>Permisos</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permiso</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>kanban.command.hologram</code></td>
+<td>op</td>
+<td>Usar <code>/cartel</code></td>
+</tr>
+<tr>
+<td><code>kanban.hologram.action</code></td>
+<td>op</td>
+<td>Dar a un cartel un clic que ejecuta un comando del jugador o un mensaje</td>
+</tr>
+<tr>
+<td><code>kanban.hologram.action.console</code></td>
+<td>op</td>
+<td>Dar un clic que ejecuta un comando de <strong>consola</strong></td>
+</tr>
+<tr>
+<td><code>kanban.hologram.image.url</code></td>
+<td>op</td>
+<td>Usar imágenes <code>https://</code></td>
+</tr>
+<tr>
+<td><code>kanban.hologram.cooldown.bypass</code></td>
+<td>nadie</td>
+<td>Pulsar carteles sin esperar su tiempo de recarga</td>
+</tr>
+</tbody></table></div>
+<p>Los nombres antiguos <code>chatalyst.command.hologram</code> y <code>chatalyst.hologram.*</code> siguen funcionando como alias, así que los permisos que ya diste en LuckPerms no hace falta cambiarlos.</p>
+<h2 id="colores-en-carteles-reales"><a class="anchor" href="#colores-en-carteles-reales" aria-hidden="true">#</a>Colores en carteles reales</h2>
+<p>Los jugadores con el rango adecuado pueden escribir colores, degradados y arcoíris en carteles de verdad.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Fancy_Signs:
+  Enabled: true
+  Permission: &quot;kanban.sign.colors&quot;
+  Styles:
+    galaxy:
+      Format: &quot;&lt;gradient:#6A00FF:#00D4FF:#FF4FD8&gt;&lt;bold&gt;{text}&lt;/bold&gt;&lt;/gradient&gt;&quot;
+    sunset:
+      Format: &quot;&lt;gradient:#FF512F:#F09819&gt;{text}&lt;/gradient&gt;&quot;</code></pre></div>
+<p>Una línea de cartel admite unos 15 caracteres, así que una etiqueta <code>&lt;gradient:...&gt;</code> completa no cabe cuando el jugador la escribe. Los estilos con nombre lo resuelven: <code>&lt;galaxy&gt;Hola</code> sí cabe. Kanban trae <code>galaxy</code>, <code>sunset</code>, <code>ocean</code>, <code>fire</code>, <code>mint</code>, <code>rose</code> e <code>ice</code>, y puedes añadir los tuyos.</p>
+<p>Un solo permiso, <code>kanban.sign.colors</code> (apagado para todos por defecto; el antiguo <code>chatalyst.sign.colors</code> sigue valiendo), desbloquea todos los colores, degradados, arcoíris y estilos con nombre. <code>kanban.sign.*</code> (op por defecto) también lo concede. Los jugadores pueden escribir <code>&amp;4&amp;lImportante</code>, <code>&lt;gradient:#ff0000:#0000ff&gt;Hola&lt;/gradient&gt;</code>, <code>&lt;rainbow&gt;Hola&lt;/rainbow&gt;</code> o un estilo con nombre como <code>&lt;galaxy&gt;Hola</code>. También valen <code>&lt;gradiente&gt;</code> y <code>&lt;degradado&gt;</code> para los degradados, y <code>&lt;arcoiris&gt;</code> o <code>&lt;multicolor&gt;</code> para el arcoíris. Solo se aceptan etiquetas visuales; los clics, los hovers y los comandos siempre se bloquean. Los nombres de estilo usan minúsculas, números, <code>_</code> o <code>-</code>, y su <code>Format</code> debe contener <code>{text}</code>.</p>
+<p>Si Mamori está instalado, los mismos nombres de estilo valen también en los motivos de expulsiones, baneos y silencios (<code>&lt;galaxy&gt;Motivo</code>): Mamori los lee de Kanban, así que un estilo que añadas aquí también vale allí. Dar formato a un motivo requiere <code>mamori.moderation.format</code> (de op por defecto; el antiguo <code>chatalyst.moderation.format</code> sigue valiendo); sin él, el motivo se guarda como texto plano. Sin Kanban esos motivos aceptan colores y degradados, pero no estilos con nombre.</p>
+<h2 id="si-vienes-de-chatalyst"><a class="anchor" href="#si-vienes-de-chatalyst" aria-hidden="true">#</a>Si vienes de Chatalyst</h2>
+<p>Las versiones anteriores de Chatalyst tenían dentro los carteles flotantes y los carteles de colores. La primera vez que Kanban arranca junto a una carpeta <code>plugins/Chatalyst/</code> copia lo que tenías a <code>plugins/Kanban/</code>: tus carteles y murales (<code>data/holograms.yml</code>, <code>data/murals.yml</code>), la carpeta <code>images/</code> (no la caché de descargas), los ajustes <code>Holograms</code>, <code>Hologram_Presets</code> y <code>Fancy_Signs</code> que difieran de los de fábrica, y los textos <code>holograms.*</code> y <code>fancy-signs.*</code> que hubieras cambiado. No se borra nada de <code>plugins/Chatalyst/</code>. Los carteles conservan su marca en el mundo, así que los que ya estaban puestos se reconocen y no se duplican. Desde entonces haz tus cambios en <code>plugins/Kanban/</code>.</p>
+<p>Kanban deja en <code>plugins/Kanban/</code> uno de dos archivos pequeños para recordar cómo fue la importación. Nunca tienes que crearlos, editarlos ni borrarlos.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th>Qué significa</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>.imported-holograms-from-chatalyst</code></td>
+<td>La importación terminó sin errores. Kanban no volverá a importar.</td>
+</tr>
+<tr>
+<td><code>.chatalyst-holograms-import-pending</code></td>
+<td>La importación empezó pero alguna parte falló. Kanban lo reintenta en el siguiente arranque.</td>
+</tr>
+</tbody></table></div>
+<h2 id="limites"><a class="anchor" href="#limites" aria-hidden="true">#</a>Límites</h2>
+<ul>
+<li>Un cartel tiene hasta 32 líneas y el servidor admite hasta <code>Max_Holograms</code> carteles.</li>
+<li>Geyser muestra el texto de un cartel flotante como un nombre flotante, sin escala, fondo ni orientación. <code>Default_Bedrock: respaldo</code> lo dibuja con armor stands para los jugadores de Bedrock y <code>ocultar</code> se lo esconde.</li>
+<li>El modo anónimo de Chatalyst no alcanza a los carteles hechos a mano ni a los hologramas que otros plugins dibujan con paquetes.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="tags"><span>Anterior</span><strong>Tags, títulos y efectos</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"kanban","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="KANBAN — Signboard">
+<title>KANBAN — Signboard</title>
+<desc>A carved signboard swings beneath a folded brushstroke. Single-ink symbol.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(384 384) scale(3.1300) translate(-101 -91)">
+<path fill-rule="evenodd" d="M33 86 C46 74 66 55 83 32 C90 22 94 13 95 7 C104 8 112 13 111 21 C109 32 97 40 86 47 C64 60 50 71 42 85 Z"/>
+<path fill-rule="evenodd" d="M113 30 C126 40 140 43 153 46 C168 49 174 56 172 68 L157 74 C160 64 155 60 146 55 C131 48 121 40 113 30 Z"/>
+<path fill-rule="evenodd" d="M14 81 C47 89 83 80 119 68 C146 59 169 58 190 60 C178 73 174 88 172 104 C170 119 164 128 147 133 C153 134 159 133 164 131 C159 141 152 146 141 148 C126 151 111 148 95 150 C62 153 37 161 14 173 C25 154 29 135 29 115 C29 100 24 90 14 81 Z M47 125 C64 111 85 101 109 99 C125 97 137 94 152 87 C143 101 128 109 111 112 C86 115 67 118 49 132 C51 127 51 125 47 125 Z"/>
+</g>
+</g>
+</svg>

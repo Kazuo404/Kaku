@@ -1,0 +1,370 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="mamori">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Reportes y soporte · Docs de Mamori</title>
+  <meta name="description" content="Deja que los jugadores reporten a otros con /report, gestiona cada reporte como un ticket y responde a &quot;¿hay algún admin?&quot; con un chat de soporte privado.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/mamori/es/reports">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/mamori/en/reports">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/mamori/es/reports">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/mamori/en/reports">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Mamori">
+  <meta property="og:title" content="Reportes y soporte">
+  <meta property="og:description" content="Deja que los jugadores reporten a otros con /report, gestiona cada reporte como un ticket y responde a &quot;¿hay algún admin?&quot; con un chat de soporte privado.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/mamori/es/reports.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/mamori/MAMORI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#EB6101;--brand-deep:#A3420B;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../mamori/es/" aria-label="Docs de Mamori">
+        <img class="brand-lockup" src="../../theme/brands/mamori/MAMORI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/reports" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Moderación</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../mamori/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Empezar</p><a class="nav-link" href="mamori">Mamori (moderación del staff)</a></div><div class="nav-group"><p class="nav-group-title">Moderación</p><a class="nav-link" href="punishments">Muteos, baneos y avisos</a><a class="nav-link" href="staff-suite">Suite de staff</a><a class="nav-link is-active" aria-current="page" href="reports">Reportes y soporte</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#encender-los-reportes">Encender los reportes</a></li><li class="toc-h2"><a href="#limites-contra-el-spam">Límites contra el spam</a></li><li class="toc-h2"><a href="#para-los-jugadores">Para los jugadores</a></li><li class="toc-h2"><a href="#para-el-staff">Para el staff</a></li><li class="toc-h2"><a href="#escalar-un-ticket">Escalar un ticket</a></li><li class="toc-h2"><a href="#tickets-criticos">Tickets críticos</a></li><li class="toc-h2"><a href="#permisos">Permisos</a></li><li class="toc-h2"><a href="#reportes-en-discord-en-el-panel-web-y-en-el-mapa">Reportes en Discord, en el panel web y en el mapa</a></li><li class="toc-h2"><a href="#peticiones-de-soporte">Peticiones de soporte</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Moderación</p><h1>Reportes y soporte</h1><p class="lead">Deja que los jugadores reporten a otros con /report, gestiona cada reporte como un ticket y responde a &quot;¿hay algún admin?&quot; con un chat de soporte privado.</p></header>
+<article class="prose">
+<p>Los reportes permiten a un jugador avisar al staff de un problema con <code>/report &lt;jugador&gt; &lt;motivo&gt;</code>. Cada reporte se convierte en un ticket numerado. Un miembro del staff lo toma, lo contesta y lo cierra, o lo pasa a un rango superior. El jugador puede seguir su ticket y responder.</p>
+<p>Las peticiones de soporte detectan en el chat preguntas como &quot;¿hay algún admin?&quot; y las convierten en una conversación privada con el miembro del staff adecuado.</p>
+<h2 id="encender-los-reportes"><a class="anchor" href="#encender-los-reportes" aria-hidden="true">#</a>Encender los reportes</h2>
+<p>Los reportes son parte de <a href="mamori">Mamori</a> y vienen apagados. En <code>plugins/Mamori/reports.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Reports:
+  Enabled: true</code></pre></div>
+<p>Después ejecuta <code>/mamori reload</code>.</p>
+<h2 id="limites-contra-el-spam"><a class="anchor" href="#limites-contra-el-spam" aria-hidden="true">#</a>Límites contra el spam</h2>
+<p>Todos están en la sección <code>Reports</code> de <code>plugins/Mamori/reports.yml</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>De fábrica</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Cooldown</code></td>
+<td><code>60</code></td>
+<td>Segundos que un jugador espera entre dos reportes.</td>
+</tr>
+<tr>
+<td><code>Reply_Cooldown</code></td>
+<td><code>5</code></td>
+<td>Segundos que un jugador espera entre dos respuestas en su ticket con <code>/ticket</code>. <code>0</code> = sin espera.</td>
+</tr>
+<tr>
+<td><code>Max_Open_Per_Player</code></td>
+<td><code>0</code></td>
+<td>Reportes abiertos que un jugador puede tener a la vez. <code>0</code> = sin límite.</td>
+</tr>
+<tr>
+<td><code>Min_Reason_Length</code></td>
+<td><code>0</code></td>
+<td>Motivo más corto que se acepta, en caracteres. <code>0</code> = sin mínimo.</td>
+</tr>
+<tr>
+<td><code>Max_Reason_Length</code></td>
+<td><code>512</code></td>
+<td>Máximo que se guarda del motivo.</td>
+</tr>
+<tr>
+<td><code>Max_Reply_Length</code></td>
+<td><code>512</code></td>
+<td>Máximo que se guarda de una respuesta.</td>
+</tr>
+<tr>
+<td><code>Max_Note_Length</code></td>
+<td><code>512</code></td>
+<td>Máximo que se guarda de una nota del staff.</td>
+</tr>
+<tr>
+<td><code>Require_Linked</code></td>
+<td><code>false</code></td>
+<td><code>true</code> = para usar <code>/report</code> hace falta tener la cuenta vinculada a Discord (<code>/discord link</code>). Solo bloquea mientras el bot <a href="../../hashi/es/discord-bot">Hashi</a> está activo.</td>
+</tr>
+</tbody></table></div>
+<p>Además, un jugador no puede abrir un segundo reporte contra alguien mientras el primero siga abierto.</p>
+<p>Ejemplo: pedir una explicación de verdad y permitir tres tickets abiertos por jugador.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Reports:
+  Enabled: true
+  Min_Reason_Length: 10
+  Max_Open_Per_Player: 3
+  Reply_Cooldown: 15</code></pre></div>
+<p>El staff con <code>mamori.report.bypass</code> (los operadores lo tienen) se salta las dos esperas, el límite de tickets abiertos, el control de duplicados y la exigencia de Discord.</p>
+<h2 id="para-los-jugadores"><a class="anchor" href="#para-los-jugadores" aria-hidden="true">#</a>Para los jugadores</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/report &lt;jugador&gt; &lt;motivo&gt;</code></td>
+<td>Envía un reporte al staff. El jugador tiene que estar conectado.</td>
+</tr>
+<tr>
+<td><code>/ticket</code></td>
+<td>Lista tus tickets abiertos.</td>
+</tr>
+<tr>
+<td><code>/ticket &lt;id&gt;</code></td>
+<td>Enseña la conversación de uno de tus tickets.</td>
+</tr>
+<tr>
+<td><code>/ticket &lt;id&gt; &lt;mensaje&gt;</code></td>
+<td>Responde al staff en tu ticket.</td>
+</tr>
+</tbody></table></div>
+<p>Cada jugador solo puede leer y contestar sus propios tickets. Se puede reportar un apodo: el ticket guarda la cuenta real para el staff.</p>
+<h2 id="para-el-staff"><a class="anchor" href="#para-el-staff" aria-hidden="true">#</a>Para el staff</h2>
+<p><code>/reports</code> abre un menú con los tickets que puedes atender. Haz clic en un ticket para tomarlo, ponerlo en espera, escalarlo, resolverlo o rechazarlo. Haz clic en el resumen para leer toda la conversación como un libro.</p>
+<p>Las mismas acciones funcionan como comandos. <code>/reports ayuda</code> las lista en el juego.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/reports ver &lt;id&gt;</code></td>
+<td>Enseña los datos de un ticket.</td>
+</tr>
+<tr>
+<td><code>/reports tomar &lt;id&gt;</code></td>
+<td>Pone el ticket a tu nombre.</td>
+</tr>
+<tr>
+<td><code>/reports responder &lt;id&gt; &lt;mensaje&gt;</code></td>
+<td>Contesta al jugador. Contestar un ticket libre lo toma.</td>
+</tr>
+<tr>
+<td><code>/reports espera &lt;id&gt; [nota]</code></td>
+<td>Queda esperando más información.</td>
+</tr>
+<tr>
+<td><code>/reports resolver &lt;id&gt; [nota]</code></td>
+<td>Lo cierra como atendido.</td>
+</tr>
+<tr>
+<td><code>/reports rechazar &lt;id&gt; [nota]</code></td>
+<td>Lo cierra porque no procede.</td>
+</tr>
+<tr>
+<td><code>/reports escalar &lt;id&gt; [motivo]</code></td>
+<td>Lo pasa al nivel siguiente.</td>
+</tr>
+<tr>
+<td><code>/reports soltar &lt;id&gt;</code></td>
+<td>Lo deja libre para que lo tome otro.</td>
+</tr>
+<tr>
+<td><code>/reports reabrir &lt;id&gt;</code></td>
+<td>Vuelve a abrir un ticket cerrado.</td>
+</tr>
+<tr>
+<td><code>/reports prioridad &lt;id&gt;</code></td>
+<td>Lo marca o desmarca como crítico.</td>
+</tr>
+<tr>
+<td><code>/reports borrar &lt;id&gt;</code></td>
+<td>Lo borra.</td>
+</tr>
+</tbody></table></div>
+<p>Las palabras en inglés también funcionan: <code>info</code>, <code>claim</code>, <code>reply</code>, <code>pending</code>, <code>resolve</code>, <code>reject</code>, <code>escalate</code>, <code>release</code>, <code>reopen</code>, <code>priority</code> y <code>delete</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Estado</th>
+<th>Significado</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Abierto</td>
+<td>Libre, esperando al staff.</td>
+</tr>
+<tr>
+<td>Tomado</td>
+<td>Un miembro del staff lo está llevando.</td>
+</tr>
+<tr>
+<td>En espera</td>
+<td>Esperando más información.</td>
+</tr>
+<tr>
+<td>Resuelto / rechazado</td>
+<td>Cerrado. Se puede reabrir después.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Una persona por ticket.</strong> Cuando alguien toma un ticket, nadie más puede contestarlo ni cambiarlo hasta que esa persona lo suelte o lo escale. Solo el staff con <code>mamori.report.override</code> (de fábrica, los operadores) puede quitarle un ticket a otro.</p>
+<p>El jugador recibe un mensaje en el juego cuando su ticket se toma, se pone en espera, se resuelve, se rechaza, se escala o se reabre, y cuando el staff le contesta.</p>
+<h2 id="escalar-un-ticket"><a class="anchor" href="#escalar-un-ticket" aria-hidden="true">#</a>Escalar un ticket</h2>
+<p>Un ayudante que no puede resolver un caso lo pasa hacia arriba. El ticket vuelve a quedar libre y solo el staff con el permiso del nivel nuevo puede verlo y tomarlo. A ese nivel le llega un aviso con un botón para <strong>tomarlo</strong>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Reports:
+  Escalation:
+    Enabled: true
+    Base_Name: &quot;Helper&quot;
+    Levels:
+      - Name: &quot;T-Mod&quot;
+        Permission: mamori.report.level.1
+      - Name: &quot;Mod&quot;
+        Permission: mamori.report.level.2
+      - Name: &quot;Admin&quot;
+        Permission: mamori.report.level.3</code></pre></div>
+<p><code>Base_Name</code> es el nivel 0: todo el que tenga <code>mamori.report.manage</code>. Cambia los nombres de los niveles por tus rangos y añade o quita líneas según necesites.</p>
+<p>Para montarlo con LuckPerms:</p>
+<ol>
+<li>Da <code>mamori.report.manage</code> y <code>mamori.report.receive</code> a tu rango de staff más bajo.</li>
+<li>Da <code>mamori.report.level.1</code> al rango que atiende el nivel 1, <code>level.2</code> al siguiente, y así.</li>
+<li>Haz que los rangos altos hereden de los bajos, para que un admin vea también los niveles inferiores.</li>
+</ol>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Los tres permisos <code>mamori.report.level</code> y <code>mamori.report.override</code> vienen de fábrica para los operadores.</p>
+</div>
+<h2 id="tickets-criticos"><a class="anchor" href="#tickets-criticos" aria-hidden="true">#</a>Tickets críticos</h2>
+<p><code>/reports prioridad &lt;id&gt;</code> mueve un caso delicado, como objetos perdidos o un rango quitado, a la sección crítica. Solo el staff con <code>mamori.report.priority</code> puede marcar un ticket como crítico, verlo y recibir sus avisos.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>De fábrica</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Allow_Delete</code></td>
+<td><code>true</code></td>
+<td><code>false</code> = nadie puede borrar tickets.</td>
+</tr>
+<tr>
+<td><code>Delete_High_Rank_Only</code></td>
+<td><code>true</code></td>
+<td><code>true</code> = solo borra quien tenga <code>mamori.report.priority</code>. <code>false</code> = también el staff normal de reportes.</td>
+</tr>
+</tbody></table></div>
+<h2 id="permisos"><a class="anchor" href="#permisos" aria-hidden="true">#</a>Permisos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permiso</th>
+<th>Da</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>mamori.command.report</code></td>
+<td>Usar <code>/report</code> (todos).</td>
+</tr>
+<tr>
+<td><code>mamori.command.ticket</code></td>
+<td>Usar <code>/ticket</code> (todos).</td>
+</tr>
+<tr>
+<td><code>mamori.report.receive</code></td>
+<td>Un aviso, con un sonido suave, cuando llega un reporte.</td>
+</tr>
+<tr>
+<td><code>mamori.report.manage</code></td>
+<td>Usar <code>/reports</code>.</td>
+</tr>
+<tr>
+<td><code>mamori.report.level.1</code> a <code>level.3</code></td>
+<td>Atender los tickets escalados a ese nivel.</td>
+</tr>
+<tr>
+<td><code>mamori.report.priority</code></td>
+<td>Ver y atender los tickets críticos. Dalo solo a rangos altos.</td>
+</tr>
+<tr>
+<td><code>mamori.report.override</code></td>
+<td>Quitarle a otro un ticket que está atendiendo.</td>
+</tr>
+<tr>
+<td><code>mamori.report.bypass</code></td>
+<td>Saltarse los límites de jugador.</td>
+</tr>
+</tbody></table></div>
+<h2 id="reportes-en-discord-en-el-panel-web-y-en-el-mapa"><a class="anchor" href="#reportes-en-discord-en-el-panel-web-y-en-el-mapa" aria-hidden="true">#</a>Reportes en Discord, en el panel web y en el mapa</h2>
+<ul>
+<li>Con <a href="../../hashi/es/discord-bot">Hashi</a>, el plugin del bot de Discord, los reportes pueden llegar a su canal privado del staff. Si activas <code>Handle_From_Discord</code> en Hashi y defines el canal y el staff permitidos, allí se puede escribir <code>!reports</code>, <code>!claim &lt;id&gt;</code>, <code>!reply &lt;id&gt; &lt;mensaje&gt;</code> y más. Allí también vale la regla de una persona por ticket. Con <code>DM_Reporter: true</code>, los jugadores que vincularon su cuenta reciben los avisos por mensaje privado. Mira <a href="../../hashi/es/discord-bot#canal-de-staff">Canal de staff</a>.</li>
+<li><a href="../../mado/es/web-panel">Mado</a>, el plugin del panel web, enseña los reportes abiertos en su resumen.</li>
+<li>Con dynmap, los reportes abiertos pueden salir como marcadores en el mapa (<code>Dynmap.Reports.Enabled</code> en <code>plugins/Mamori/reports.yml</code>).</li>
+</ul>
+<h2 id="peticiones-de-soporte"><a class="anchor" href="#peticiones-de-soporte" aria-hidden="true">#</a>Peticiones de soporte</h2>
+<p>Las peticiones de soporte necesitan Mamori y Chatalyst. Cuando un jugador pregunta en el chat principal algo como &quot;¿algún admin?&quot; o &quot;necesito un helper&quot;, Chatalyst (el plugin del chat) lo saca del chat público y se lo pasa a la mesa de soporte de Mamori, que avisa al staff, empezando por el rango más bajo y subiendo si nadie responde. Quien la acepta (<code>/support answer &lt;id&gt;</code>, permiso <code>mamori.support.staff</code>) tiene un chat privado con el jugador hasta <code>/support close</code>. Sin Mamori el mensaje se queda en el chat sin más.</p>
+<p>La detección viene apagada. En el <code>network.yml</code> de Chatalyst:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Staff_Mentions:
+  Enabled: false
+  Require_At: false
+  Groups: [admin, administrador, helper, ayudante, mod, moderador, owner, soporte, staff, equipo]</code></pre></div>
+<p>Pon <code>Enabled: true</code> y recarga. El orden de los rangos (<code>Staff_Mentions.Priority</code>, cada uno con su permiso <code>mamori.support.tier.&lt;rango&gt;</code>) y la conversación privada (<code>Staff_Mentions.Private_Chat</code>: plazos, largo del mensaje) están en <code>plugins/Mamori/staff.yml</code>. Funciona en un solo servidor y en toda una red con proxy.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="staff-suite"><span>Anterior</span><strong>Suite de staff</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"mamori","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Rendimiento · Docs de Kaku</title>
+  <meta name="description" content="Cómo mantiene Chatalyst tu servidor rápido, cómo ver su coste en vivo con /cht perf y qué ajustes importan en servidores grandes.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/es/performance">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/performance">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/performance">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/performance">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Kaku">
+  <meta property="og:title" content="Rendimiento">
+  <meta property="og:description" content="Cómo mantiene Chatalyst tu servidor rápido, cómo ver su coste en vivo con /cht perf y qué ajustes importan en servidores grandes.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/es/performance.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/es/" aria-label="Docs de Kaku">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/performance" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">El núcleo</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Empezar</p><a class="nav-link" href="install">Instalación en 5 minutos</a><a class="nav-link" href="family">Gestionar la familia</a><a class="nav-link" href="upgrading">Actualizar</a><a class="nav-link" href="privacy">Privacidad</a><a class="nav-link" href="faq">Preguntas frecuentes</a><a class="nav-link" href="troubleshooting">Problemas comunes</a></div><div class="nav-group"><p class="nav-group-title">El núcleo</p><a class="nav-link" href="storage">Almacenamiento y base de datos</a><a class="nav-link" href="network">Redes con proxy y Redis</a><a class="nav-link" href="configuration">Archivos de configuración</a><a class="nav-link" href="localization">Idiomas y mensajes</a><a class="nav-link" href="compatibility">Compatibilidad y conflictos</a><a class="nav-link is-active" aria-current="page" href="performance">Rendimiento</a></div><div class="nav-group"><p class="nav-group-title">Referencia</p><a class="nav-link" href="commands">Comandos</a><a class="nav-link" href="permissions">Permisos</a><a class="nav-link" href="api">API para desarrolladores</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#miralo-en-vivo">Míralo en vivo</a></li><li class="toc-h2"><a href="#que-hace-chatalyst-por-ti">Qué hace Chatalyst por ti</a></li><li class="toc-h2"><a href="#ajustes-que-importan-en-servidores-grandes">Ajustes que importan en servidores grandes</a></li><li class="toc-h2"><a href="#resultados-medidos">Resultados medidos</a></li><li class="toc-h2"><a href="#en-una-red">En una red</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">El núcleo</p><h1>Rendimiento</h1><p class="lead">Cómo mantiene Chatalyst tu servidor rápido, cómo ver su coste en vivo con /cht perf y qué ajustes importan en servidores grandes.</p></header>
+<article class="prose">
+<p>Chatalyst está hecho para no cargar el hilo principal de tu servidor y para ejecutar solo las funciones que enciendes. La mayoría de servidores nunca necesitan tocar nada de aquí. Esta página explica qué hace por ti y qué revisar si tu servidor es grande.</p>
+<h2 id="miralo-en-vivo"><a class="anchor" href="#miralo-en-vivo" aria-hidden="true">#</a>Míralo en vivo</h2>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-text">/cht perf</code></pre></div>
+<p>Enseña una captura en vivo de lo que está haciendo Chatalyst y de cuánto cuesta. Necesita <code>chatalyst.admin</code>. Si una de tus reglas tiene una expresión regular lenta, la captura te avisa. Para comprobar que todos los plugins de la familia han arrancado bien, usa <code>/kaku doctor</code>.</p>
+<h2 id="que-hace-chatalyst-por-ti"><a class="anchor" href="#que-hace-chatalyst-por-ti" aria-hidden="true">#</a>Qué hace Chatalyst por ti</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Se construye una vez por mensaje</td>
+<td>Cada línea de chat se construye una sola vez, y luego solo se ajustan las partes pequeñas de cada jugador (permisos, menciones, idioma).</td>
+</tr>
+<tr>
+<td>Se guarda en segundo plano</td>
+<td>Los datos de los jugadores se guardan en memoria y se escriben en disco o en la base de datos por lotes, fuera del hilo principal.</td>
+</tr>
+<tr>
+<td>Apagado hasta que lo necesitas</td>
+<td>Cada extra viene apagado, así no se ejecuta nada que no hayas elegido.</td>
+</tr>
+<tr>
+<td>Consultas en caché</td>
+<td>Las regiones, las parties y los rangos se guardan en caché para que el chat nunca espere a otro plugin.</td>
+</tr>
+<tr>
+<td>Preparado para Folia</td>
+<td>El trabajo se reparte por regiones, así escala en Folia.</td>
+</tr>
+</tbody></table></div>
+<h2 id="ajustes-que-importan-en-servidores-grandes"><a class="anchor" href="#ajustes-que-importan-en-servidores-grandes" aria-hidden="true">#</a>Ajustes que importan en servidores grandes</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Ajuste</th>
+<th>Archivo</th>
+<th>Consejo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Extras sin usar</td>
+<td>varios</td>
+<td>Deja apagado lo que no uses. <code>/cht features</code> enseña qué está encendido.</td>
+</tr>
+<tr>
+<td><code>Spy.Commands.Enabled</code></td>
+<td><code>players.yml</code></td>
+<td>Apagado de fábrica. El espía de comandos se ejecuta con cada comando.</td>
+</tr>
+<tr>
+<td><code>Log.Keep_Days</code></td>
+<td><code>moderation.yml</code></td>
+<td>30 de fábrica. Menos días significa una carpeta de registros más pequeña.</td>
+</tr>
+<tr>
+<td><code>Scripting.Enabled</code></td>
+<td><code>integrations.yml</code></td>
+<td>Apagado de fábrica. Si usas variables <code>js:</code>, hazlas cortas.</td>
+</tr>
+<tr>
+<td>Reglas con regex</td>
+<td><code>rules.yml</code></td>
+<td>Los patrones sencillos son rápidos. <code>/cht perf</code> avisa de los lentos.</td>
+</tr>
+<tr>
+<td><code>Tab_Interval_Ticks</code></td>
+<td><code>plugins/Kanban/nametag.yml</code></td>
+<td>Los nombres animados del tab se reenvían a todos; súbelo en redes grandes (mínimo 6).</td>
+</tr>
+<tr>
+<td><code>Database.Shared_Refresh_Seconds</code></td>
+<td><code>plugins/Kaku/config.yml</code></td>
+<td>30 de fábrica. Solo es una red de seguridad para bases de datos compartidas; los cambios ya llegan al momento por el proxy o Redis.</td>
+</tr>
+</tbody></table></div>
+<h2 id="resultados-medidos"><a class="anchor" href="#resultados-medidos" aria-hidden="true">#</a>Resultados medidos</h2>
+<p>Prueba de carga en Folia 1.21.11 build 14, el 2026-10-31, con 40 jugadores simulados en una región. Caminaron, enviaron unos 5 mensajes por segundo en total y usaron <code>/msg</code>, <code>/r</code>, <code>/ch list</code> e <code>/ignore</code> durante 4 minutos. El servidor corrió en Windows en un PC de escritorio, que también movía los bots, con Java 25 y 3 GB de memoria.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Configuración</th>
+<th>TPS de la región más baja</th>
+<th>Uso medio de la región</th>
+<th>Desconexiones</th>
+<th>Errores</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Sin Chatalyst</td>
+<td>19,99</td>
+<td>12,2 %</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Chatalyst con 45 de 55 funciones activas</td>
+<td>19,99</td>
+<td>18,4 %</td>
+<td>0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Chatalyst con menos extras activos</td>
+<td>20,00</td>
+<td>22,6 %</td>
+<td>0</td>
+<td>0</td>
+</tr>
+</tbody></table></div>
+<p>Los TPS se mantuvieron en 20 en todas las pruebas. Las cifras de uso salen de pruebas cortas y varían entre ejecuciones: la configuración con menos extras dio más que la que tenía más, así que tómalas como un rango aproximado, no como el coste exacto de cada función. La prueba usó jugadores simulados, no una comunidad real.</p>
+<h2 id="en-una-red"><a class="anchor" href="#en-una-red" aria-hidden="true">#</a>En una red</h2>
+<p>Con un MySQL compartido, usa el puente del proxy o Redis para que los cambios lleguen al momento a los demás servidores, y deja <code>Database.Shared_Refresh_Seconds</code> en su valor de fábrica. Mira <a href="storage">Almacenamiento y base de datos</a> y <a href="network">Redes con proxy y Redis</a>.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="compatibility"><span>Anterior</span><strong>Compatibilidad y conflictos</strong></a><a class="pager-next" href="commands"><span>Siguiente</span><strong>Comandos</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"kaku","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

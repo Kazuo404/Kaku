@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Updating · Kaku Docs</title>
+  <meta name="description" content="Update Chatalyst by swapping the jar. Your settings are kept and new options are added for you.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/upgrading">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/upgrading">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/upgrading">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/upgrading">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="Updating">
+  <meta property="og:description" content="Update Chatalyst by swapping the jar. Your settings are kept and new options are added for you.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/upgrading.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/upgrading" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Getting started</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link" href="family">Manage the family</a><a class="nav-link is-active" aria-current="page" href="upgrading">Updating</a><a class="nav-link" href="privacy">Privacy</a><a class="nav-link" href="faq">FAQ</a><a class="nav-link" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#update-in-three-steps">Update in three steps</a></li><li class="toc-h2"><a href="#what-happens-to-your-files">What happens to your files</a></li><li class="toc-h2"><a href="#updating-to-200">Updating to 2.0.0</a></li><li class="toc-h2"><a href="#updating-to-101">Updating to 1.0.1</a></li><li class="toc-h2"><a href="#the-family-now-works-together">The family now works together</a></li><li class="toc-h2"><a href="#every-jar-of-the-family-at-the-same-version">Every jar of the family at the same version</a></li><li class="toc-h2"><a href="#updating-from-chatalyst-100-the-storage-moves-to-kaku">Updating from Chatalyst 1.0.0: the storage moves to Kaku</a></li><li class="toc-h2"><a href="#moving-features-to-other-plugins-of-the-family">Moving features to other plugins of the family</a></li><li class="toc-h3"><a href="#giveaways-now-belong-to-matsuri">Giveaways now belong to Matsuri</a></li><li class="toc-h3"><a href="#the-auction-house-and-trade-now-belong-to-ichiba">The auction house and trade now belong to Ichiba</a></li><li class="toc-h3"><a href="#the-rank-catalog-now-belongs-to-kaku">The rank catalog now belongs to Kaku</a></li><li class="toc-h3"><a href="#the-store-and-tebex-now-belong-to-ichiba">The store and Tebex now belong to Ichiba</a></li><li class="toc-h3"><a href="#the-web-panel-now-belongs-to-mado">The web panel now belongs to Mado</a></li><li class="toc-h3"><a href="#the-discord-bot-now-belongs-to-hashi">The Discord bot now belongs to Hashi</a></li><li class="toc-h3"><a href="#tags-titles-effects-now-belong-to-kanban">Tags, titles &amp; effects now belong to Kanban</a></li><li class="toc-h3"><a href="#floating-signs-and-colored-signs-now-belong-to-kanban">Floating signs and colored signs now belong to Kanban</a></li><li class="toc-h3"><a href="#staff-moderation-now-belongs-to-mamori">Staff moderation now belongs to Mamori</a></li><li class="toc-h3"><a href="#what-cht-doctor-tells-you-after-updating">What /cht doctor tells you after updating</a></li><li class="toc-h3"><a href="#the-import-marks">The import marks</a></li><li class="toc-h3"><a href="#moved-outyml">moved-out.yml</a></li><li class="toc-h2"><a href="#get-told-about-new-versions">Get told about new versions</a></li><li class="toc-h2"><a href="#if-something-looks-wrong-after-an-update">If something looks wrong after an update</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Getting started</p><h1>Updating</h1><p class="lead">Update Chatalyst by swapping the jar. Your settings are kept and new options are added for you.</p></header>
+<article class="prose">
+<p>Updating Chatalyst is a jar swap. Your configuration, player data and the features you turned on are kept. New options that come with an update are added to your files automatically.</p>
+<h2 id="update-in-three-steps"><a class="anchor" href="#update-in-three-steps" aria-hidden="true">#</a>Update in three steps</h2>
+<ol>
+<li>Stop the server.</li>
+<li>Replace the old <code>Chatalyst-&lt;version&gt;.jar</code> in <code>plugins/</code> with the new one. Remove the old jar so only one Chatalyst jar is left.</li>
+<li>Start the server and check the console for the Chatalyst banner.</li>
+</ol>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>A new jar always needs a full restart. <code>/cht reload</code> only re-reads the YAML files; it cannot load new code.</p>
+</div>
+<h2 id="what-happens-to-your-files"><a class="anchor" href="#what-happens-to-your-files" aria-hidden="true">#</a>What happens to your files</h2>
+<ul>
+<li>Every file has an internal version (<code>Config_Version</code> in <code>config.yml</code>). On startup Chatalyst adds the options that are new in this version and keeps every value you changed. Do not edit or remove <code>Config_Version</code>.</li>
+<li>The on/off switches of the optional features are never changed. If you left mail off, it stays off after the update.</li>
+<li>Player data (nicknames, mail, mutes, warnings, titles) is kept as it is.</li>
+</ul>
+<p>Default entries you deleted from a file stay deleted after an update and after a restart.</p>
+<h2 id="updating-to-200"><a class="anchor" href="#updating-to-200" aria-hidden="true">#</a>Updating to 2.0.0</h2>
+<p>Update Kaku and every plugin of the family to 2.0.0 together.</p>
+<p>Chatalyst 2.0.0 removes three features:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Removed</th>
+<th>What happens on your server</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Server books (<code>/book</code>)</td>
+<td>The command and its permissions (<code>chatalyst.command.book</code>, <code>chatalyst.book.admin</code>) are gone. <code>Actions.Open_Book</code> in a rule does nothing.</td>
+</tr>
+<tr>
+<td>Live chat translation</td>
+<td>Players read chat as it was written. <code>/toggle translate</code> is gone.</td>
+</tr>
+<tr>
+<td>Chest locks (<code>/candado</code>, <code>/lock</code>)</td>
+<td><strong>Chests that had a lock are no longer protected.</strong> The permissions <code>chatalyst.command.lock</code> and <code>chatalyst.lock.bypass</code> are gone.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>If your players relied on chest locks, set up a protection plugin <strong>before</strong> you start the server with 2.0.0.</p>
+</div>
+<p>Your files stay on disk: <code>books.yml</code>, <code>chestlocks.yml</code> and the <code>Translation</code> section of <code>integrations.yml</code> are not deleted or changed, and Chatalyst no longer reads them. The first time it starts, the console says which of them it found. You can delete them whenever you want.</p>
+<ul>
+<li><strong>Check your own commands.</strong> A <a href="../../chatalyst/en/custom-commands">custom command</a>, a <a href="../../chatalyst/en/newcomers">newcomer</a> command or a rule action that runs <code>book ...</code> stops working. Remove it or replace it.</li>
+<li><strong><a href="../../chatalyst/en/custom-commands">Custom commands</a> stay.</strong> Nothing changes in them.</li>
+<li><strong>Your language files are kept as they are</strong>, so a menu description of an older install may still mention books or translation.</li>
+</ul>
+<h2 id="updating-to-101"><a class="anchor" href="#updating-to-101" aria-hidden="true">#</a>Updating to 1.0.1</h2>
+<ul>
+<li><strong>New colors on new installs only.</strong> The shipped messages now use white, grey and the standard Minecraft colors. Your server keeps its files as they are. To take the new look for one file, rename it (for example <code>formats/chat.yml</code> to <code>chat.yml.old</code>) and restart: a fresh copy is created. Copy your own changes back from the old one.</li>
+<li><strong>Update every server of a network.</strong> <a href="../../chatalyst/en/private-messages#across-servers">Private messages across servers</a> are new, so all of them need this version.</li>
+<li><strong>Muted players</strong> can no longer talk through <code>/sc</code>, <code>/channel send</code> or <code>/minecraft:me</code>.</li>
+<li><strong>New:</strong> the <a href="../../mado/en/web-panel">web panel</a> (off until you turn it on), <code>/giveall</code> for <a href="../../matsuri/en/giveaways">giveaways</a> to everyone (giveaways are now in Matsuri, see below), and tickets that can be passed to a higher rank, see <a href="../../mamori/en/reports">Reports</a>.</li>
+</ul>
+<h2 id="the-family-now-works-together"><a class="anchor" href="#the-family-now-works-together" aria-hidden="true">#</a>The family now works together</h2>
+<p>Update Kaku and the plugins of the family together, so every one of them joins the new front desk. Nothing in your files changes. What is different:</p>
+<ul>
+<li><strong><code>/kaku</code> is the front desk.</strong> It shows which plugins are running, their commands, a doctor and the reload of the whole family. See <a href="family">Manage the family</a>. After updating, run <code>/kaku</code> and check that every plugin says <code>running</code>.</li>
+<li><strong><code>/cht help</code> and <code>/cht doctor</code> are the ones of the whole family</strong>, not only of Chatalyst. Each person sees only the commands they can use.</li>
+<li><strong><code>/cht reload</code> reloads Chatalyst only</strong>, and says at the end that <code>/kaku reload all</code> reloads everything. It does not reload the web panel any more: Mado reloads as a plugin of its own, always last.</li>
+<li><strong>The &quot;Reload configuration&quot; button of the web panel reloads the whole family</strong>, one line per plugin.</li>
+<li><strong>One storage command.</strong> <code>/cht storage</code> and <code>/kaku storage</code> are the same command with one lock, and after an import every plugin of the family refreshes its data. See <a href="storage#moving-from-yaml-to-a-database">Storage</a>.</li>
+<li><strong>If Ichiba does not start, your Tebex purchases are saved</strong> and delivered when it starts. See <a href="family#your-tebex-purchases-are-not-lost">Manage the family</a>.</li>
+<li><strong>A module that fails does not take the plugin down.</strong> Only that module is switched off in Ichiba or Matsuri, and <code>/kaku status</code> says so. See <a href="family#isolated-modules">isolated modules</a>.</li>
+</ul>
+<h2 id="every-jar-of-the-family-at-the-same-version"><a class="anchor" href="#every-jar-of-the-family-at-the-same-version" aria-hidden="true">#</a>Every jar of the family at the same version</h2>
+<p>From this version on, Kaku and every plugin of the family must be updated <strong>together</strong>: a plugin from an older download does not start with the new Kaku (and the other way round). The console says which jar is old. Your files, data and permissions do not change.</p>
+<p>If you wrote your own plugin against the API, the package names changed: <code>dev.chatalyst.api</code> is now <code>dev.kaku.chatalyst.api</code> (Chatalyst API 3) and the title API is in <code>dev.kaku.core.api</code> (Kaku API 4). Recompile against the new jars. See <a href="api">API</a>.</p>
+<h2 id="updating-from-chatalyst-100-the-storage-moves-to-kaku"><a class="anchor" href="#updating-from-chatalyst-100-the-storage-moves-to-kaku" aria-hidden="true">#</a>Updating from Chatalyst 1.0.0: the storage moves to Kaku</h2>
+<p>The <code>Database</code> section (YAML, SQLite or MySQL) used to be in <code>plugins/Chatalyst/config.yml</code>. Now the storage belongs to Kaku and its settings live in <code>plugins/Kaku/config.yml</code>. Update Kaku and Chatalyst together and restart. Then:</p>
+<ul>
+<li><strong>The first start imports your settings.</strong> Kaku copies the whole <code>Database</code> section of <code>plugins/Chatalyst/config.yml</code> into <code>plugins/Kaku/config.yml</code> and leaves <code>plugins/Kaku/.imported-from-chatalyst</code>. The console says <code>Imported the Database section from plugins/Chatalyst/config.yml into plugins/Kaku/config.yml.</code> and the rest of the line explains that nothing was removed. It happens once.</li>
+<li><strong>Nothing is moved.</strong> Your data stays in <code>plugins/Chatalyst/data</code>, and Kaku writes that folder in <code>Database.Data_Folder</code>. Only a brand new server uses <code>plugins/Kaku/data</code>. Nothing is removed from <code>plugins/Chatalyst/</code> either.</li>
+<li><strong>The old copy is ignored from then on.</strong> Edit <code>plugins/Kaku/config.yml</code> and run <code>/kaku reload</code>. If the old section in Chatalyst&#39;s <code>config.yml</code> differs, Kaku warns you; you can delete that section whenever you like, it does nothing.</li>
+<li><strong><code>/chatalyst reload</code> no longer reconnects the database.</strong> Use <code>/kaku reload</code>. <code>/chatalyst storage</code> and <code>/kaku storage</code> are the same command: either <code>chatalyst.admin</code> or <code>kaku.admin</code> can use it.</li>
+<li><strong>If Kaku cannot open the storage, it does not start, and no plugin of the family starts.</strong> That includes the first import when <code>plugins/Chatalyst/config.yml</code> cannot be read: Kaku will not guess where your data lives. Do not delete <code>plugins/Kaku/config.yml</code>: if you do and the Chatalyst copy says MySQL or SQLite, Kaku refuses to start until you restore it or delete <code>plugins/Kaku/.imported-from-chatalyst</code> to import again.</li>
+</ul>
+<p>The details, with the exact console lines, are in <a href="storage#updating-from-chatalyst-100">Storage &amp; database</a>. If Kaku does not start, see <a href="troubleshooting#kaku-did-not-start">Common problems</a>.</p>
+<h2 id="moving-features-to-other-plugins-of-the-family"><a class="anchor" href="#moving-features-to-other-plugins-of-the-family" aria-hidden="true">#</a>Moving features to other plugins of the family</h2>
+<p>Some features that used to be part of Chatalyst now live in their own plugin of the family:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Now in</th>
+<th>Its folder</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../../ichiba/en/market">Auction house and trade</a> (<code>/ah</code>, <code>/trade</code>), <a href="../../ichiba/en/economy">balance top</a>, <a href="../../ichiba/en/gifts">gift boxes</a>, <a href="../../ichiba/en/rentals">perk rentals</a></td>
+<td><a href="../../ichiba/en/ichiba">Ichiba</a></td>
+<td><code>plugins/Ichiba/</code></td>
+</tr>
+<tr>
+<td>The <a href="../../ichiba/en/store">item store and Tebex</a> (paid ranks, <code>/ranks</code>, purchase celebrations)</td>
+<td><a href="../../ichiba/en/ichiba">Ichiba</a></td>
+<td><code>plugins/Ichiba/</code> (<code>store.yml</code>, <code>tebex.yml</code>)</td>
+</tr>
+<tr>
+<td>The <a href="../../ichiba/en/store#the-rank-catalog">rank catalog</a> (<code>Rank_Catalog</code>)</td>
+<td>Kaku</td>
+<td><code>plugins/Kaku/ranks.yml</code></td>
+</tr>
+<tr>
+<td><a href="../../matsuri/en/matsuri#chat-quiz">Chat quiz</a>, <a href="../../matsuri/en/giveaways">giveaways</a> (<code>/giveaway</code>, <code>/giveall</code>, <code>/streamgiveaway</code>), <a href="../../matsuri/en/events">scheduled events</a></td>
+<td><a href="../../matsuri/en/matsuri">Matsuri</a></td>
+<td><code>plugins/Matsuri/</code></td>
+</tr>
+<tr>
+<td><a href="../../kanban/en/nametags">Tab list, nametags</a>, <a href="../../kanban/en/tags">tags, titles &amp; animated rank effects</a> (<code>/tag</code>, <code>/tagcontador</code>), <a href="../../kanban/en/signs">floating signs and colored signs</a> (<code>/cartel</code>)</td>
+<td><a href="../../kanban/en/kanban">Kanban</a></td>
+<td><code>plugins/Kanban/</code> (<code>nametag.yml</code>, <code>tags.yml</code>, <code>tagfx.yml</code>, <code>holograms.yml</code>, <code>signs.yml</code>, <code>data/</code>, <code>images/</code>)</td>
+</tr>
+<tr>
+<td>The <a href="../../mado/en/web-panel">web panel</a> (<code>Panel</code> in <code>config.yml</code>, the activity log and the textures)</td>
+<td><a href="../../mado/en/mado">Mado</a></td>
+<td><code>plugins/Mado/</code></td>
+</tr>
+<tr>
+<td>The <a href="../../hashi/en/discord-bot">Discord bot</a> (the <code>Discord</code> section, with the bot token)</td>
+<td>Hashi</td>
+<td><code>plugins/Hashi/config.yml</code></td>
+</tr>
+<tr>
+<td>Staff moderation: <a href="../../mamori/en/punishments">mutes, bans and warning points</a>, the <a href="../../mamori/en/staff-suite">staff suite</a> (<code>/staff</code>, freeze, vanish...), <a href="../../mamori/en/reports">reports and tickets</a>, the detection (x-ray, autoclick, item watch, anti-exploit, staff item audit), the container and combat logs and staff security</td>
+<td><a href="../../mamori/en/mamori">Mamori</a></td>
+<td><code>plugins/Mamori/</code> (<code>staff.yml</code>, <code>detection.yml</code>, <code>reports.yml</code>)</td>
+</tr>
+</tbody></table></div>
+<p>To keep using them, add <code>Ichiba-&lt;version&gt;.jar</code>, <code>Matsuri-&lt;version&gt;.jar</code>, <code>Kanban-&lt;version&gt;.jar</code>, <code>Mado-&lt;version&gt;.jar</code>, <code>Hashi-&lt;version&gt;.jar</code> and/or <code>Mamori-&lt;version&gt;.jar</code> to <code>plugins/</code> next to Kaku and Chatalyst. Chatalyst no longer runs these features and <code>/chatalyst reload</code> no longer reloads them. Use <code>/ichiba reload</code>, <code>/matsuri reload</code>, <code>/kanban reload</code>, <code>/mado reload</code>, <code>/hashi reload</code> and <code>/mamori reload</code> instead.</p>
+<p><strong>Your settings come with you.</strong> The first time Ichiba, Matsuri or Mado starts next to <code>plugins/Chatalyst/</code>, it copies what you had there into its own folder: the whole files (<code>gifts.yml</code>, <code>rentals.yml</code>, <code>chatgames.yml</code>, <code>events.yml</code>, <code>giveaway.yml</code>) as they are, with your comments, the <code>Balance_Top</code>, <code>Market</code> and <code>Trade</code> sections of <code>economy.yml</code>, your language setting and your texts from <code>lang/</code>. Nothing is removed from <code>plugins/Chatalyst/</code>. From then on each plugin only reads its own folder. Your LuckPerms setup keeps working: each plugin has new permission names that start with its own name (<code>ichiba.*</code>, <code>matsuri.*</code>, <code>kanban.*</code>, <code>mado.*</code>, <code>hashi.*</code>, <code>mamori.*</code>), and the old <code>chatalyst.*</code> names still work as aliases.</p>
+<h3 id="giveaways-now-belong-to-matsuri"><a class="anchor" href="#giveaways-now-belong-to-matsuri" aria-hidden="true">#</a>Giveaways now belong to Matsuri</h3>
+<p>The giveaways (<code>/giveaway</code>), the prize for everyone (<code>/giveall</code>) and the streamer giveaway (<code>/streamgiveaway</code>) are now part of Matsuri. Matsuri needs Kaku and does not need Chatalyst. If you used them, add <code>Matsuri-&lt;version&gt;.jar</code> next to Kaku. Then:</p>
+<ul>
+<li><strong>Settings:</strong> they are in <code>plugins/Matsuri/giveaway.yml</code>, no longer in <code>plugins/Chatalyst/giveaway.yml</code>. Reload with <code>/matsuri reload</code>, not <code>/cht reload</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Matsuri copies your <code>plugins/Chatalyst/giveaway.yml</code> and the giveaway texts you changed in <code>plugins/Chatalyst/lang/</code>, and leaves <code>plugins/Matsuri/.imported-giveaways-from-chatalyst</code>. This also happens on a server where Matsuri was already running. Nothing is removed from <code>plugins/Chatalyst/</code>.</li>
+<li><strong>Permissions:</strong> the new names start with <code>matsuri.</code> (<code>matsuri.command.giveaway...</code>, <code>matsuri.giveaway...</code>, <code>matsuri.command.giveall...</code>, <code>matsuri.giveall...</code>). The old <code>chatalyst.command.giveaway...</code>, <code>chatalyst.giveaway...</code>, <code>chatalyst.command.giveall...</code> and <code>chatalyst.giveall...</code> names still work as aliases, so your LuckPerms setup keeps working.</li>
+<li><strong>Rank and store prizes</strong> still come out of the store, which is now Ichiba&#39;s, when Ichiba is installed. Without Ichiba, a rank prize is given directly in LuckPerms with the name of the group.</li>
+<li><strong>What was saved stays where it was.</strong> Prizes in play, the history and the streamer deposits live in the common storage of Kaku. Nothing is moved.</li>
+</ul>
+<p>The details are in <a href="../../matsuri/en/giveaways">Giveaways</a> and <a href="../../matsuri/en/matsuri#coming-from-an-older-chatalyst">Matsuri</a>.</p>
+<h3 id="the-auction-house-and-trade-now-belong-to-ichiba"><a class="anchor" href="#the-auction-house-and-trade-now-belong-to-ichiba" aria-hidden="true">#</a>The auction house and trade now belong to Ichiba</h3>
+<p><code>/ah</code> (auction house, also <code>/auctionhouse</code>, <code>/subastas</code>, <code>/subasta</code>) and <code>/trade</code> (direct trade, also <code>/intercambio</code>, <code>/intercambiar</code>) are now part of <a href="../../ichiba/en/ichiba">Ichiba</a>. Ichiba needs Kaku and does not need Chatalyst. If you used them, add <code>Ichiba-&lt;version&gt;.jar</code> next to Kaku. Then:</p>
+<ul>
+<li><strong>Settings:</strong> the <code>Market</code> and <code>Trade</code> sections are in <code>plugins/Ichiba/market.yml</code> (both off by default). After editing, run <code>/ichiba reload</code>. <code>/chatalyst reload</code> no longer reloads the market.</li>
+<li><strong>What stays in Chatalyst:</strong> <code>Trade_Plugins</code>, the announcement in chat of the markets of <em>other</em> plugins (AuctionHouse, QuickShop...), stays in <code>plugins/Chatalyst/economy.yml</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Ichiba copies <code>Market</code> and <code>Trade</code> from <code>plugins/Chatalyst/economy.yml</code> (or from an old <code>config.yml</code> or <code>moved-out.yml</code>) and the market texts you changed in <code>plugins/Chatalyst/lang/</code>, and leaves <code>plugins/Ichiba/.imported-market-from-chatalyst</code>. The console says:</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Imported your auction house and trade settings from plugins/Chatalyst into plugins/Ichiba: Market (economy.yml), Trade (economy.yml), market texts in 1 language file(s). Nothing was removed from plugins/Chatalyst.</code></pre></div>
+<ul>
+<li><strong>Permissions:</strong> the new names are <code>ichiba.command.market</code>, <code>ichiba.command.trade</code>, <code>ichiba.market.admin</code>, <code>ichiba.market.bypasslimit</code>, <code>ichiba.market.manage</code>, <code>ichiba.market.reconcile</code>, <code>ichiba.market.highlight.vip</code>, <code>ichiba.market.highlight.mvp</code> and <code>ichiba.market.limit.&lt;n&gt;</code>. The old <code>chatalyst.*</code> names (<code>chatalyst.command.market</code>, <code>chatalyst.market.admin</code>, <code>chatalyst.market.limit.&lt;n&gt;</code>...) still work as aliases, so your LuckPerms setup keeps working.</li>
+<li><strong>What was saved stays where it was.</strong> Open listings, the stash (<code>/ah claim</code>) and the history live in the common storage of Kaku. Nothing is moved.</li>
+<li><strong>Without Chatalyst</strong> <code>/ah</code> and <code>/trade</code> work: the announcements go to all players and there are no Discord cards. With Chatalyst, they go to its <code>trade</code> and <code>auction</code> channels, and with Hashi the sales reach Discord.</li>
+</ul>
+<p>The details are in <a href="../../ichiba/en/market">Market &amp; trading</a> and <a href="../../ichiba/en/ichiba#coming-from-an-older-chatalyst">Ichiba</a>.</p>
+<h3 id="the-rank-catalog-now-belongs-to-kaku"><a class="anchor" href="#the-rank-catalog-now-belongs-to-kaku" aria-hidden="true">#</a>The rank catalog now belongs to Kaku</h3>
+<p><code>Rank_Catalog</code>, the list of your ranks with their LuckPerms group, Discord role and Tebex data, now lives in <strong><code>plugins/Kaku/ranks.yml</code></strong>, with the same keys for each rank (<code>LuckPerms_Group</code>, <code>Discord_Role_Id</code>, <code>Discord_Priority</code>, <code>Discord_Control</code>, <code>Tebex_Enabled</code>, <code>Tebex_Duration</code>, <code>Presentation</code>, <code>Shop</code>). Kaku reads it, so the Discord rank sync, the store and Tebex in Ichiba, and the rank prizes of the giveaways in Matsuri (which now give the right group even without Chatalyst) all use the same catalog.</p>
+<ul>
+<li><strong>Reload</strong> with <code>/kaku reload</code>. It says <code>Ranks: ranks.yml was reloaded (N rank(s)).</code></li>
+<li><strong>The first start brings it over, once.</strong> Kaku copies the catalog from <code>plugins/Chatalyst/integrations.yml</code> (or from an old <code>config.yml</code> or <code>moved-out.yml</code>) and leaves <code>plugins/Kaku/.imported-ranks-from-chatalyst</code>. The console says:</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Imported the rank catalog (2 rank(s)) from plugins/Chatalyst/integrations.yml into plugins/Kaku/ranks.yml. Nothing was removed from plugins/Chatalyst; from now on the ranks live in Kaku's file (/kaku reload).</code></pre></div>
+<ul>
+<li><strong>A syntax error does not lose your ranks.</strong> If <code>ranks.yml</code> has a YAML syntax error, Kaku keeps the previous catalog and <code>/kaku reload</code> says <code>... has a YAML syntax error: ... The previous catalog stays in use.</code></li>
+<li><strong>If the Chatalyst file cannot be read</strong>, Kaku starts with no catalog, says so as SEVERE in the console, and tries again on every start and on <code>/kaku reload</code>. While the catalog is empty Tebex rejects the deliveries, which is why it warns you. Fix the file and run <code>/kaku reload</code>.</li>
+<li><strong>The purchase celebration editor</strong> (<code>/ichiba tebex gui</code>) saves what belongs to each rank in <code>plugins/Kaku/ranks.yml</code>. The global design is saved in <code>Tebex.Presentation</code> of <code>plugins/Ichiba/tebex.yml</code>.</li>
+</ul>
+<p>The details are in <a href="../../ichiba/en/store#the-rank-catalog">Store, ranks &amp; Tebex</a> and <a href="../../hashi/en/discord-bot#rank-sync">Discord bot</a>.</p>
+<h3 id="the-store-and-tebex-now-belong-to-ichiba"><a class="anchor" href="#the-store-and-tebex-now-belong-to-ichiba" aria-hidden="true">#</a>The store and Tebex now belong to Ichiba</h3>
+<p>The one-time item store (<code>Store</code>, <code>Store_Catalog</code>, <code>Store_Sections</code>), Tebex (paid ranks, the <code>/ranks</code> storefront and the purchase celebrations) and their commands <code>/store</code> and <code>/ranks</code> are now part of <a href="../../ichiba/en/ichiba">Ichiba</a>. Ichiba needs Kaku and does not need Chatalyst. If you sell with them, add <code>Ichiba-&lt;version&gt;.jar</code> next to Kaku. Then:</p>
+<ul>
+<li><strong>Settings:</strong> the item store is in <code>plugins/Ichiba/store.yml</code> and Tebex in <code>plugins/Ichiba/tebex.yml</code>, both off by default. After editing, run <code>/ichiba reload</code>. <code>/chatalyst reload</code> no longer reloads them. The rank catalog stays in <code>plugins/Kaku/ranks.yml</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Ichiba copies <code>store.yml</code> from <code>plugins/Chatalyst/</code> as it is, with your comments; the <code>Tebex</code> section of <code>integrations.yml</code> (or of an old <code>config.yml</code> or <code>moved-out.yml</code>) into <code>tebex.yml</code>; and the store texts you changed in <code>plugins/Chatalyst/lang/</code>. It leaves <code>plugins/Ichiba/.imported-store-from-chatalyst</code> (and <code>.chatalyst-store-import-pending</code> while a part is still to be retried). The console says:</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Imported your store and Tebex settings from plugins/Chatalyst into plugins/Ichiba: store.yml, Tebex (integrations.yml), ... Nothing was removed from plugins/Chatalyst.</code></pre></div>
+<ul>
+<li><strong>If a file cannot be read</strong> (a YAML error in <code>store.yml</code>, for example), the console says the catalog you had is <strong>not</strong> active, Ichiba does not replace it with the factory one and tries again on the next start. Fix the file in <code>plugins/Chatalyst/</code> and restart.</li>
+<li><strong>Your Tebex commands keep working.</strong> <code>chatalyst store give ...</code> and <code>chatalyst tebex grant ...</code> are still valid in your Tebex panel: with Chatalyst, its bridge answers them; without it, Ichiba does (<code>Chatalyst is not installed: /chatalyst store|tebex ... is answered by Ichiba, so the commands in your Tebex panel keep working.</code>). New packages should use <code>ichiba store give ...</code> and <code>ichiba tebex grant ...</code>.</li>
+<li><strong>A purchase that arrives while the store is not running is saved, never lost.</strong> See <a href="../../ichiba/en/store#a-purchase-that-arrives-when-no-store-is-running">Store, ranks &amp; Tebex</a>.</li>
+<li><strong>Permissions:</strong> the new names are <code>ichiba.command.ranks</code>, <code>ichiba.command.store</code>, <code>ichiba.admin.store</code>, <code>ichiba.admin.tebex</code>, <code>ichiba.admin.tebex.presentation</code> and <code>ichiba.sign.shop</code>. The old <code>chatalyst.*</code> names (<code>chatalyst.command.ranks</code>, <code>chatalyst.command.store</code>, <code>chatalyst.admin.store</code>, <code>chatalyst.admin.tebex</code>, <code>chatalyst.admin.tebex.presentation</code>, <code>chatalyst.sign.shop</code>) still work as aliases, so your LuckPerms setup keeps working.</li>
+<li><strong>What was saved stays where it was.</strong> The Tebex entitlements, the pending deliveries and the history live in the common storage of Kaku. Nothing is moved. A shop sign placed before still works.</li>
+<li><strong>The Discord side is Hashi&#39;s:</strong> the Discord account link, the rank sync with Discord, the reward for linking (<code>Discord.Linking.Reward.Product</code>) and for boosting (<code>Discord.Boost.Product</code>), and the mandatory-link gate for buyers are set in <code>plugins/Hashi/config.yml</code>. The two rewards name a product of Ichiba&#39;s store by its id: without Ichiba there is no store and the reward waits.</li>
+</ul>
+<p>The details are in <a href="../../ichiba/en/store#coming-from-an-older-chatalyst">Store, ranks &amp; Tebex</a> and <a href="../../ichiba/en/ichiba#the-store-and-tebex">Ichiba</a>.</p>
+<h3 id="the-web-panel-now-belongs-to-mado"><a class="anchor" href="#the-web-panel-now-belongs-to-mado" aria-hidden="true">#</a>The web panel now belongs to Mado</h3>
+<p>The web panel is now the <strong><a href="../../mado/en/mado">Mado</a></strong> plugin. Mado needs Kaku and does not need Chatalyst, but the sanctions and reports it shows come from <a href="../../mamori/en/mamori">Mamori</a> and the chat from Chatalyst, so keep them. If you used the panel and update Chatalyst without adding Mado, the panel is gone: <code>/chatalyst panel</code> answers that there is no web panel on the server until you put <code>Mado-&lt;version&gt;.jar</code> in <code>plugins/</code>.</p>
+<ul>
+<li><strong>Settings:</strong> they are in <code>plugins/Mado/config.yml</code>, no longer in the <code>Panel</code> section of <code>plugins/Chatalyst/config.yml</code>. Reload with <code>/mado reload</code>, not <code>/cht reload</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Mado copies the <code>Panel</code> section (with the service token and the Discord secret), your language setting, the activity log (<code>panel-audit.log</code>), the textures you had downloaded (<code>panel-textures/</code>) and the panel texts you changed in <code>plugins/Chatalyst/lang/</code>. Nothing is removed from <code>plugins/Chatalyst/</code>. The console says:</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Imported what you had set up for the web panel in plugins/Chatalyst into plugins/Mado: Panel (config.yml), language (config.yml), panel-audit.log, panel-textures, texts in 1 language file(s). Nothing was removed from plugins/Chatalyst; from now on Mado only reads its own folder.</code></pre></div>
+<ul>
+<li><strong>If part of it fails</strong> (a YAML error in <code>config.yml</code>, for example), Mado starts with its factory file, the console says which one, and the next start tries again. The marks are <code>.imported-from-chatalyst</code> and <code>.chatalyst-import-pending</code> in <code>plugins/Mado/</code> (see <a href="#the-import-marks">the import marks</a>).</li>
+<li><strong>Staff sign in the same way.</strong> <code>/chatalyst panel</code> still gives the code, and so does <code>/mado panel</code>. The permissions are now <code>mado.panel</code>, <code>mado.panel.features</code>, <code>mado.panel.live</code>, <code>mado.panel.alerts</code>, <code>mado.panel.audit</code>, <code>mado.panel.offline</code> and <code>mado.panel.console</code>; the old <code>chatalyst.panel...</code> names still work as aliases. Mado adds <code>mado.admin</code> for <code>/mado reload</code>.</li>
+<li><strong>What stays in Chatalyst:</strong> the commands that give the code. <code>Staff_Activity</code> (the service hours the panel shows) is now Mamori&#39;s, in <code>plugins/Mamori/staff.yml</code>.</li>
+</ul>
+<p>The details are in <a href="../../mado/en/web-panel">Web panel</a> and <a href="../../mado/en/mado#coming-from-an-older-chatalyst">Mado</a>.</p>
+<h3 id="the-discord-bot-now-belongs-to-hashi"><a class="anchor" href="#the-discord-bot-now-belongs-to-hashi" aria-hidden="true">#</a>The Discord bot now belongs to Hashi</h3>
+<p>The Discord bot is now the <strong>Hashi</strong> plugin (see <a href="../../hashi/en/discord-bot">Discord bot</a>). Hashi needs Kaku and does not need Chatalyst: with Chatalyst installed the bot also shows your chat channels, sanctions and reports. If you used the bot and update Chatalyst without adding Hashi, the bot is gone: put <code>Hashi-&lt;version&gt;.jar</code> in <code>plugins/</code>.</p>
+<ul>
+<li><strong>Settings:</strong> they are in the <code>Discord</code> section of <code>plugins/Hashi/config.yml</code>, no longer in <code>integrations.yml</code> of Chatalyst. Reload with <code>/hashi reload</code>, not <code>/cht reload</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Hashi copies the <code>Discord</code> section (the bot token included) from <code>plugins/Chatalyst/integrations.yml</code> (or from an old <code>config.yml</code> or <code>moved-out.yml</code>) and the Discord texts you changed in <code>plugins/Chatalyst/lang/</code>. Nothing is removed from <code>plugins/Chatalyst/</code>. If something cannot be read, Hashi tries again on the next start (marks in <a href="#the-import-marks">the import marks</a>).</li>
+<li><strong>Permissions:</strong> the new names are <code>hashi.command.discord</code>, <code>hashi.discord.exempt</code> and <code>hashi.discord.mention</code>; the old <code>chatalyst.command.discord</code>, <code>chatalyst.discord.exempt</code> and <code>chatalyst.discord.mention</code> still work as aliases. Hashi adds <code>hashi.admin</code> for <code>/hashi status</code>, <code>/hashi doctor</code> and <code>/hashi reload</code>.</li>
+<li><strong>Test the connection</strong> with <code>/hashi doctor</code>. <code>/chatalyst doctor discord</code> is a shortcut for it.</li>
+</ul>
+<h3 id="tags-titles-effects-now-belong-to-kanban"><a class="anchor" href="#tags-titles-effects-now-belong-to-kanban" aria-hidden="true">#</a>Tags, titles &amp; effects now belong to Kanban</h3>
+<p>The unlockable title catalog (<code>/tag</code>), personal prefix/suffix tags, title counters (<code>/tagcontador</code>) and animated rank tags (<code>tagfx.yml</code>) are now part of <strong><a href="../../kanban/en/kanban">Kanban</a></strong>, alongside the tab list and nametags. Kanban needs only Kaku and does not need Chatalyst. If you used tags, titles or animated rank effects, add <code>Kanban-&lt;version&gt;.jar</code> next to Kaku. Then:</p>
+<ul>
+<li><strong>Settings:</strong> they live in <code>plugins/Kanban/tags.yml</code>, <code>plugins/Kanban/tagfx.yml</code> and <code>Tag.Max_Length</code> in <code>plugins/Kanban/config.yml</code>, no longer in <code>plugins/Chatalyst/</code>. Reload with <code>/kanban reload</code>, not <code>/cht reload</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Kanban copies <code>tags.yml</code>, <code>tagfx.yml</code>, the <code>Tag</code> section from <code>players.yml</code> and the <code>tag.*</code> texts you changed in <code>plugins/Chatalyst/lang/</code>, using its own import mark (so servers where Kanban was already running still get this import once). Nothing is removed from <code>plugins/Chatalyst/</code>.</li>
+<li><strong>Permissions and placeholders keep working.</strong> The new permissions are <code>kanban.tag</code>, <code>kanban.tag.color</code>, <code>kanban.tag.others</code>, <code>kanban.tag.admin</code>, <code>kanban.admin.tags</code> and <code>kanban.tag.realname</code>, and the old <code>chatalyst.tag*</code> and <code>chatalyst.admin.tags</code> nodes still work as aliases. Kanban registers <code>%kanban_title_*%</code>, <code>%kanban_counter_*%</code>, <code>%kanban_achievement_*%</code>, <code>%kanban_collections_*%</code> and <code>%kanban_fx_*%</code>, and when Chatalyst is installed, <code>{tag_prefix}</code>, <code>{tag_suffix}</code> and the legacy <code>%chatalyst_*%</code> title/effect placeholders keep working too.</li>
+<li><strong>What was saved stays where it was.</strong> Unlocked titles, equipped titles, personal tags, counters, points and pending rewards live in Kaku&#39;s shared storage. Nothing is moved.</li>
+</ul>
+<p>The details are in <a href="../../kanban/en/tags#coming-from-chatalyst">Tags, titles &amp; effects</a> and <a href="../../kanban/en/kanban#coming-from-chatalyst">Kanban</a>.</p>
+<h3 id="floating-signs-and-colored-signs-now-belong-to-kanban"><a class="anchor" href="#floating-signs-and-colored-signs-now-belong-to-kanban" aria-hidden="true">#</a>Floating signs and colored signs now belong to Kanban</h3>
+<p>The floating signs (<code>/cartel</code>, with their pixel art, map murals and animations) and the colored text on real signs (<code>Fancy_Signs</code>) are now part of <strong><a href="../../kanban/en/kanban">Kanban</a></strong>, with the other things players read. Kanban needs only Kaku and does not need Chatalyst. If you used them, add <code>Kanban-&lt;version&gt;.jar</code> next to Kaku. Then:</p>
+<ul>
+<li><strong>Settings:</strong> <code>holograms.yml</code> and <code>signs.yml</code> live in <code>plugins/Kanban/</code>. <code>Fancy_Signs</code> is no longer in <code>players.yml</code>. Reload with <code>/kanban reload</code>, not <code>/cht reload</code>.</li>
+<li><strong>The first start brings your work over, once.</strong> Kanban copies your signs and murals (<code>data/holograms.yml</code>, <code>data/murals.yml</code>), the <code>images/</code> folder, the settings that differ from the factory ones and the texts you changed, using its own import mark. Nothing is removed from <code>plugins/Chatalyst/</code>, and the signs already placed in your worlds are recognized, not duplicated.</li>
+<li><strong>Permissions keep working.</strong> The new ones are <code>kanban.command.hologram</code>, <code>kanban.hologram.*</code> and <code>kanban.sign.*</code>; the old <code>chatalyst.command.hologram</code>, <code>chatalyst.hologram.*</code> and <code>chatalyst.sign.*</code> nodes still work as aliases. The click commands of the signs are now <code>/kanban:cartel</code>.</li>
+<li><strong>Moderation reasons:</strong> the named styles (<code>&lt;galaxy&gt;Reason</code>) in kick, ban and mute reasons now come from Kanban. Without it those reasons still take colors and gradients.</li>
+</ul>
+<p>The details are in <a href="../../kanban/en/signs#coming-from-chatalyst">Signs and holograms</a>.</p>
+<h3 id="staff-moderation-now-belongs-to-mamori"><a class="anchor" href="#staff-moderation-now-belongs-to-mamori" aria-hidden="true">#</a>Staff moderation now belongs to Mamori</h3>
+<p>Chatalyst is now only the chat. Everything the staff uses to moderate players is the <strong><a href="../../mamori/en/mamori">Mamori</a></strong> plugin: <code>/mute</code> and warning points, the staff suite (<code>/staff</code>, <code>/ban</code>, <code>/kick</code>, <code>/freeze</code>, <code>/vanish</code>, inventory checks, alts, history, lockdown), reports and tickets, the detection, the container and combat logs and staff security. Mamori needs only Kaku and does not need Chatalyst. <strong>If you update Chatalyst without adding Mamori, there is no <code>/ban</code>, <code>/mute</code> or <code>/staff</code> on the server any more</strong>: put <code>Mamori-&lt;version&gt;.jar</code> in <code>plugins/</code> next to Kaku. Then:</p>
+<ul>
+<li><strong>Settings:</strong> they are in <code>plugins/Mamori/</code>: <code>staff.yml</code> (<code>Mute</code>, <code>Warning_Points</code>, <code>Staff_Moderation</code>, <code>Staff_Activity</code>, <code>Staff_Security</code> and the live alerts of the container and combat logs), <code>detection.yml</code> and <code>reports.yml</code>. <code>moderation.yml</code> of Chatalyst keeps only the chat moderation (anti-spam, anti-bot, chat security, command blocker, chat log, command cooldowns). Reload with <code>/mamori reload</code>, not <code>/cht reload</code>.</li>
+<li><strong>The first start brings your work over, once,</strong> in three parts (detection, reports, staff), each with its own import mark: the sections above, the texts you changed in <code>plugins/Chatalyst/lang/</code>, the old item audit logs and the service hours (<code>staff-activity.json</code>). Nothing is removed from <code>plugins/Chatalyst/</code>.</li>
+<li><strong>Your data does not move.</strong> Bans, mutes, warnings, history, notes, alts and reports are the same records in the storage of Kaku; Mamori reads them from there.</li>
+<li><strong>Permissions keep working.</strong> The new names are <code>mamori.*</code> (<code>mamori.command.ban</code>, <code>mamori.report.manage</code>, <code>mamori.staff.*</code>...); the old <code>chatalyst.*</code> names still work as aliases. A plugin that asks for an old name by itself (a permission check in another plugin&#39;s config, for example) should ask for the <code>mamori.*</code> node: the old names are never given by default, so an operator without them does not count.</li>
+<li><strong>Commands keep their names.</strong> The prefixed form is now <code>/mamori:ban</code> instead of <code>/chatalyst:ban</code>. A command written as <code>chatalyst:tempban</code> in your imported settings is renamed for you.</li>
+<li><strong>What stays in Chatalyst:</strong> the chat filter and its warning points (they reach Mamori when it is installed), <code>/clearchat</code>, <code>/chatlock</code>, <code>/slowmode</code>, <code>/chatlog</code>, private messages and <code>/spy</code>, the staff channel (<code>/staffchat</code>) and the detection of the question that opens a support request (&quot;any admin?&quot;). <code>/support</code> itself and the staff and player directories of a network are Mamori&#39;s.</li>
+<li><strong>Update both together.</strong> An old Chatalyst that still has the staff moderation inside and the new Mamori would fight over the same bans, so Mamori does not start those parts while it sees one (<code>/mamori status</code> says so).</li>
+</ul>
+<p>The details are in <a href="../../mamori/en/mamori#coming-from-an-older-chatalyst">Mamori</a>.</p>
+<h3 id="what-cht-doctor-tells-you-after-updating"><a class="anchor" href="#what-cht-doctor-tells-you-after-updating" aria-hidden="true">#</a>What <code>/cht doctor</code> tells you after updating</h3>
+<p>Nothing is deleted by itself, so after updating the old copies stay in <code>plugins/Chatalyst/</code> and Chatalyst ignores them. Editing them there changes nothing. <code>/cht doctor</code> lists them in one note, by file and by the plugin that owns each part now (the store and Tebex count too: <code>store.yml</code> and <code>Tebex</code> in <code>integrations.yml</code>, both Ichiba&#39;s):</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Left over from before the family split and ignored by Chatalyst (each plugin copied its part the first time it started): economy.yml: Market (Ichiba), Trade (Ichiba), Balance_Top (Ichiba) · integrations.yml: Rank_Catalog (Kaku) · whole files it no longer reads: gifts.yml, rentals.yml (Ichiba), chatgames.yml, events.yml, giveaway.yml (Matsuri). Change them in plugins/Ichiba/, plugins/Kaku/, plugins/Matsuri/ instead; these copies can go once you no longer need to go back to an older Chatalyst</code></pre></div>
+<p>It covers two kinds of leftovers: <strong>a section that moved, inside a file that stays</strong> (such as <code>Market</code> in <code>economy.yml</code> or <code>Rank_Catalog</code> in <code>integrations.yml</code>), and <strong>a whole file that is no longer read</strong> (such as <code>gifts.yml</code>). An empty section from the factory file, like the <code>Rank_Catalog: {}</code> that Chatalyst 1.0.0 shipped, is not listed: there is nothing of yours to move. Make the changes in the new files.</p>
+<p>You can delete those sections and files once the other plugin has imported them. See <a href="troubleshooting#i-changed-market-or-rankcatalog-in-pluginschatalyst-and-nothing-happens">Common problems</a>.</p>
+<h3 id="the-import-marks"><a class="anchor" href="#the-import-marks" aria-hidden="true">#</a>The import marks</h3>
+<p>Ichiba, Matsuri, Kanban, Mado, Hashi and Mamori each leave small files in their folder to remember how an import went, and Kaku does the same for the rank catalog. You never have to create, edit or delete them.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it means</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>.imported-from-chatalyst</code></td>
+<td>The import finished with no errors. It will not run again.</td>
+</tr>
+<tr>
+<td><code>.chatalyst-import-pending</code></td>
+<td>The import started but some part failed. The plugin tries the missing parts again on the next start.</td>
+</tr>
+<tr>
+<td><code>plugins/Matsuri/.imported-giveaways-from-chatalyst</code></td>
+<td>Matsuri imported the giveaways. Its pending twin is <code>.chatalyst-giveaways-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Kanban/.imported-tags-from-chatalyst</code></td>
+<td>Kanban imported tags, titles and effects. Its pending twin is <code>.chatalyst-tags-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Kanban/.imported-holograms-from-chatalyst</code></td>
+<td>Kanban imported the signs. Its pending twin is <code>.chatalyst-holograms-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Ichiba/.imported-market-from-chatalyst</code></td>
+<td>Ichiba imported the auction house and trade. Its pending twin is <code>.chatalyst-market-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Ichiba/.imported-store-from-chatalyst</code></td>
+<td>Ichiba imported the store and Tebex. Its pending twin is <code>.chatalyst-store-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Mamori/.imported-detection-from-chatalyst</code></td>
+<td>Mamori imported the detection, the container and combat logs and staff security. Its pending twin is <code>.chatalyst-detection-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Mamori/.imported-reports-from-chatalyst</code></td>
+<td>Mamori imported the reports and the Dynmap markers. Its pending twin is <code>.chatalyst-reports-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Mamori/.imported-staff-from-chatalyst</code></td>
+<td>Mamori imported the mutes, warning points, the staff suite and the service hours. Its pending twin is <code>.chatalyst-staff-import-pending</code>.</td>
+</tr>
+<tr>
+<td><code>plugins/Kaku/.imported-ranks-from-chatalyst</code></td>
+<td>Kaku imported the rank catalog. Its pending twin is <code>.ranks-import-pending</code>: Kaku tries again on the next start or on <code>/kaku reload</code>.</td>
+</tr>
+</tbody></table></div>
+<p>When a part fails, the console says which file could not be read, and the plugin starts with its factory copy of that file for now. Fix the file in <code>plugins/Chatalyst/</code> (usually a YAML mistake) and restart: the next start brings it over. A factory copy you have edited in the meantime is kept and not replaced.</p>
+<h3 id="moved-outyml"><a class="anchor" href="#moved-outyml" aria-hidden="true">#</a>moved-out.yml</h3>
+<p>On a server updated from a very old version, where every setting was in one big <code>config.yml</code>, Chatalyst splits that file into its topic files on the first start. The sections that now belong to another plugin of the family (<code>Balance_Top</code>, <code>Gifts</code>, <code>Gift_Tiers</code>, <code>Rentals</code>, <code>Rental_Categories</code>, <code>Rental_Offers</code>, <code>Market</code>, <code>Trade</code>, <code>Store</code>, <code>Store_Catalog</code>, <code>Store_Sections</code>, <code>Tebex</code>, <code>Chat_Games</code>, <code>Chat_Game_Questions</code>, <code>Giveaway</code>, <code>Giveaway_Categories</code>, <code>Giveaway_Menu</code>, <code>Giveaway_Prizes</code>, <code>Panel</code>, <code>Nametag</code>, <code>Tab_List</code>, <code>TAB</code>, <code>Tag</code>, <code>Holograms</code>, <code>Hologram_Presets</code>, <code>Fancy_Signs</code>, <code>Discord</code>, <code>Rank_Catalog</code>, <code>Mute</code>, <code>Warning_Points</code>, <code>Staff_Moderation</code>, <code>Staff_Security</code>, <code>Staff_Item_Audit</code>, <code>Item_Watch</code>, <code>Autoclick</code>, <code>Xray</code>, <code>Anti_Exploit</code>, <code>Reports</code>, <code>Dynmap</code> and <code>Staff_Activity</code>) do not go into Chatalyst&#39;s files. They are saved in <code>plugins/Chatalyst/moved-out.yml</code>, so the plugin that owns them can import them, whichever starts first. The <code>Database</code> and <code>Staff_Activity</code> sections are the exception: they stay in <code>config.yml</code>, where Kaku and Mamori look for them.</p>
+<p>Chatalyst never reads <code>moved-out.yml</code>. Once the plugins that own those sections have imported them (their folders have their import marks), you can delete it. The file only appears in that very old case; most servers never see it.</p>
+<p>If a server was split before <code>moved-out.yml</code> existed, those sections may still be in Chatalyst&#39;s <code>config.yml</code>. <code>/cht doctor</code> points them out: Chatalyst ignores them, the plugin that owns each one imports it from there, and you can delete them from <code>config.yml</code> once imported.</p>
+<h2 id="get-told-about-new-versions"><a class="anchor" href="#get-told-about-new-versions" aria-hidden="true">#</a>Get told about new versions</h2>
+<p>Chatalyst can check for a newer version on startup and tell admins when they join. It never downloads anything by itself. The settings are in <code>config.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Updates:
+  Check: true
+  Url: &quot;&quot;
+  Notify_Admins: true
+  # Optional: link admins can click in the update notice (your marketplace resource page).
+  Download_Url: &quot;&quot;</code></pre></div>
+<p><code>Check</code> turns the check on or off: set it to <code>false</code> to turn it off. With <code>Url</code> empty, BuiltByBit copies ask BuiltByBit for the latest version. Set <code>Url</code> only to use your own address instead.</p>
+<h2 id="if-something-looks-wrong-after-an-update"><a class="anchor" href="#if-something-looks-wrong-after-an-update" aria-hidden="true">#</a>If something looks wrong after an update</h2>
+<ol>
+<li>Run <code>/cht doctor</code>. It lists unknown or invalid settings with the exact line.</li>
+<li>If a YAML file is broken, Chatalyst keeps running: it saves a copy of the broken <code>config.yml</code> as <code>config-broken-&lt;date&gt;.yml</code>, keeps your license key and starts with a clean file. Copy your changes back from the saved copy.</li>
+<li>Still stuck? See <a href="troubleshooting">Common problems</a> or ask on Discord.</li>
+</ol>
+</article>
+      <nav class="pager"><a class="pager-prev" href="family"><span>Previous</span><strong>Manage the family</strong></a><a class="pager-next" href="privacy"><span>Next</span><strong>Privacy</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<section class="site-hero" aria-labelledby="hero-title">
+  <span class="hero-kanji" lang="ja" aria-hidden="true">{{kanji}}</span>
+  <div class="hero-content">
+    <p class="eyebrow">Documentación</p>
+    <h1 class="hero-title" id="hero-title"><img src="{{brandLockup}}" width="1040" height="334" alt="{{siteName}}"></h1>
+    <p class="hero-tagline">{{tagline}}</p>
+    <div class="hero-actions">
+      <a class="button button-primary" href="{{startUrl}}">Empezar a leer <span aria-hidden="true">→</span></a>
+      {{storeLink}}
+      <a class="hero-discord" href="{{familyHome}}">Todos los plugins <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="home-section" id="pages" aria-labelledby="pages-title">
+  <div class="section-heading">
+    <h2 id="pages-title">En esta documentación</h2>
+  </div>
+  {{pageCards}}
+</section>

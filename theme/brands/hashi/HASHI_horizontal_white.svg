@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 334" width="1040" height="334" role="img" aria-label="HASHI — Bridge">
+<title>HASHI — Bridge</title>
+<desc>Two long brush movements span a gap and land in a hooked foot. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(242.25 167) scale(1.4570) translate(-100 -84)">
+<path fill-rule="evenodd" d="M2 131 C18 122 25 100 41 78 C57 55 80 37 108 30 C130 25 149 30 161 40 C136 37 119 44 98 55 C69 70 56 93 41 110 C29 124 15 131 2 131 Z"/>
+<path fill-rule="evenodd" d="M56 111 C77 77 112 51 147 47 C167 45 183 49 197 40 C189 58 172 66 153 67 C116 71 87 92 63 116 Z"/>
+<path fill-rule="evenodd" d="M126 79 C135 74 144 72 153 72 C147 88 146 102 151 110 C156 118 170 118 187 111 C179 126 165 135 148 136 C132 137 119 130 114 119 C121 111 129 93 126 79 Z"/>
+</g>
+<g transform="translate(425.250 119.000) scale(1.50000)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 0H16V25H57V0H73V64H57V39H16V64H0Z"/>
+<path transform="translate(76 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(166 0)" fill-rule="evenodd" d="M71 0 65 14H26C20 14 16 16 16 20C16 24 19 26 26 26H47C64 26 72 32 72 45C72 57 63 64 46 64H0L6 50H47C54 50 57 48 57 44C57 41 54 38 47 38H25C9 38 1 32 1 20C1 7 10 0 26 0Z"/>
+<path transform="translate(243 0)" fill-rule="evenodd" d="M0 0H16V25H57V0H73V64H57V39H16V64H0Z"/>
+<path transform="translate(322 0)" fill-rule="evenodd" d="M0 6 6 0H17V58L11 64H0Z"/>
+</g>
+</g>
+</svg>

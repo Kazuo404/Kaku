@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="ichiba">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Ichiba (market &amp; economy) · Ichiba Docs</title>
+  <meta name="description" content="Ichiba is the economy plugin of the family. It runs the auction house, direct trade, gift boxes, perk rentals, the money ranking, the item store and Tebex, needs only Kaku and has its own folder.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/ichiba/en/ichiba">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/ichiba/en/ichiba">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/ichiba/es/ichiba">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/ichiba/en/ichiba">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ichiba Docs">
+  <meta property="og:title" content="Ichiba (market &amp; economy)">
+  <meta property="og:description" content="Ichiba is the economy plugin of the family. It runs the auction house, direct trade, gift boxes, perk rentals, the money ranking, the item store and Tebex, needs only Kaku and has its own folder.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/ichiba/en/ichiba.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/ichiba/ICHIBA_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F8B500;--brand-deep:#795609;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../ichiba/en/" aria-label="Ichiba Docs">
+        <img class="brand-lockup" src="../../theme/brands/ichiba/ICHIBA_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/ichiba" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Ichiba</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../ichiba/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Ichiba</p><a class="nav-link is-active" aria-current="page" href="ichiba">Ichiba (market &amp; economy)</a><a class="nav-link" href="economy">Balance top</a><a class="nav-link" href="market">Market &amp; trading</a><a class="nav-link" href="rentals">Rentals</a><a class="nav-link" href="gifts">Gifts</a><a class="nav-link" href="store">Store, ranks &amp; Tebex</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#what-it-needs">What it needs</a></li><li class="toc-h2"><a href="#install">Install</a></li><li class="toc-h2"><a href="#license">License</a></li><li class="toc-h2"><a href="#its-files">Its files</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#the-store-and-tebex">The store and Tebex</a></li><li class="toc-h2"><a href="#without-chatalyst">Without Chatalyst</a></li><li class="toc-h2"><a href="#coming-from-an-older-chatalyst">Coming from an older Chatalyst</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Ichiba</p><h1>Ichiba (market &amp; economy)</h1><p class="lead">Ichiba is the economy plugin of the family. It runs the auction house, direct trade, gift boxes, perk rentals, the money ranking, the item store and Tebex, needs only Kaku and has its own folder.</p></header>
+<article class="prose">
+<p>Ichiba (市場, &quot;market&quot;) is the economy plugin of the family. It runs seven things: the <strong><a href="market">auction house</a></strong> (<code>/ah</code>), the <strong><a href="market#direct-trade">direct trade</a></strong> between two players (<code>/trade</code>), the <strong><a href="gifts">gift boxes</a></strong> (<code>/caja</code>), the <strong><a href="rentals">perk rentals</a></strong> (<code>/alquilar</code>), the <strong><a href="economy">money ranking</a></strong> (<code>/baltop</code>), the <strong><a href="store#selling-items-commands-and-money">one-time item store</a></strong> (<code>/store</code>) and <strong><a href="store#selling-ranks-with-tebex">Tebex</a></strong>, with the rank storefront (<code>/ranks</code>).</p>
+<p>Ichiba is its own jar (<code>Ichiba-&lt;version&gt;.jar</code>) with its own folder, <code>plugins/Ichiba/</code>. It needs <strong>Kaku</strong>, the free core, and does <strong>not</strong> need Chatalyst: it works the same with or without it.</p>
+<h2 id="what-it-needs"><a class="anchor" href="#what-it-needs" aria-hidden="true">#</a>What it needs</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>Required and free. Download it from the <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">latest release</a>. The same Kaku serves every plugin of the family.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>Not required. When it is installed, its <code>config.yml</code> decides the language for the whole family and the market announcements go to its <code>trade</code> and <code>auction</code> <a href="../../chatalyst/en/channels">channels</a>.</td>
+</tr>
+<tr>
+<td>Hashi</td>
+<td>Not required. The Discord side (sales cards, account link, rank sync, rewards for linking and boosting) belongs to <a href="../../hashi/en/discord-bot">Hashi</a>.</td>
+</tr>
+<tr>
+<td>Vault and an economy plugin</td>
+<td>For money: the money ranking, prices in the auction house, money in trades, paid rentals and money products of the store. Trades can run with items only (<code>Trade.Allow_Money: false</code>) and need no Vault. Rentals paid with vouchers need only LuckPerms.</td>
+</tr>
+<tr>
+<td>LuckPerms</td>
+<td>For <a href="rentals">rentals</a> of ranks and permissions, and for the ranks Tebex delivers.</td>
+</tr>
+<tr>
+<td>The official Tebex plugin</td>
+<td>Only if you sell with Tebex. See <a href="store">Store, ranks &amp; Tebex</a>.</td>
+</tr>
+</tbody></table></div>
+<p>If Kaku is missing, the server still loads Ichiba, which writes a notice to the console with the download link and turns itself off. Its commands are not registered. See <a href="../../kaku/en/troubleshooting#chatalyst-does-not-start-and-the-console-names-kaku">Common problems</a>.</p>
+<h2 id="install"><a class="anchor" href="#install" aria-hidden="true">#</a>Install</h2>
+<ol>
+<li>Stop the server.</li>
+<li>Put <code>Kaku-&lt;version&gt;.jar</code> in <code>plugins/</code> if it is not there yet.</li>
+<li>Put <code>Ichiba-&lt;version&gt;.jar</code> in <code>plugins/</code>.</li>
+<li>Start the server. The console shows the Ichiba banner after the Kaku one, and Ichiba creates <code>plugins/Ichiba/</code>.</li>
+</ol>
+<p>Everything ships <strong>off</strong>: the auction house, the trade, the gift boxes, the rentals, the ranking, the item store and Tebex. You turn on only what you want.</p>
+<h2 id="license"><a class="anchor" href="#license" aria-hidden="true">#</a>License</h2>
+<p>Ichiba is a paid plugin with <strong>its own license</strong>: buying it unlocks only Ichiba. A license for Chatalyst, Matsuri or Mamori does not unlock it.</p>
+<ul>
+<li><strong>Bought on BuiltByBit</strong>: leave <code>License.Key</code> empty in <code>plugins/Ichiba/config.yml</code>. Your download is your license, and Ichiba checks it with BuiltByBit once at startup. If BuiltByBit cannot be reached, it keeps working for up to 14 days with the last signed answer.</li>
+<li><strong>Key issued by the author</strong>: put it under <code>License.Key</code> in <code>plugins/Ichiba/config.yml</code> and restart. It must be an Ichiba key: a key for another plugin of the family does not unlock this one.</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">License:
+  Key: &quot;&quot;</code></pre></div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>With an author-issued key, Ichiba tells the author that the license is in use, on startup and once a day, with the same notice described in <a href="../../chatalyst/en/license#keys-issued-by-the-author">License &amp; activation</a>. Nothing about your players, their chat or your files is sent. Every 6 hours it checks whether the key has been revoked; with no valid check for 7 days, or a revoked key, Ichiba turns itself off.</p>
+</div>
+<h2 id="its-files"><a class="anchor" href="#its-files" aria-hidden="true">#</a>Its files</h2>
+<p>Everything Ichiba reads lives in <code>plugins/Ichiba/</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yml</code></td>
+<td><code>Locale</code> and <code>Auto_Detect_Language</code> (only used when Chatalyst is not installed), the money ranking, <code>Balance_Top</code>, and the license, <code>License.Key</code>. See <a href="economy">Balance top</a> and <a href="#license">License</a>.</td>
+</tr>
+<tr>
+<td><code>market.yml</code></td>
+<td>The auction house (<code>Market</code>) and the direct trade (<code>Trade</code>). See <a href="market">Market &amp; trading</a>.</td>
+</tr>
+<tr>
+<td><code>gifts.yml</code></td>
+<td>The gift boxes. See <a href="gifts">Gifts</a>.</td>
+</tr>
+<tr>
+<td><code>rentals.yml</code></td>
+<td>The perk rentals. See <a href="rentals">Rentals</a>.</td>
+</tr>
+<tr>
+<td><code>store.yml</code></td>
+<td>The one-time item store: <code>Store</code>, <code>Store_Catalog</code> and <code>Store_Sections</code>. See <a href="store#selling-items-commands-and-money">Store, ranks &amp; Tebex</a>.</td>
+</tr>
+<tr>
+<td><code>tebex.yml</code></td>
+<td>Tebex: paid ranks, the <code>/ranks</code> storefront and the purchase celebrations (<code>Tebex</code>). See <a href="store#selling-ranks-with-tebex">Store, ranks &amp; Tebex</a>.</td>
+</tr>
+<tr>
+<td><code>lang/</code></td>
+<td>Ichiba&#39;s texts, one file per language (<code>en_US.yml</code>, <code>es_ES.yml</code>), including the market and store texts.</td>
+</tr>
+</tbody></table></div>
+<p>After editing any of them, run <code>/ichiba reload</code> (permission <code>ichiba.admin</code>, op by default). <code>/chatalyst reload</code> does not reload Ichiba, and <code>/ichiba reload</code> does not reload Chatalyst.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Locale: en_US
+Auto_Detect_Language: true</code></pre></div>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/ichiba reload</code></td>
+<td><code>ichiba.admin</code> (op)</td>
+<td>Reloads Ichiba&#39;s files, texts and modules.</td>
+</tr>
+<tr>
+<td><code>/ah</code> (<code>/auctionhouse</code>, <code>/subastas</code>, <code>/subasta</code>)</td>
+<td><code>ichiba.command.market</code> (true)</td>
+<td>The auction house. Needs <code>Market.Enabled: true</code>. See <a href="market#commands-and-permissions">Market &amp; trading</a>.</td>
+</tr>
+<tr>
+<td><code>/trade</code> (<code>/intercambio</code>, <code>/intercambiar</code>)</td>
+<td><code>ichiba.command.trade</code> (true)</td>
+<td>Direct trade. Needs <code>Trade.Enabled: true</code>.</td>
+</tr>
+<tr>
+<td><code>/caja</code> (<code>/cajas</code>, <code>/giftbox</code>)</td>
+<td><code>ichiba.command.gift</code> (true)</td>
+<td>The gift boxes. Needs <code>Gifts.Enabled: true</code>. See <a href="gifts">Gifts</a>.</td>
+</tr>
+<tr>
+<td><code>/alquilar</code> (<code>/rent</code>, <code>/alquiler</code>)</td>
+<td><code>ichiba.command.rental</code> (true)</td>
+<td>Rents perks. Needs <code>Rentals.Enabled: true</code>. See <a href="rentals">Rentals</a>.</td>
+</tr>
+<tr>
+<td><code>/baltop</code> (<code>/moneytop</code>, <code>/balancetop</code>, <code>/richest</code>)</td>
+<td><code>ichiba.command.baltop</code> (true)</td>
+<td>The money ranking. Needs <code>Balance_Top.Enabled: true</code>. See <a href="economy">Balance top</a>.</td>
+</tr>
+<tr>
+<td><code>/store</code> (<code>/tienda</code>, <code>/claimitems</code>)</td>
+<td><code>ichiba.command.store</code> (true)</td>
+<td>The item store and your pending purchases. Needs <code>Store.Enabled: true</code>.</td>
+</tr>
+<tr>
+<td><code>/ranks</code> (<code>/rangos</code>)</td>
+<td><code>ichiba.command.ranks</code> (true)</td>
+<td>The rank storefront. Needs <code>Tebex.Enabled: true</code> and <code>Tebex.Shop.Enabled: true</code>.</td>
+</tr>
+<tr>
+<td><code>/ichiba store ...</code>, <code>/ichiba tebex ...</code></td>
+<td>the console always; a player only with <code>ichiba.admin.store</code> / <code>ichiba.admin.tebex</code> and with <code>Console_Only</code> off</td>
+<td>Delivers and manages purchases. See <a href="store#commands-and-permissions">Store, ranks &amp; Tebex</a>.</td>
+</tr>
+<tr>
+<td><code>/ichiba tebex gui</code></td>
+<td><code>ichiba.admin.tebex.presentation</code> or <code>ichiba.admin</code> (op)</td>
+<td>Opens the editor of the rank presentations. Players only, and it works even with <code>Console_Only</code> on.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>Ichiba&#39;s permissions start with <code>ichiba.</code>. They used to start with <code>chatalyst.</code> (these features were born inside Chatalyst), and the old names still work: a server that already grants <code>chatalyst.command.market</code> in LuckPerms changes nothing. The market permissions (<code>ichiba.market.admin</code>, <code>bypasslimit</code>, <code>manage</code>, <code>reconcile</code>, <code>highlight.vip</code>, <code>highlight.mvp</code>, <code>limit.&lt;n&gt;</code>) are listed in <a href="market#commands-and-permissions">Market &amp; trading</a>. The store ones (<code>ichiba.command.ranks</code>, <code>ichiba.command.store</code>, <code>ichiba.admin.store</code>, <code>ichiba.admin.tebex</code>, <code>ichiba.admin.tebex.presentation</code>, <code>ichiba.sign.shop</code>) are in <a href="store#commands-and-permissions">Store, ranks &amp; Tebex</a>.</p>
+</div>
+<h2 id="the-store-and-tebex"><a class="anchor" href="#the-store-and-tebex" aria-hidden="true">#</a>The store and Tebex</h2>
+<p>The one-time item store and Tebex are part of Ichiba, with their own files (<code>store.yml</code>, <code>tebex.yml</code>) and the commands <code>/store</code> and <code>/ranks</code> (their names are configurable: <code>Store.Command</code> and <code>Tebex.Shop.Command</code>). The rank catalog stays in Kaku&#39;s <code>plugins/Kaku/ranks.yml</code>. For your Tebex panel, the commands to use are:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">ichiba store give {id} &lt;product&gt; {transaction}
+ichiba tebex grant {id} &lt;rank&gt; {transaction}
+ichiba tebex revoke {id} &lt;rank&gt; {transaction}</code></pre></div>
+<p>The older <code>chatalyst store give ...</code> and <code>chatalyst tebex grant ...</code> <strong>keep working</strong>. With Chatalyst installed, its bridge answers them. Without Chatalyst, Ichiba answers them: it registers the word <code>chatalyst</code> only if no other plugin has it, and the console says <code>Chatalyst is not installed: /chatalyst store|tebex ... is answered by Ichiba, so the commands in your Tebex panel keep working.</code></p>
+<p><strong>No purchase is lost in silence.</strong> If a delivery arrives from the console or RCON and the store is not running, it is saved in Kaku&#39;s queue and delivered when the store starts (<code>Shop bridge queue: N of M parked purchase(s) handled at startup.</code>). See <a href="store#a-purchase-that-arrives-when-no-store-is-running">Store, ranks &amp; Tebex</a>.</p>
+<p><strong>If Ichiba does not start, your Tebex purchases are saved.</strong> Kaku answers the Tebex command in its place and keeps each delivery in the queue; Ichiba delivers them, once, the next time it starts. Fix the reason Ichiba did not start (the console says why) and restart. See <a href="../../kaku/en/family#your-tebex-purchases-are-not-lost">Manage the family</a>.</p>
+<p>Ichiba&#39;s modules start one by one. If the market fails, for example, only the market is switched off: the store, Tebex and the <code>/chatalyst</code> safety net keep running. The console, <code>/kaku status</code> and <code>/kaku doctor ichiba</code> tell you which module failed and why, and its commands leave <code>/kaku help</code>. See <a href="../../kaku/en/family#isolated-modules">isolated modules</a>.</p>
+<p>The Discord side belongs to <a href="../../hashi/en/discord-bot">Hashi</a>: the account link, the rank sync with Discord, the reward for linking (<code>Discord.Linking.Reward.Product</code>) and for boosting (<code>Discord.Boost.Product</code>), which name a product of Ichiba&#39;s store by its id, and the mandatory-link gate for buyers. Without Ichiba there is no store and those rewards wait (the console says <code>could not be queued (STORE_OFF ...)</code> and they are offered again).</p>
+<h2 id="without-chatalyst"><a class="anchor" href="#without-chatalyst" aria-hidden="true">#</a>Without Chatalyst</h2>
+<p>Ichiba only needs Kaku, and the market works fully with it:</p>
+<ul>
+<li><code>/ah</code> and <code>/trade</code> run as usual.</li>
+<li>The announcements of new listings and sales go to <strong>every player online</strong>, since there are no channels to choose from.</li>
+<li>The store and Tebex work the same.</li>
+<li>The Discord cards for sales, the account link and the rank sync with Discord come from Hashi, not from Chatalyst.</li>
+</ul>
+<p>With Chatalyst installed next to it, the announcements go to the <code>trade</code> and <code>auction</code> channels of Chatalyst. The announcement of <em>other plugins&#39;</em> shops (AuctionHouse, QuickShop...) is a Chatalyst feature and stays in <code>plugins/Chatalyst/economy.yml</code> (<code>Trade_Plugins</code>), see <a href="market#external-shop-plugins">External shop plugins</a>.</p>
+<h2 id="coming-from-an-older-chatalyst"><a class="anchor" href="#coming-from-an-older-chatalyst" aria-hidden="true">#</a>Coming from an older Chatalyst</h2>
+<p>Older versions of Chatalyst included the auction house, the trade, the gift boxes, the rentals, the money ranking, the item store and Tebex. The first time Ichiba starts next to a <code>plugins/Chatalyst/</code> folder, it copies what you had there into <code>plugins/Ichiba/</code>: <code>gifts.yml</code> and <code>rentals.yml</code> as they are, the <code>Balance_Top</code>, <code>Market</code>, <code>Trade</code> and <code>Tebex</code> sections, <code>store.yml</code>, <code>Locale</code> and <code>Auto_Detect_Language</code>, and the texts of these features. The <code>baltop</code>, <code>gift</code>, <code>rental</code> and <code>rental-gui</code> texts are copied whole; from the market and the store only the lines that differ from the factory ones are copied. Everything ends up in <code>plugins/Ichiba/</code> and <code>plugins/Ichiba/lang/</code>.</p>
+<p>Nothing is removed from <code>plugins/Chatalyst/</code>. From then on Ichiba only reads its own folder, so make your changes in <code>plugins/Ichiba/</code>. The open listings, the stash (<code>/ah claim</code>), the Tebex entitlements, the pending store deliveries and the history stay where they were: the storage is one, and belongs to Kaku, so nothing is moved. Chatalyst no longer reads its old <code>gifts.yml</code>, <code>rentals.yml</code> and <code>store.yml</code>, and ignores the <code>Market</code> and <code>Trade</code> sections of <code>economy.yml</code> and the <code>Tebex</code> section of <code>integrations.yml</code>; <code>/cht doctor</code> points them out, and you can delete them once Ichiba has imported them.</p>
+<p>If a part of the import fails, for example because your old <code>economy.yml</code> has a YAML error, the console says which file and Ichiba starts with its factory copy for now. Fix the file in <code>plugins/Chatalyst/</code> and restart: Ichiba tries the missing part again, as long as you have not edited the factory copy in <code>plugins/Ichiba/</code> in the meantime. The small marker files Ichiba leaves in its folder to remember how each import went are explained in <a href="../../kaku/en/upgrading#the-import-marks">Updating</a>; you never have to touch them.</p>
+<p>Each text belongs to the plugin that ships it, so a <code>baltop</code>, <code>gift</code>, <code>rental</code> or market section left in <code>plugins/Chatalyst/lang/</code> is ignored. Edit those texts in <code>plugins/Ichiba/lang/</code>. See <a href="../../kaku/en/localization">Languages &amp; messages</a>.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>The auction house is per server on purpose, even with a shared database. See <a href="market#limits">Market &amp; trading</a>.</li>
+<li>Money needs Vault and an economy plugin.</li>
+<li><code>/chatalyst reload</code> does not touch Ichiba, and <code>/ichiba reload</code> does not touch Chatalyst.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-next" href="economy"><span>Next</span><strong>Balance top</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"ichiba","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

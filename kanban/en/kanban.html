@@ -1,0 +1,836 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kanban">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Kanban (what players see) · Kanban Docs</title>
+  <meta name="description" content="Kanban draws what players see - tab list, nametags with movement, unlockable titles and animated rank tags, scoreboard, MOTD, boss bar and action bar. It needs only Kaku.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kanban/en/kanban">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kanban/en/kanban">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kanban/es/kanban">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kanban/en/kanban">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kanban Docs">
+  <meta property="og:title" content="Kanban (what players see)">
+  <meta property="og:description" content="Kanban draws what players see - tab list, nametags with movement, unlockable titles and animated rank tags, scoreboard, MOTD, boss bar and action bar. It needs only Kaku.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kanban/en/kanban.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kanban/KANBAN_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#CBB994;--brand-deep:#695633;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kanban/en/" aria-label="Kanban Docs">
+        <img class="brand-lockup" src="../../theme/brands/kanban/KANBAN_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/kanban" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Kanban</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kanban/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Kanban</p><a class="nav-link is-active" aria-current="page" href="kanban">Kanban (what players see)</a><a class="nav-link" href="nametags">Tab list &amp; nametags</a><a class="nav-link" href="tags">Tags, titles &amp; effects</a><a class="nav-link" href="signs">Signs and holograms</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#what-it-needs">What it needs</a></li><li class="toc-h2"><a href="#install">Install</a></li><li class="toc-h2"><a href="#its-files">Its files</a></li><li class="toc-h2"><a href="#tab-list">Tab list</a></li><li class="toc-h2"><a href="#nametags">Nametags</a></li><li class="toc-h3"><a href="#title-line">Title line</a></li><li class="toc-h3"><a href="#movement">Movement</a></li><li class="toc-h3"><a href="#text-effects">Text effects</a></li><li class="toc-h2"><a href="#tags-titles-effects">Tags, titles &amp; effects</a></li><li class="toc-h2"><a href="#scoreboard">Scoreboard</a></li><li class="toc-h3"><a href="#different-boards-for-different-players">Different boards for different players</a></li><li class="toc-h2"><a href="#motd">MOTD</a></li><li class="toc-h3"><a href="#the-text-on-the-right-and-the-incompatible-mark">The text on the right and the &quot;incompatible&quot; mark</a></li><li class="toc-h2"><a href="#boss-bar-and-action-bar">Boss bar and action bar</a></li><li class="toc-h2"><a href="#resource-pack">Resource pack</a></li><li class="toc-h2"><a href="#dependencies-and-what-they-change">Dependencies and what they change</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#coming-from-chatalyst">Coming from Chatalyst</a></li><li class="toc-h2"><a href="#frequently-asked-questions">Frequently asked questions</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Kanban</p><h1>Kanban (what players see)</h1><p class="lead">Kanban draws what players see - tab list, nametags with movement, unlockable titles and animated rank tags, scoreboard, MOTD, boss bar and action bar. It needs only Kaku.</p></header>
+<article class="prose">
+<p>Kanban (看板, &quot;signboard&quot;) is the plugin of the family that draws <strong>everything the player sees of your server</strong>: the <strong>tab list</strong>, the <strong>nametags</strong> above the head (with a title line, movement and rows of items), <strong><a href="tags">tags, titles &amp; animated rank effects</a></strong>, the <strong>scoreboard</strong> on the right of the screen, the <strong>MOTD</strong> in the server list, the <strong>boss bar</strong> and the <strong>action bar</strong>, plus the <strong><a href="signs">signs</a></strong>: floating signs (<code>/cartel</code>) and colored text on real signs. It ships with Kanban&#39;s own gold palette, and most parts come <strong>off</strong> until you turn them on (the title catalog is always ready, gated by permissions).</p>
+<p>Kanban is its own jar (<code>Kanban-&lt;version&gt;.jar</code>) with its own folder, <code>plugins/Kanban/</code>. It needs <strong>Kaku</strong>, the free core, and does <strong>not</strong> need Chatalyst. The tab list, the nametags, and tags, titles and animated rank effects used to live inside Chatalyst; see <a href="#coming-from-chatalyst">Coming from Chatalyst</a>.</p>
+<h2 id="what-it-needs"><a class="anchor" href="#what-it-needs" aria-hidden="true">#</a>What it needs</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>Required and free. Download it from the <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">latest release</a>. The same Kaku serves every plugin of the family.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td><strong>Not required.</strong> On its own Kanban draws the rank (LuckPerms) and <code>%placeholders%</code>. With Chatalyst it also gets nicknames, <a href="../../chatalyst/en/anonymous">anonymous mode</a>, AFK and the rest of its <a href="../../chatalyst/en/placeholders">variables</a>, like <code>{rank_tag}</code> and <code>{player_nick}</code>.</td>
+</tr>
+<tr>
+<td>PacketEvents</td>
+<td><strong>Optional.</strong> Without it everything works. With it the scoreboard goes by packets and the action bar steps aside for other plugins (details <a href="#dependencies-and-what-they-change">below</a>). On Folia the scoreboard needs it.</td>
+</tr>
+<tr>
+<td>LuckPerms</td>
+<td>Optional. Gives the rank prefix and the groups used to pick tags and boards.</td>
+</tr>
+<tr>
+<td>PlaceholderAPI</td>
+<td>Optional. Lets you write <code>%placeholders%</code> in any text and registers Kanban&#39;s own <code>%kanban_*%</code> placeholders for titles, counters and animated rank effects.</td>
+</tr>
+</tbody></table></div>
+<p>If Kaku is missing, the server still loads Kanban, which writes a notice to the console with the download link and turns itself off. Its commands are not registered. See <a href="../../kaku/en/troubleshooting#chatalyst-does-not-start-and-the-console-names-kaku">Common problems</a>.</p>
+<h2 id="install"><a class="anchor" href="#install" aria-hidden="true">#</a>Install</h2>
+<ol>
+<li>Stop the server.</li>
+<li>Put <code>Kaku-&lt;version&gt;.jar</code> in <code>plugins/</code> if it is not there yet.</li>
+<li>Put <code>Kanban-&lt;version&gt;.jar</code> in <code>plugins/</code>.</li>
+<li>Start the server. The console shows the Kanban banner after the Kaku one, and Kanban creates <code>plugins/Kanban/</code>.</li>
+<li>Open the file of the part you want, set its <code>Enabled: true</code> and run <code>/kanban reload</code>.</li>
+</ol>
+<h2 id="its-files"><a class="anchor" href="#its-files" aria-hidden="true">#</a>Its files</h2>
+<p>Everything Kanban reads lives in <code>plugins/Kanban/</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yml</code></td>
+<td><code>Locale</code> and <code>Auto_Detect_Language</code> (only used when Chatalyst is not installed), plus <code>Tag.Max_Length</code> for personal tags.</td>
+</tr>
+<tr>
+<td><code>nametag.yml</code></td>
+<td>The tab list, the nametags (classic and floating), the title line, movement and the TAB hook.</td>
+</tr>
+<tr>
+<td><code>tags.yml</code></td>
+<td>The catalog of unlockable <a href="tags">titles, achievements, collections and rewards</a>.</td>
+</tr>
+<tr>
+<td><code>tagfx.yml</code></td>
+<td><a href="tags#animated-rank-tags">Animated rank tags</a> built from ItemsAdder font glyphs.</td>
+</tr>
+<tr>
+<td><code>pack.yml</code></td>
+<td>The optional <a href="#resource-pack">resource pack</a> with textures for the scoreboard and the tab list.</td>
+</tr>
+<tr>
+<td><code>scoreboard.yml</code></td>
+<td>The sidebar scoreboard and its extra boards.</td>
+</tr>
+<tr>
+<td><code>motd.yml</code></td>
+<td>The server-list MOTD.</td>
+</tr>
+<tr>
+<td><code>hud.yml</code></td>
+<td>The boss bar and the action bar.</td>
+</tr>
+<tr>
+<td><code>holograms.yml</code></td>
+<td>The floating signs of <code>/cartel</code>: settings, styles and presets. See <a href="signs">Signs and holograms</a>.</td>
+</tr>
+<tr>
+<td><code>signs.yml</code></td>
+<td>The colored text on real signs (<code>Fancy_Signs</code>) and its named styles.</td>
+</tr>
+<tr>
+<td><code>data/</code>, <code>images/</code></td>
+<td>The signs and murals of this server (<code>data/holograms.yml</code>, <code>data/murals.yml</code>) and the pictures they use.</td>
+</tr>
+<tr>
+<td><code>icons/</code></td>
+<td>The 64x64 PNG icons for the MOTD. Created when you turn the MOTD on.</td>
+</tr>
+<tr>
+<td><code>lang/</code></td>
+<td>Kanban&#39;s texts, one file per language (<code>en_US.yml</code>, <code>es_ES.yml</code>).</td>
+</tr>
+</tbody></table></div>
+<p>After editing any of them, run <code>/kanban reload</code>. <code>/kaku reload all</code> and the web panel button also reload Kanban. <code>/chatalyst reload</code> does not.</p>
+<h2 id="tab-list"><a class="anchor" href="#tab-list" aria-hidden="true">#</a>Tab list</h2>
+<p>The tab list is what players see when they hold the Tab key: the names with their rank, a header on top and a footer at the bottom. Turn it on in <code>plugins/Kanban/nametag.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Tab_List:
+  Enabled: true
+  Name_Format: &quot;{player_prefix}{rank_color}{player_name}{afk_tag}&quot;
+  Update_Interval: 10
+  Header:
+    - &quot;&lt;#CBB994&gt;◆ &lt;#FFF3DA&gt;YOUR SERVER&quot;
+    - &quot;&quot;
+  Footer:
+    - &quot;&quot;
+    - &quot;&lt;gray&gt;Ping: {ping_ms} &lt;dark_gray&gt;· {ping_quality}&quot;</code></pre></div>
+<p><code>Update_Interval</code> is in seconds. <code>{ping_ms}</code> shows the latency as a number colored by quality, <code>{ping_quality}</code> as a word (Excellent, Good, Fair, Slow, Laggy) and <code>{ping_bars}</code> as signal bars. A light can run across the header or footer lines; see <a href="#text-effects">Text effects</a>.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>If the <strong>TAB</strong> plugin (NEZNAMY) is installed, Kanban gives it the tab list and the classic nametags and stays out of their way. If Chatalyst is installed too, it pushes nicknames into TAB&#39;s list by itself (<code>TAB.Sync_Nick</code>, on by default; see <a href="nametags#tab-plugin">Tab list &amp; nametags</a>).</p>
+</div>
+<h2 id="nametags"><a class="anchor" href="#nametags" aria-hidden="true">#</a>Nametags</h2>
+<p>Minecraft draws the name above a player&#39;s head in one solid color. Kanban&#39;s <strong>floating nametag</strong> replaces it with text that shows the full style: gradients letter by letter, rank, icons, AFK tag, extra lines and movement. There is also the <strong>classic nametag</strong>, which only puts the rank around the vanilla name.</p>
+<p>Turn the floating one on in <code>plugins/Kanban/nametag.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Nametag:
+  Fancy:
+    Enabled: true
+    Format: &quot;{nametag_icon_left}{player_prefix}{player_nick}{afk_tag}{nametag_icon_right}&quot;
+    Height: 0.3
+    Hide_Sneaking: true</code></pre></div>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Without TAB, Kanban hides the vanilla name by itself. With TAB installed, also set <code>scoreboard-teams</code> → <code>invisible-nametags: true</code> in TAB&#39;s <code>config.yml</code>, or the vanilla name shows behind the floating one.</p>
+</div>
+<p>The tag follows the player through teleports, deaths and world changes, and hides in vanish and spectator mode. Every option of the tag (lines, permission groups, background, shadow, scale, billboard, view distance and sneak opacity) is explained on <a href="nametags">Tab list &amp; nametags</a>.</p>
+<h3 id="title-line"><a class="anchor" href="#title-line" aria-hidden="true">#</a>Title line</h3>
+<p>A second line above the name, such as &quot;KING OF EVERYTHING&quot;. Players with the permission set it themselves with <code>/nametagtitle title &lt;text&gt;</code>, so you can sell it as a rank perk. Side icons (<code>/nametagtitle iconleft</code> and <code>iconright</code>) sit on each side of the name.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">    Title:
+      Enabled: true
+      Format: &quot;{nametag_title}&quot;
+      Default_Format: &quot;%luckperms_meta_nametag_title%&quot;
+      Height: 0.55
+      Max_Length: 32</code></pre></div>
+<p><code>Default_Format</code> is what players with no title of their own show; point it at a LuckPerms meta value for per-rank titles. A title passes the same checks as a nickname: invisible characters are removed, colors need <code>kanban.nametagtitle.color</code>, the chat rules and swear filter apply (when Chatalyst is installed) and click or hover tags are blocked.</p>
+<h3 id="movement"><a class="anchor" href="#movement" aria-hidden="true">#</a>Movement</h3>
+<p>The floating tag can move. Kanban sends one key frame every 2 to 10 ticks and the player&#39;s own game draws everything in between, so it is smooth and costs the server only a few small packets per second. In <code>Nametag.Fancy.Motion</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">    Motion:
+      Enabled: true
+      Whole: &quot;float:amount=0.04, period=70&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Movement</th>
+<th>What it looks like</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>float</code></td>
+<td>The tag rises and falls gently.</td>
+</tr>
+<tr>
+<td><code>breathe</code></td>
+<td>The tag grows and shrinks.</td>
+</tr>
+<tr>
+<td><code>sway</code></td>
+<td>The tag tilts from side to side.</td>
+</tr>
+<tr>
+<td><code>swing</code></td>
+<td>The tag swings like a pendulum from the head.</td>
+</tr>
+<tr>
+<td><code>spin</code></td>
+<td>The tag turns around. Great for items; on text it shows edge-on twice per turn, so use <code>sway</code> or <code>swing</code> for text.</td>
+</tr>
+<tr>
+<td><code>orbit</code></td>
+<td>The tag circles the head.</td>
+</tr>
+</tbody></table></div>
+<p>Combine them with commas: <code>&quot;float:amount=0.04, sway:angle=5&quot;</code>. <code>Whole</code> moves the whole tag; <code>Lines.&lt;n&gt;</code> moves one line on its own (line 1 is the top one).</p>
+<p><strong>Transitions.</strong> A line can cycle through several texts (<code>Frames</code>, one every <code>Frame_Ticks</code>) and change between them with a <code>flip</code>, <code>roll</code>, <code>pop</code> or <code>fade</code>. The text always changes while the line is edge-on or at zero size, never half way:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">      Lines:
+        1:
+          Frames:
+            - &quot;&lt;#CBB994&gt;◆ &lt;#FFF3DA&gt;{player_name}&quot;
+            - &quot;&lt;#B9B3A5&gt;◆ &lt;#CBB994&gt;{player_prefix}&quot;
+          Frame_Ticks: 80
+          Transition: flip</code></pre></div>
+<p>This is how a tag can alternate between the player&#39;s name and their rank.</p>
+<p><strong>Reactions.</strong> The tag reacts to what happens to the player and then goes back to its loop. Each one has its own switch, <code>Type</code> (<code>shake</code>, <code>bounce</code> or <code>celebrate</code>), <code>Intensity</code> and <code>Cooldown_Ticks</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Reaction</th>
+<th>Default</th>
+<th>When it plays</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Damage</code></td>
+<td><code>shake</code></td>
+<td>The player is hurt.</td>
+</tr>
+<tr>
+<td><code>Chat</code></td>
+<td><code>bounce</code></td>
+<td>The player writes in chat.</td>
+</tr>
+<tr>
+<td><code>Kill</code></td>
+<td><code>celebrate</code></td>
+<td>The player kills another player.</td>
+</tr>
+<tr>
+<td><code>Level_Up</code></td>
+<td><code>celebrate</code></td>
+<td>The player gains a level.</td>
+</tr>
+</tbody></table></div>
+<p><strong>Rows of items.</strong> Up to 3 rows of 5 items float above the name: a diamond that spins, the player&#39;s own head, a gold ingot with a glow. <code>Item</code> takes a material, <code>head</code>, <code>itemsadder:namespace:id</code> or <code>nexo:id</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">      Rows:
+        - Item: gold_ingot
+          Motion: &quot;spin:speed=0.6&quot;
+          Glow: &quot;#CBB994&quot;
+          Scale: 0.4</code></pre></div>
+<p><code>Glow</code> draws the vanilla outline in that color, visible through walls.</p>
+<p><strong>Performance.</strong> Each viewer animates only the nearest tags (<code>Max_Animated_Per_Viewer</code>, 24 by default, within <code>Animate_Distance</code> blocks, 24). The rest stay still and visible. A fixed tag costs nothing: with <code>Motion</code> off, or with nothing that loops, no clock runs at all.</p>
+<h3 id="text-effects"><a class="anchor" href="#text-effects" aria-hidden="true">#</a>Text effects</h3>
+<p>Names, titles and headers can animate their color. What exists today:</p>
+<ul>
+<li><strong><code>Nametag.Fancy.Animation</code></strong> (shared by the floating tag, the tab list and the nickname in chat): <code>Mode: frames</code> rotates a list of texts, <code>Mode: wave</code> slides a gradient across the name and <code>Mode: flow</code> runs it around in a seamless loop. With <code>Per_Player: true</code> each player picks one of the 32 shipped presets (rainbow, fire, ocean, neon, gold, aurora and more) in <code>/nickcolor</code>. See <a href="nametags#animation">Tab list &amp; nametags</a>.</li>
+<li><strong><code>Tab_List.Animation</code></strong>: a light of the colors you choose that runs across some header and footer lines, letter by letter (<code>Header_Lines</code>, <code>Footer_Lines</code>, <code>Interval_Ticks</code>, <code>Steps</code>, <code>Colors</code>).</li>
+<li><strong><code>Scoreboard.Title_Animation</code></strong>, and <code>Animation</code> in each boss bar and action bar set: the same light on the sidebar title, the bar and the action bar.</li>
+</ul>
+<p><strong>Effect tags.</strong> Any text in the scoreboard (title and lines), the tab header and footer, the boss bar and the action bar can wrap part of it in an effect:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Title: '&lt;fx:shine&gt;YOUR SERVER&lt;/fx&gt;'
+  Lines:
+  - '&lt;#695633&gt;◆ &lt;fx:flow:#CBB994:#FFF3DA&gt;Season 3&lt;/fx&gt;'
+  - '&lt;fx:shine:#CBB994:#FFF3DA:width=5:pause=3:bold&gt;play.yourserver.net&lt;/fx&gt;'</code></pre></div>
+<p>The colors after the effect name are the palette (two or more, optional); <code>key=value</code> pairs tune it; <code>bold</code> makes it bold. The rest of the line keeps its own formatting.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Effect</th>
+<th>What you see</th>
+<th>Options (seconds and letters)</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>wave</code></td>
+<td>A light climbs the text letter by letter.</td>
+<td><code>steps=8</code>, <code>speed=3.3</code></td>
+</tr>
+<tr>
+<td><code>shine</code></td>
+<td>A thin band of light crosses the text, then it rests.</td>
+<td><code>width=4</code>, <code>sweep=1.6</code>, <code>pause=0.25</code></td>
+</tr>
+<tr>
+<td><code>pulse</code></td>
+<td>The whole text breathes between two tones.</td>
+<td><code>period=2.4</code>, <code>spread=0.15</code></td>
+</tr>
+<tr>
+<td><code>flow</code></td>
+<td>The gradient slides along the text, with no seam.</td>
+<td><code>speed=0.2</code>, <code>width=0</code></td>
+</tr>
+<tr>
+<td><code>typewriter</code></td>
+<td>The text is typed, stays, then is erased.</td>
+<td><code>cps=12</code>, <code>hold=2.5</code>, <code>erase=2</code>, <code>cursor=1</code></td>
+</tr>
+<tr>
+<td><code>fade</code></td>
+<td>The text fades in and out, letter by letter.</td>
+<td><code>in=0.7</code>, <code>out=0.7</code>, <code>hold=3</code>, <code>stagger=0.35</code></td>
+</tr>
+<tr>
+<td><code>sparkle</code></td>
+<td>A few letters twinkle now and then.</td>
+<td><code>period=2.6</code>, <code>density=0.35</code></td>
+</tr>
+</tbody></table></div>
+<p><code>Title_Animation</code>, <code>Tab_List.Animation</code> and the <code>Animation</code> of each bar also take <code>Effect:</code> (one of the names above) and <code>Params:</code> with the same options.</p>
+<p>One animation clock drives every effect, and a text that is the same for everyone is drawn once per frame, not once per player: with 500 players animating the tab, a boss bar and an action bar, a frame costs about 1.5 ms. Text with <code>{variables}</code> is drawn per player, so keep effects on fixed text where you can. In the boss bar and action bar, <code>typewriter</code> and <code>fade</code> fit inside each message&#39;s turn.</p>
+<h2 id="tags-titles-effects"><a class="anchor" href="#tags-titles-effects" aria-hidden="true">#</a>Tags, titles &amp; effects</h2>
+<p>Kanban owns the unlockable title catalog (<code>/tag</code>), personal prefix/suffix tags (<code>/tag prefix</code> and <code>/tag suffix</code>), title counters (<code>/tagcontador</code>) and animated rank tags (<code>tagfx.yml</code>).</p>
+<ul>
+<li><strong>Catalog (<code>tags.yml</code>):</strong> define titles with requirements (mobs killed, playtime, blocks mined, advancements, placeholders, counters and more), collections, seasons, achievement points and reward commands. Edit in game with <code>/tag admin</code>.</li>
+<li><strong>Animated rank tags (<code>tagfx.yml</code>):</strong> frame-based ItemsAdder glyph tags published through <code>%kanban_fx_&lt;name&gt;%</code> and <code>%kanban_fx_auto%</code>.</li>
+<li><strong>Placeholders:</strong> with PlaceholderAPI, Kanban publishes <code>%kanban_title_*%</code>, <code>%kanban_counter_*%</code>, <code>%kanban_achievement_*%</code>, <code>%kanban_collections_*%</code> and <code>%kanban_fx_*%</code> even without Chatalyst. With Chatalyst installed, <code>{tag_prefix}</code> / <code>{tag_suffix}</code> and the legacy <code>%chatalyst_*%</code> title/effect names also keep working.</li>
+</ul>
+<p>Every option, requirement type, command and placeholder is covered on <a href="tags">Tags, titles &amp; effects</a>.</p>
+<h2 id="scoreboard"><a class="anchor" href="#scoreboard" aria-hidden="true">#</a>Scoreboard</h2>
+<p>The sidebar scoreboard is the panel on the right of the screen: your server&#39;s name on top and up to 15 lines below. Each player gets their own, with their own values (their name, rank, world, online count). Lines that did not change are not sent again, so it stays light.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Scoreboard:
+  Enabled: true
+  Title: 'YOUR SERVER'
+  Update_Interval_Ticks: 20
+  Hide_Numbers: true
+  Lines:
+  - '&lt;#695633&gt;━━━━━━━━━━━━━━━'
+  - '&lt;#CBB994&gt;◆ &lt;#B9B3A5&gt;Player'
+  - '  &lt;#FFF3DA&gt;{player_nick}'
+  - ''
+  - '&lt;#CBB994&gt;◆ &lt;#B9B3A5&gt;Online'
+  - '  &lt;#FFF3DA&gt;{online}&lt;#8E7B57&gt;/{max_players}'</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns the scoreboard on.</td>
+</tr>
+<tr>
+<td><code>Title</code></td>
+<td><code>YOUR SERVER</code></td>
+<td>The text on top.</td>
+</tr>
+<tr>
+<td><code>Title_Bold</code></td>
+<td><code>true</code></td>
+<td>Writes the title in bold.</td>
+</tr>
+<tr>
+<td><code>Title_Animation</code></td>
+<td>on</td>
+<td>A light that runs across the title. Its colors replace the title&#39;s formatting.</td>
+</tr>
+<tr>
+<td><code>Lines</code></td>
+<td>the gold board</td>
+<td>Top to bottom, up to 15. An empty line is a spacer.</td>
+</tr>
+<tr>
+<td><code>Update_Interval_Ticks</code></td>
+<td><code>20</code></td>
+<td>How often the lines are re-read. Only lines that changed are re-sent.</td>
+</tr>
+<tr>
+<td><code>Hide_Numbers</code></td>
+<td><code>true</code></td>
+<td>Hides the red numbers on the right (Minecraft 1.20.3 and later).</td>
+</tr>
+<tr>
+<td><code>Worlds</code></td>
+<td><code>[]</code></td>
+<td>Only show it in these worlds. Empty is every world.</td>
+</tr>
+</tbody></table></div>
+<p>Lines accept <code>{player_nick}</code>, <code>{player_name}</code>, <code>{player_prefix}</code>, <code>{rank_tag}</code>, <code>{world}</code>, <code>{online}</code>, <code>{max_players}</code>, <code>{ping}</code>, <code>%placeholders%</code>, MiniMessage and <code>&amp;</code> codes.</p>
+<h3 id="different-boards-for-different-players"><a class="anchor" href="#different-boards-for-different-players" aria-hidden="true">#</a>Different boards for different players</h3>
+<p><code>Boards</code> gives some players their own scoreboard, by permission or by world. Each player sees the board with the <strong>highest <code>Priority</code></strong> whose <code>Permission</code> they have and whose <code>Worlds</code> they are in; if none fits, they get the main one. A board sets its own <code>Title</code>, <code>Title_Animation</code> and <code>Lines</code>, and whatever it leaves out comes from the main scoreboard.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Boards:
+    staff:
+      Priority: 10
+      Permission: kanban.scoreboard.staff
+      Title: 'STAFF'
+      Lines: ['&lt;#CBB994&gt;◆ &lt;#B9B3A5&gt;Online', '  &lt;#FFF3DA&gt;{online}']
+    nether:
+      Priority: 5
+      Worlds: [world_nether]
+      Title: 'NETHER'</code></pre></div>
+<p>Players can hide their own scoreboard with <code>/kanban scoreboard off</code> and bring it back with <code>/kanban scoreboard on</code>. The choice is saved.</p>
+<h2 id="motd"><a class="anchor" href="#motd" aria-hidden="true">#</a>MOTD</h2>
+<p>The MOTD is the two lines players see under your server&#39;s name in the multiplayer list. Kanban can rotate several, color them with gradients, show a tooltip over the player count, use a different icon for each and switch to a maintenance message when you turn the whitelist on.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">MOTD:
+  Enabled: true
+  Mode: RANDOM
+  Entries:
+    welcome:
+      Weight: 1
+      Line_1: '&lt;gradient:#CBB994:#FFF3DA&gt;&lt;bold&gt;◆ YOUR SERVER ◆&lt;/bold&gt;&lt;/gradient&gt;'
+      Line_2: '&lt;#B9B3A5&gt;Survival, economy and events'
+      Icon: welcome.png
+    season:
+      Weight: 1
+      Line_1: '&lt;gradient:#FFF3DA:#CBB994&gt;&lt;bold&gt;◆ NEW SEASON ◆&lt;/bold&gt;&lt;/gradient&gt;'
+      Line_2: '&lt;#B9B3A5&gt;Fresh world, fresh start'</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Mode</code></td>
+<td><code>RANDOM</code> picks an entry on every ping (more <code>Weight</code>, more often); <code>SEQUENTIAL</code> goes one after the other.</td>
+</tr>
+<tr>
+<td><code>Entries.&lt;id&gt;.Line_1</code> / <code>Line_2</code></td>
+<td>The two lines. MiniMessage and <code>&amp;</code> codes. <code>{online}</code> and <code>{max_players}</code> are filled in on every ping.</td>
+</tr>
+<tr>
+<td><code>Entries.&lt;id&gt;.Hover</code></td>
+<td>The tooltip over the player count, instead of the player names. Missing: the real player list (staff in vanish are removed). <code>[]</code>: no tooltip. Only the 16 vanilla colors show in a tooltip.</td>
+</tr>
+<tr>
+<td><code>Entries.&lt;id&gt;.Icon</code></td>
+<td>The file name of a 64x64 PNG that you put in <code>plugins/Kanban/icons/</code>. If the file is missing, that entry keeps the server icon and the console says so.</td>
+</tr>
+<tr>
+<td><code>Max_Players</code></td>
+<td>The maximum shown. <code>0</code> is the real one. The number of players is never changed, so staff in vanish stay hidden.</td>
+</tr>
+<tr>
+<td><code>Center</code></td>
+<td>Pads each line with spaces so it sits in the middle (<code>Width: 270</code> is the vanilla list). Symbols the font does not know are estimated: fix one with <code>Glyph_Widths</code> if a line looks off-centre.</td>
+</tr>
+<tr>
+<td><code>Maintenance</code></td>
+<td>The entry used while the whitelist is on (<code>Use_When_Whitelist: true</code>), or always (<code>Always: true</code>) to announce a closed server. It has the same fields as an entry.</td>
+</tr>
+</tbody></table></div>
+<h3 id="the-text-on-the-right-and-the-incompatible-mark"><a class="anchor" href="#the-text-on-the-right-and-the-incompatible-mark" aria-hidden="true">#</a>The text on the right and the &quot;incompatible&quot; mark</h3>
+<p><code>Version_Text</code> replaces the player count on the right with your own text, for example <code>Closed</code>. The game only draws that text when it thinks the server speaks another protocol, so Kanban marks the ping that way, and the server shows the <strong>red &quot;incompatible&quot; mark</strong> in the list. Every MOTD plugin that does this has the same effect, and it is not a bug. If you do not want the mark, leave <code>Version_Text: &#39;&#39;</code> and the normal count and version stay.</p>
+<h2 id="boss-bar-and-action-bar"><a class="anchor" href="#boss-bar-and-action-bar" aria-hidden="true">#</a>Boss bar and action bar</h2>
+<p>Both live in <code>plugins/Kanban/hud.yml</code> and are off by default.</p>
+<p>The <strong>boss bar</strong> is the bar at the top of the screen. Each bar has a <code>Priority</code>, optional <code>Worlds</code> and <code>Permission</code>, a <code>Color</code> and <code>Style</code>, and <code>Messages</code> that take turns (<code>Interval_Seconds</code> each). Its <code>Progress</code> can be <code>FIXED</code>, a <code>COUNTDOWN</code> that repeats (<code>Drain: true</code> goes from full to empty) or <code>VARIABLE</code>, a number read from a variable, for example <code>%player_health%</code> from 0 to 20. <code>Max_Bars</code> is how many matching bars one player sees at once.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Bossbar:
+  Enabled: true
+  Bars:
+    welcome:
+      Priority: 10
+      Color: YELLOW
+      Interval_Seconds: 8
+      Messages:
+      - '&lt;#CBB994&gt;◆ &lt;#FFF3DA&gt;Welcome to &lt;#CBB994&gt;YOUR SERVER'
+      - '&lt;#CBB994&gt;◆ &lt;#FFF3DA&gt;{online}&lt;#8E7B57&gt;/{max_players} &lt;#B9B3A5&gt;players online'
+      Progress:
+        Type: COUNTDOWN
+        Seconds: 24
+        Drain: true</code></pre></div>
+<p>The <strong>action bar</strong> is the single line above the hotbar. It works in <code>Sets</code> that follow the same rules as the bars (<code>Priority</code>, <code>Worlds</code>, <code>Permission</code>, <code>Messages</code>).</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Actionbar:
+  Enabled: true
+  Sets:
+    tips:
+      Priority: 10
+      Interval_Seconds: 10
+      Messages:
+      - '&lt;#CBB994&gt;◆ &lt;#FFF3DA&gt;{player_nick} &lt;#8E7B57&gt;· &lt;#B9B3A5&gt;{world}'</code></pre></div>
+<p>The action bar holds <strong>one</strong> line per player: the last message from any plugin replaces the one before. To leave room for other plugins, Kanban stays quiet for a while after each message. With PacketEvents it hears the action bars other plugins send and waits <code>Yield_Seconds</code> after each one, so theirs is read. Without PacketEvents it cannot tell, and only waits <code>Pause_Seconds</code> after its own.</p>
+<p>Every player can switch both off for themselves with <code>/kanban bossbar</code> and <code>/kanban actionbar</code>. The choice is saved.</p>
+<h2 id="resource-pack"><a class="anchor" href="#resource-pack" aria-hidden="true">#</a>Resource pack</h2>
+<p>Kanban can build a small resource pack that gives the scoreboard and the tab list their own textures: a framed panel, icons and a colored title. It is <strong>off</strong> by default. Set it up in <code>plugins/Kanban/pack.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Resource_Pack:
+  Enabled: false
+  Style: kanban
+  Port: 8813
+  Bind: 0.0.0.0
+  Public_Url: ''
+  External_Url: ''
+  Required: false</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Builds the pack and sends it to every player who joins.</td>
+</tr>
+<tr>
+<td><code>Style</code></td>
+<td><code>kanban</code></td>
+<td>The look: <code>kanban</code>, <code>madera</code>, <code>linea</code> or <code>espectro</code>. PNG files with the same names in <code>plugins/Kanban/pack/styles/&lt;style&gt;/</code> replace the built-in ones.</td>
+</tr>
+<tr>
+<td><code>Port</code></td>
+<td><code>8813</code></td>
+<td>Kanban serves the pack itself over HTTP on this port (only <code>/kanban.zip</code>). Open the port in your firewall or host panel, or players cannot download it.</td>
+</tr>
+<tr>
+<td><code>Bind</code></td>
+<td><code>0.0.0.0</code></td>
+<td>The network address the HTTP server listens on. <code>0.0.0.0</code> is all of them.</td>
+</tr>
+<tr>
+<td><code>Public_Url</code></td>
+<td>empty</td>
+<td>The address players download from. Empty uses the <code>server-ip</code> of <code>server.properties</code> (or this machine&#39;s local IP) and the port. Behind a proxy, NAT or a host panel, write your public address, for example <code>http://203.0.113.5:8813/kanban.zip</code>.</td>
+</tr>
+<tr>
+<td><code>External_Url</code></td>
+<td>empty</td>
+<td>If set, Kanban opens no port and sends this URL instead. Upload <code>plugins/Kanban/pack/kanban-&lt;style&gt;.zip</code> there, and upload it again after every change (its SHA-1 must match or the client refuses it).</td>
+</tr>
+<tr>
+<td><code>Required</code></td>
+<td><code>false</code></td>
+<td><code>true</code> disconnects a player who declines the pack. <code>false</code> lets them play with the usual text.</td>
+</tr>
+<tr>
+<td><code>Prompt</code>, <code>Prompt_es</code></td>
+<td>a short notice</td>
+<td>The message on the download screen (MiniMessage). <code>Prompt_es</code> goes to Spanish clients.</td>
+</tr>
+</tbody></table></div>
+<p>Players who loaded the pack see <code>Pack_Title</code> and <code>Pack_Lines</code> (in <code>scoreboard.yml</code>, and each board in <code>Boards</code> can have its own) and <code>Pack_Header</code> and <code>Pack_Footer</code> (in the <code>Tab_List</code> of <code>nametag.yml</code>) instead of the usual <code>Title</code>, <code>Lines</code>, <code>Header</code> and <code>Footer</code>. Everyone else (still downloading, declined, failed or the pack off) keeps the usual text. These tags work in those lines, and also in <code>Title</code>, <code>Lines</code>, the boss bar and the action bar:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tag</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>&lt;glyph:name&gt;</code></td>
+<td>A texture of the active style, such as <code>fila-00</code> or <code>persona</code>. Without the pack it shows the style&#39;s fallback, or nothing.</td>
+</tr>
+<tr>
+<td><code>&lt;space:N&gt;</code></td>
+<td>Moves N pixels to the right (negative is left), to lay textures over each other. Without the pack: nothing if N is negative, about N/4 spaces if positive.</td>
+</tr>
+<tr>
+<td><code>&lt;ink:label&gt;</code></td>
+<td>A color of the style: <code>label</code>, <code>value</code>, <code>secondary</code>, <code>accent</code> or <code>title</code>.</td>
+</tr>
+<tr>
+<td><code>&lt;tab_plate&gt;</code></td>
+<td>In <code>Pack_Header</code>: the whole textured tab plate, as tall as the list each player sees.</td>
+</tr>
+</tbody></table></div>
+<p>Run <code>/kanban pack status</code> to see the style, the address, the SHA-1 and how many players have the pack, and <code>/kanban pack send &lt;player&gt;</code> to send it again to one player. Both need <code>kanban.admin</code>. After changing <code>pack.yml</code>, run <code>/kanban reload</code>.</p>
+<h2 id="dependencies-and-what-they-change"><a class="anchor" href="#dependencies-and-what-they-change" aria-hidden="true">#</a>Dependencies and what they change</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>If this is installed</th>
+<th>What changes</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Nothing but Kaku</td>
+<td>The tab list, the nametags, tags, titles and animated rank effects, the MOTD, the boss bar, the action bar and the scoreboard all work. The scoreboard gives each player their own Paper scoreboard that copies the teams of the main one, so the nametags keep their prefixes and hidden vanilla names. The copy is only refreshed when something changes.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>The variables of Chatalyst appear in every text: <code>{rank_tag}</code>, nicknames, AFK, the anonymous-mode name. The nickname menus get their buttons for the title and the animation. <code>{tag_prefix}</code>, <code>{tag_suffix}</code> and the legacy <code>%chatalyst_title_*%</code> / <code>%chatalyst_fx_*%</code> placeholders work in Chatalyst, and personal tags pass Chatalyst&#39;s chat filter.</td>
+</tr>
+<tr>
+<td>PacketEvents</td>
+<td>The scoreboard goes by packets and never touches the server&#39;s scoreboard. This is the best choice when other plugins show objectives under names or in the tab. The action bar also hears other plugins and yields to them.</td>
+</tr>
+<tr>
+<td>TAB (NEZNAMY)</td>
+<td>Kanban hands over the tab list and the classic nametags. The floating nametag can still be used (see the warning above).</td>
+</tr>
+<tr>
+<td>Folia</td>
+<td>Everything runs, but the <strong>scoreboard needs PacketEvents</strong>, and classic nametags stay off because Folia does not support scoreboard teams.</td>
+</tr>
+</tbody></table></div>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/kanban reload</code></td>
+<td><code>kanban.admin</code> (op)</td>
+<td>Reloads Kanban&#39;s files, texts, tab list and nametags.</td>
+</tr>
+<tr>
+<td><code>/kanban scoreboard [on|off]</code></td>
+<td><code>kanban.scoreboard.toggle</code> (true)</td>
+<td>Hides or shows your own scoreboard.</td>
+</tr>
+<tr>
+<td><code>/kanban bossbar</code></td>
+<td><code>kanban.scoreboard.toggle</code> (true)</td>
+<td>Hides or shows your own boss bar.</td>
+</tr>
+<tr>
+<td><code>/kanban actionbar</code></td>
+<td><code>kanban.scoreboard.toggle</code> (true)</td>
+<td>Hides or shows your own action bar.</td>
+</tr>
+<tr>
+<td><code>/kanban pack [status|send &lt;player&gt;]</code></td>
+<td><code>kanban.admin</code> (op)</td>
+<td>Shows what the <a href="#resource-pack">resource pack</a> sends, or sends it again to one player.</td>
+</tr>
+<tr>
+<td><code>/cartel</code> (<code>/holo</code>, <code>/hologram</code>…)</td>
+<td><code>kanban.command.hologram</code> (op)</td>
+<td>Creates and edits floating signs. See <a href="signs">Signs and holograms</a>.</td>
+</tr>
+<tr>
+<td><code>/nametagtitle title &lt;text|off&gt;</code> (<code>/ntitle</code>, <code>/nametagicon</code>)</td>
+<td><code>kanban.nametagtitle</code> (op)</td>
+<td>Sets your title line.</td>
+</tr>
+<tr>
+<td><code>/nametagtitle iconleft|iconright &lt;text|off&gt;</code></td>
+<td><code>kanban.nametagtitle</code> (op)</td>
+<td>Sets your side icons.</td>
+</tr>
+<tr>
+<td><code>/nametagtitle &lt;title|iconleft|iconright&gt; &lt;player&gt; &lt;text|off&gt;</code></td>
+<td><code>kanban.nametagtitle.others</code> (op)</td>
+<td>Changes another player&#39;s title or icons.</td>
+</tr>
+<tr>
+<td><code>/tag</code> (<code>/title</code>, <code>/titulo</code>, <code>/tags</code>…)</td>
+<td><code>kanban.tag</code> (op)</td>
+<td>Opens the title catalog, equips titles or sets a personal prefix/suffix. See <a href="tags#commands-and-permissions">Tags, titles &amp; effects</a>.</td>
+</tr>
+<tr>
+<td><code>/tag admin</code></td>
+<td><code>kanban.tag.admin</code> (op)</td>
+<td>Opens the title catalog editor.</td>
+</tr>
+<tr>
+<td><code>/tagcontador &lt;player&gt; &lt;key&gt; [amount]</code> (<code>/tagcounter</code>…)</td>
+<td><code>kanban.admin.tags</code> (op)</td>
+<td>Changes a title counter.</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Default</th>
+<th>What it allows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>kanban.admin</code></td>
+<td>op</td>
+<td><code>/kanban reload</code> and <code>/kanban pack</code>.</td>
+</tr>
+<tr>
+<td><code>kanban.scoreboard.toggle</code></td>
+<td>true</td>
+<td>Hiding or showing your own scoreboard, boss bar and action bar.</td>
+</tr>
+<tr>
+<td><code>kanban.nametagtitle.color</code></td>
+<td>op</td>
+<td>Colors and ItemsAdder icons in titles and icons.</td>
+</tr>
+<tr>
+<td><code>kanban.nametag.seeself</code></td>
+<td>op</td>
+<td>Seeing your own floating nametag in third person (useful in F5 for testing).</td>
+</tr>
+<tr>
+<td><code>kanban.tag.color</code>, <code>kanban.tag.others</code>, <code>kanban.tag.realname</code></td>
+<td>op</td>
+<td>Colors in personal tags, changing another player&#39;s personal tag, and seeing real names in tag menus.</td>
+</tr>
+<tr>
+<td><code>kanban.command.hologram</code>, <code>kanban.hologram.action</code>, <code>kanban.hologram.action.console</code>, <code>kanban.hologram.image.url</code></td>
+<td>op</td>
+<td>Using <code>/cartel</code>, giving a sign a click action (player or console command) and using <code>https://</code> images.</td>
+</tr>
+<tr>
+<td><code>kanban.hologram.cooldown.bypass</code></td>
+<td>false</td>
+<td>Clicking signs without waiting for their cooldown.</td>
+</tr>
+<tr>
+<td><code>kanban.sign.colors</code></td>
+<td>false</td>
+<td>Colors, gradients and styles on real signs. <code>kanban.sign.*</code> (op) grants it. See <a href="signs#permissions">Signs and holograms</a>.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The nametag and tag permissions used to start with <code>chatalyst.</code> (<code>chatalyst.nametagtitle*</code>, <code>chatalyst.nametag.seeself</code>, <code>chatalyst.tag*</code>, <code>chatalyst.admin.tags</code>), and the same goes for the sign ones (<code>chatalyst.command.hologram</code>, <code>chatalyst.hologram.*</code>, <code>chatalyst.sign.*</code>). The old names still work as aliases, so you do not have to change anything in LuckPerms; use the <code>kanban.*</code> ones for new grants.</p>
+</div>
+<h2 id="coming-from-chatalyst"><a class="anchor" href="#coming-from-chatalyst" aria-hidden="true">#</a>Coming from Chatalyst</h2>
+<p>Older versions of Chatalyst drew the tab list and the nametags and included tags, titles and animated rank effects. The first time Kanban starts next to a <code>plugins/Chatalyst/</code> folder, it copies what you had there into <code>plugins/Kanban/</code>:</p>
+<ul>
+<li>The <code>Nametag</code>, <code>Tab_List</code> and <code>TAB</code> sections of your <code>nametag.yml</code>, over Kanban&#39;s own file, so you keep your settings and Kanban&#39;s comments. Very old servers with one big <code>config.yml</code> are read too.</li>
+<li><code>tags.yml</code>, <code>tagfx.yml</code> and the <code>Tag</code> section (<code>Tag.Max_Length</code>) from <code>players.yml</code> into <code>plugins/Kanban/config.yml</code> (tracked with its own mark, so servers that already ran Kanban still get this import once).</li>
+<li><code>Locale</code> and <code>Auto_Detect_Language</code>.</li>
+<li>The nametag title and <code>tag.*</code> texts you changed in <code>plugins/Chatalyst/lang/</code> (only the lines that differ from the factory ones).</li>
+<li>Your floating signs and murals (<code>data/holograms.yml</code>, <code>data/murals.yml</code>), the <code>images/</code> folder, the <code>Holograms</code>, <code>Hologram_Presets</code> and <code>Fancy_Signs</code> settings and the sign texts, with yet another mark of their own (<code>.imported-holograms-from-chatalyst</code>). See <a href="signs#coming-from-chatalyst">Signs and holograms</a>.</li>
+</ul>
+<p>Nothing is removed from <code>plugins/Chatalyst/</code>. Players&#39; titles, unlocks, counters, personal tags and chosen animations are not copied because they are not in config files: they live in the shared storage of Kaku and Kanban keeps reading them from there. From then on Kanban only reads its own folder, so make your changes in <code>plugins/Kanban/</code>.</p>
+<p>For the general steps of moving features between plugins of the family, see <a href="../../kaku/en/upgrading#moving-features-to-other-plugins-of-the-family">Upgrading</a>.</p>
+<p>Kanban imports in three parts (tab list and nametags, titles, signs) and keeps a small hidden file in <code>plugins/Kanban/</code> for each, to remember how it went. You never have to create, edit or delete them.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Done</th>
+<th>Pending</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Tab list and nametags</td>
+<td><code>.imported-from-chatalyst</code></td>
+<td><code>.chatalyst-import-pending</code></td>
+</tr>
+<tr>
+<td>Titles and animated rank tags</td>
+<td><code>.imported-tags-from-chatalyst</code></td>
+<td><code>.chatalyst-tags-import-pending</code></td>
+</tr>
+<tr>
+<td>Signs</td>
+<td><code>.imported-holograms-from-chatalyst</code></td>
+<td><code>.chatalyst-holograms-import-pending</code></td>
+</tr>
+</tbody></table></div>
+<p>A &quot;done&quot; file means that part finished with no errors and Kanban will not import it again. A &quot;pending&quot; file means the import started but some part failed, and Kanban tries again on the next start.</p>
+<h2 id="frequently-asked-questions"><a class="anchor" href="#frequently-asked-questions" aria-hidden="true">#</a>Frequently asked questions</h2>
+<p><strong>Do I need Chatalyst for Kanban?</strong> No. Without it you lose the Chatalyst variables, nicknames and the anonymous-mode name, and the title does not pass the chat filter, because that filter belongs to Chatalyst.</p>
+<p><strong>Do I need PacketEvents?</strong> No. Install it if you want the scoreboard by packets, or the action bar to yield to other plugins. On Folia it is required for the scoreboard.</p>
+<p><strong>My server shows a red &quot;incompatible&quot; mark in the list.</strong> That is the price of <code>MOTD.Version_Text</code>: see <a href="#the-text-on-the-right-and-the-incompatible-mark">above</a>. Leave it empty to remove the mark.</p>
+<p><strong>I see the vanilla name behind the floating one.</strong> You use TAB. Set <code>scoreboard-teams</code> → <code>invisible-nametags: true</code> in TAB&#39;s <code>config.yml</code>.</p>
+<p><strong>Players do not see their own nametag.</strong> The game never shows you your own name. Players see their own floating tag in third person (F5); with <code>Fancy.Show_Own: false</code> only players with <code>kanban.nametag.seeself</code> do.</p>
+<p><strong>The MOTD line looks off-centre.</strong> Symbols outside the normal font are estimated. Look at it once in game and fix the width of any symbol in <code>MOTD.Glyph_Widths</code>.</p>
+<p><strong>Another plugin&#39;s action bar disappears or blinks.</strong> Install PacketEvents so Kanban hears it and yields. Without it, raise <code>Actionbar.Pause_Seconds</code>.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>The floating tag is a text entity of the server, so which tags animate is decided per tag, not per viewer.</li>
+<li>Item rows from ItemsAdder and Nexo are read through their public API; if an id does not resolve, the row skips it with a warning in the console.</li>
+<li>Icons in titles need ItemsAdder (or a resource pack that maps the token). Without it <code>:shield:</code> shows as text.</li>
+<li>Chat lines cannot be animated after they are sent: each new message uses the frame of that moment.</li>
+<li>In <a href="../../chatalyst/en/anonymous">anonymous mode</a>, the title and side icons are hidden.</li>
+<li><code>/kanban reload</code> does not touch Chatalyst, and <code>/chatalyst reload</code> does not touch Kanban.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-next" href="nametags"><span>Next</span><strong>Tab list &amp; nametags</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kanban","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

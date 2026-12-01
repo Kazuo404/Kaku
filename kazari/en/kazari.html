@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kazari">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Kazari · Kazari Docs</title>
+  <meta name="description" content="Kazari is the free cosmetics plugin of the family. Players wear particle auras, movement trails and projectile trails picked from a wardrobe, and you decide which are free, sold or granted.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kazari/en/kazari">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kazari/en/kazari">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kazari/es/kazari">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kazari/en/kazari">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kazari Docs">
+  <meta property="og:title" content="Kazari">
+  <meta property="og:description" content="Kazari is the free cosmetics plugin of the family. Players wear particle auras, movement trails and projectile trails picked from a wardrobe, and you decide which are free, sold or granted.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kazari/en/kazari.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kazari/KAZARI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#A59ACA;--brand-deep:#675287;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kazari/en/" aria-label="Kazari Docs">
+        <img class="brand-lockup" src="../../theme/brands/kazari/KAZARI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/kazari" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Kazari</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kazari/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Kazari</p><a class="nav-link is-active" aria-current="page" href="kazari">Kazari</a><a class="nav-link" href="cosmetics">Cosmetics file</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#what-it-needs">What it needs</a></li><li class="toc-h2"><a href="#install">Install</a></li><li class="toc-h2"><a href="#the-wardrobe">The wardrobe</a></li><li class="toc-h2"><a href="#ways-to-unlock-a-piece">Ways to unlock a piece</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#configyml">config.yml</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Kazari</p><h1>Kazari</h1><p class="lead">Kazari is the free cosmetics plugin of the family. Players wear particle auras, movement trails and projectile trails picked from a wardrobe, and you decide which are free, sold or granted.</p></header>
+<article class="prose">
+<p>Kazari (飾り, &quot;adornment&quot;) adds particle cosmetics to your server. A player opens a wardrobe with <code>/kazari</code> and wears an <strong>aura</strong> around their body, a <strong>trail</strong> that follows their steps or a <strong>trail on the arrows and other projectiles</strong> they shoot. Each player wears at most one piece in each of those three places.</p>
+<p>Kazari is free. It is its own jar (<code>Kazari-&lt;version&gt;.jar</code>) with its own folder, <code>plugins/Kazari/</code>. It needs <strong>Kaku</strong>, the free core, and does <strong>not</strong> need Chatalyst. It ships ready to use: 120 pieces are included (40 auras, 40 movement trails and 40 projectile trails), and you can edit them or add your own in <a href="cosmetics">the cosmetics file</a>.</p>
+<h2 id="what-it-needs"><a class="anchor" href="#what-it-needs" aria-hidden="true">#</a>What it needs</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>Required and free. Download it from the <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">latest release</a>. The same Kaku serves every plugin of the family.</td>
+</tr>
+<tr>
+<td>Vault and an economy plugin</td>
+<td>Optional. Without them nobody can buy pieces with in-game money: pieces are unlocked only with permissions or with <code>/kazari give</code>.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>Not required.</td>
+</tr>
+</tbody></table></div>
+<p>If Kaku is missing, the server still loads Kazari, which writes a notice to the console saying what is missing and where to download it, and does nothing else. See <a href="../../kaku/en/troubleshooting#chatalyst-does-not-start-and-the-console-names-kaku">Common problems</a>.</p>
+<h2 id="install"><a class="anchor" href="#install" aria-hidden="true">#</a>Install</h2>
+<ol>
+<li>Stop the server.</li>
+<li>Put <code>Kaku-&lt;version&gt;.jar</code> in <code>plugins/</code> if it is not there yet.</li>
+<li>Put <code>Kazari-&lt;version&gt;.jar</code> in <code>plugins/</code>. To sell pieces, install Vault and an economy plugin too.</li>
+<li>Start the server. Kazari creates <code>plugins/Kazari/</code> with <code>config.yml</code>, <code>cosmetics.yml</code> and <code>lang/</code>.</li>
+<li>Join and type <code>/kazari</code>.</li>
+</ol>
+<p>After editing <code>config.yml</code>, <code>cosmetics.yml</code> or <code>lang/</code>, run <code>/kazari reload</code>. See <a href="../../kaku/en/family#reloading">Manage the family</a> for reloading every plugin at once.</p>
+<h2 id="the-wardrobe"><a class="anchor" href="#the-wardrobe" aria-hidden="true">#</a>The wardrobe</h2>
+<p><code>/kazari</code> opens the wardrobe. Everything is done with clicks:</p>
+<ul>
+<li><strong>Home.</strong> It shows three categories: <strong>Auras</strong>, <strong>Movement trails</strong> and <strong>Projectile trails</strong>. Each one says how many pieces you have unlocked out of the total and which one you are wearing.</li>
+<li><strong>A category.</strong> Its pieces are laid out in one row per rarity: common, rare, epic and legendary. A row with more than eight pieces continues in the next row, and a category with many pieces gets several pages, with arrows to move between them.</li>
+<li><strong>Wear and remove.</strong> A click on a piece you own puts it on. Another click on it takes it off.</li>
+<li><strong>Try.</strong> A right click on any piece, or the <strong>Try</strong> mode, previews it for a few seconds. Only you see the preview. Try mode is meant for Bedrock players, who have no right click: the button in the bottom row switches between &quot;On click: Equip&quot; and &quot;On click: Try&quot;.</li>
+<li><strong>Buy.</strong> Pieces with a price need two clicks on the same piece: the first one asks you to confirm and the second one buys it and puts it on. Clicking anything else in between cancels the purchase. Buying needs Vault and an economy plugin.</li>
+<li><strong>Remove.</strong> A button in the bottom row takes off the piece of that category. Another one goes back to Home.</li>
+<li><strong>On Home.</strong> One button takes off everything you wear (it asks for two clicks as well) and another shows or hides the cosmetics of other players.</li>
+</ul>
+<p>The wardrobe follows the player&#39;s language, with English and Spanish included.</p>
+<h2 id="ways-to-unlock-a-piece"><a class="anchor" href="#ways-to-unlock-a-piece" aria-hidden="true">#</a>Ways to unlock a piece</h2>
+<p>A player can wear a piece when any of these is true:</p>
+<ol>
+<li>They <strong>bought</strong> it in the wardrobe (the piece has a <code>price</code> and an economy is available).</li>
+<li>An admin <strong>gave</strong> it with <code>/kazari give &lt;player&gt; &lt;id&gt;</code>.</li>
+<li>They have the permission <code>kazari.cosmetic.&lt;id&gt;</code>, <code>kazari.cosmetic.&lt;slot&gt;.*</code> (<code>aura</code>, <code>trail</code> or <code>projectile</code>) or <code>kazari.cosmetic.*</code>.</li>
+</ol>
+<p>The permission is checked when the player puts the piece on and while it is drawn, so a piece that came from a rank disappears when the rank expires. A piece with a price that nobody can reach stays visible in the wardrobe, and players can try it.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p><code>kazari.cosmetic.*</code> is <code>op</code> by default, so regular players start with no pieces. Either give the pieces you want free through a permissions plugin or put a <code>price</code> on them and install Vault.</p>
+</div>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/kazari</code></td>
+<td><code>kazari.use</code> (everyone)</td>
+<td>Opens the wardrobe. Aliases: <code>/cosmetics</code>, <code>/cosmeticos</code>, <code>/wardrobe</code>, <code>/armario</code>.</td>
+</tr>
+<tr>
+<td><code>/kazari aura</code>, <code>/kazari trail</code>, <code>/kazari projectile</code></td>
+<td><code>kazari.use</code> (everyone)</td>
+<td>Opens the wardrobe straight on that category.</td>
+</tr>
+<tr>
+<td><code>/kazari equip &lt;id&gt;</code></td>
+<td><code>kazari.use</code> (everyone)</td>
+<td>Puts a piece on without opening the menu, if you can wear it.</td>
+</tr>
+<tr>
+<td><code>/kazari off [aura|trail|projectile]</code></td>
+<td><code>kazari.use</code> (everyone)</td>
+<td>Takes off one category, or everything if you give none.</td>
+</tr>
+<tr>
+<td><code>/kazari hide</code>, <code>/kazari show</code></td>
+<td><code>kazari.use</code> (everyone)</td>
+<td>Hides or shows the cosmetics of other players. It only changes what you see, and you keep your own on.</td>
+</tr>
+<tr>
+<td><code>/kazari others</code></td>
+<td><code>kazari.use</code> (everyone)</td>
+<td>Switches between hiding and showing the cosmetics of others.</td>
+</tr>
+<tr>
+<td><code>/kazari give &lt;player&gt; &lt;id&gt;</code></td>
+<td><code>kazari.admin</code> (op)</td>
+<td>Unlocks a piece for a player for good.</td>
+</tr>
+<tr>
+<td><code>/kazari take &lt;player&gt; &lt;id&gt;</code></td>
+<td><code>kazari.admin</code> (op)</td>
+<td>Takes back a piece that was given or bought.</td>
+</tr>
+<tr>
+<td><code>/kazari status</code></td>
+<td><code>kazari.admin</code> (op)</td>
+<td>Shows how many pieces are loaded and how many have errors, how many players wear something, the particle budget and whether an economy was found.</td>
+</tr>
+<tr>
+<td><code>/kazari reload</code></td>
+<td><code>kazari.admin</code> (op)</td>
+<td>Reloads <code>config.yml</code>, <code>cosmetics.yml</code> and the texts.</td>
+</tr>
+</tbody></table></div>
+<p>Subcommands also have Spanish names that work the same way: <code>ocultar</code>, <code>ver</code> or <code>mostrar</code>, <code>otros</code>, <code>quitar</code>, <code>poner</code>, <code>dar</code>, <code>retirar</code>, <code>estado</code> and <code>recargar</code>; <code>estela</code> and <code>proyectil</code> for the categories. Tab completion offers the ones that match the player&#39;s language.</p>
+<p>Besides <code>kazari.use</code> and <code>kazari.admin</code>, the permissions that unlock pieces are:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>kazari.cosmetic.*</code></td>
+<td>op</td>
+<td>Every piece.</td>
+</tr>
+<tr>
+<td><code>kazari.cosmetic.aura.*</code></td>
+<td>false</td>
+<td>Every aura.</td>
+</tr>
+<tr>
+<td><code>kazari.cosmetic.trail.*</code></td>
+<td>false</td>
+<td>Every movement trail.</td>
+</tr>
+<tr>
+<td><code>kazari.cosmetic.projectile.*</code></td>
+<td>false</td>
+<td>Every projectile trail.</td>
+</tr>
+<tr>
+<td><code>kazari.cosmetic.&lt;id&gt;</code></td>
+<td>false</td>
+<td>One piece, using the id from <code>cosmetics.yml</code>, for example <code>kazari.cosmetic.golden_crown</code>.</td>
+</tr>
+</tbody></table></div>
+<p>The full list is on <a href="../../kaku/en/commands">all commands</a> and <a href="../../kaku/en/permissions">permissions</a>.</p>
+<h2 id="configyml"><a class="anchor" href="#configyml" aria-hidden="true">#</a>config.yml</h2>
+<p><code>plugins/Kazari/config.yml</code> holds the language, the particle budget and when cosmetics are hidden. The pieces themselves are in <code>cosmetics.yml</code>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Locale: en_US
+Auto_Detect_Language: true
+
+Performance:
+  Max_Particles_Per_Player: 60
+  Max_Particles_Server: 3000
+  Max_Particles_Sent: 15000
+  View_Distance: 32
+
+Preview_Seconds: 10
+
+Hide:
+  Invisible: true
+  Spectator: true
+  Vanished: true
+  Anonymous: true
+  Worlds: []</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Locale</code></td>
+<td><code>en_US</code></td>
+<td>Language of the console and of players whose language has no file in <code>lang/</code> (<code>en_US</code> or <code>es_ES</code>, or any file you add there).</td>
+</tr>
+<tr>
+<td><code>Auto_Detect_Language</code></td>
+<td><code>true</code></td>
+<td>Each player gets the language of their game client.</td>
+</tr>
+<tr>
+<td><code>Performance.Max_Particles_Per_Player</code></td>
+<td><code>60</code></td>
+<td>Particles per tick that one player&#39;s aura, trail and their jump, land and equip effects may cost together. A piece that costs more is drawn less dense, never cut off. A player&#39;s projectiles (everything they have in the air and its impacts) share a second budget of this same size.</td>
+</tr>
+<tr>
+<td><code>Performance.Max_Particles_Server</code></td>
+<td><code>3000</code></td>
+<td>Particles per tick for the whole server. Above it, everyone&#39;s cosmetics get less dense by the same amount. <code>/kazari status</code> shows it.</td>
+</tr>
+<tr>
+<td><code>Performance.Max_Particles_Sent</code></td>
+<td><code>15000</code></td>
+<td>The same, but counting each particle once per player who receives it, which is what actually goes over the network: 100 players who all see each other send 100 times more than one. Above it, everyone&#39;s cosmetics get less dense by the same amount. Without this line, it is 5 times <code>Max_Particles_Server</code>.</td>
+</tr>
+<tr>
+<td><code>Performance.View_Distance</code></td>
+<td><code>32</code></td>
+<td>Blocks from which other players see your cosmetics, from 4 to 32. The game client does not draw particles farther than 32 blocks, so a higher value is read as 32. Particles are sent only to players who can see them.</td>
+</tr>
+<tr>
+<td><code>Preview_Seconds</code></td>
+<td><code>10</code></td>
+<td>Seconds a preview lasts. Only the player sees it, on them and on a mirror in front of them.</td>
+</tr>
+<tr>
+<td><code>Hide.Invisible</code></td>
+<td><code>true</code></td>
+<td>Other players stop seeing the cosmetics of someone who is invisible.</td>
+</tr>
+<tr>
+<td><code>Hide.Spectator</code></td>
+<td><code>true</code></td>
+<td>The same for players in spectator mode.</td>
+</tr>
+<tr>
+<td><code>Hide.Vanished</code></td>
+<td><code>true</code></td>
+<td>The same for vanished staff.</td>
+</tr>
+<tr>
+<td><code>Hide.Anonymous</code></td>
+<td><code>true</code></td>
+<td>The same for players in anonymous chat mode, because a recognizable aura would give them away.</td>
+</tr>
+<tr>
+<td><code>Hide.Worlds</code></td>
+<td><code>[]</code></td>
+<td>Worlds with no cosmetics at all, not even for the wearer, for example <code>[pvp_arena]</code>.</td>
+</tr>
+</tbody></table></div>
+<p>The wearer always sees their own cosmetics when they are hidden from others, so nobody equips something and thinks it does not work.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>Kazari draws particles only; it does not add items, models or sounds.</li>
+<li>Each player wears one aura, one movement trail and one projectile trail at a time.</li>
+<li>Only the particles listed in <a href="cosmetics#particles">the cosmetics file</a> can be used. Only <code>dust</code>, <code>dust_color_transition</code> and <code>entity_effect</code> take a color, and only <code>dust</code> and <code>dust_color_transition</code> take a size.</li>
+<li>Cosmetics with a price cannot be bought without Vault and an economy plugin.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-next" href="cosmetics"><span>Next</span><strong>Cosmetics file</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kazari","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

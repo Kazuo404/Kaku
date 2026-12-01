@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Privacy · Kaku Docs</title>
+  <meta name="description" content="What the paid plugins of the Kaku family send outside your server, who receives it, how long it is kept and how to ask for it to be deleted.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/privacy">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/privacy">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/privacy">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/privacy">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="Privacy">
+  <meta property="og:description" content="What the paid plugins of the Kaku family send outside your server, who receives it, how long it is kept and how to ask for it to be deleted.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/privacy.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/privacy" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Getting started</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link" href="family">Manage the family</a><a class="nav-link" href="upgrading">Updating</a><a class="nav-link is-active" aria-current="page" href="privacy">Privacy</a><a class="nav-link" href="faq">FAQ</a><a class="nav-link" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#who-is-responsible">Who is responsible</a></li><li class="toc-h2"><a href="#bought-on-builtbybit">Bought on BuiltByBit</a></li><li class="toc-h2"><a href="#keys-issued-by-the-author">Keys issued by the author</a></li><li class="toc-h2"><a href="#how-long-it-is-kept">How long it is kept</a></li><li class="toc-h2"><a href="#connections-made-by-optional-features">Connections made by optional features</a></li><li class="toc-h2"><a href="#modified-jars">Modified jars</a></li><li class="toc-h2"><a href="#your-options">Your options</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Getting started</p><h1>Privacy</h1><p class="lead">What the paid plugins of the Kaku family send outside your server, who receives it, how long it is kept and how to ask for it to be deleted.</p></header>
+<article class="prose">
+<p>This page covers the data that reaches the author or BuiltByBit because of your license. It does not cover what your own server stores about your players. That data stays on your server and you decide what to keep. See <a href="../../chatalyst/en/spying">Spy &amp; logs</a> and <a href="storage">Storage &amp; database</a>.</p>
+<p>The license check described below belongs to the paid plugins: Chatalyst, Ichiba, Matsuri and Mamori. Each one has its own license and reads its own <code>License.Key</code> in its <code>config.yml</code> (<code>plugins/Chatalyst/config.yml</code>, <code>plugins/Ichiba/config.yml</code>, <code>plugins/Matsuri/config.yml</code> or <code>plugins/Mamori/config.yml</code>). The update check is only in Chatalyst. Kaku, Kanban, Kazari, Mado and Hashi are free, have neither and send nothing to the author. See <a href="../../chatalyst/en/license">License &amp; activation</a>. The optional connections to other services are listed <a href="#connections-made-by-optional-features">further down</a>.</p>
+<h2 id="who-is-responsible"><a class="anchor" href="#who-is-responsible" aria-hidden="true">#</a>Who is responsible</h2>
+<p>Chatalyst and the rest of the Kaku family are made by DevKazuo. For any privacy question or request, open a ticket on the <a href="https://discord.gg/uWTNeBmMT3" rel="noopener">Kazuo Community Discord</a>.</p>
+<h2 id="bought-on-builtbybit"><a class="anchor" href="#bought-on-builtbybit" aria-hidden="true">#</a>Bought on BuiltByBit</h2>
+<p>Nothing is sent to the author. Your server contacts only BuiltByBit:</p>
+<ul>
+<li><strong>License check:</strong> once at startup, with the resource id and your BuiltByBit member id. Each paid plugin checks its own resource.</li>
+<li><strong>Update check (Chatalyst only):</strong> at startup, if <code>Updates.Check</code> is <code>true</code>. It asks BuiltByBit for the latest version, or your own address if you set <code>Updates.Url</code>. Set <code>Updates.Check</code> to <code>false</code> in <code>plugins/Chatalyst/config.yml</code> to turn it off.</li>
+</ul>
+<p>BuiltByBit handles these requests under its own privacy policy. Each paid plugin keeps the last signed answer on your server so it can start during a BuiltByBit outage.</p>
+<h2 id="keys-issued-by-the-author"><a class="anchor" href="#keys-issued-by-the-author" aria-hidden="true">#</a>Keys issued by the author</h2>
+<p>If you use a key from the author in a paid plugin, that plugin contacts the author&#39;s license service on startup, every 6 hours and once a day. This service runs on Cloudflare and posts notices to a private Discord channel.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The full license key (its id, the buyer name and the Discord id are read from it)</td>
+<td>Check that the key is valid and tell which license is in use</td>
+</tr>
+<tr>
+<td>Random install id</td>
+<td>Tell installs apart</td>
+</tr>
+<tr>
+<td>Server IP and port, plus the approximate location (city, region, country) and network provider that Cloudflare derives from that IP</td>
+<td>Detect a shared or leaked key</td>
+</tr>
+<tr>
+<td>Server, plugin and Java versions, operating system, CPU cores and memory limit</td>
+<td>Support, and identify the copy</td>
+</tr>
+<tr>
+<td>Online mode, player count, player limit and MOTD</td>
+<td>Tell servers apart</td>
+</tr>
+</tbody></table></div>
+<p>Player names, player IPs, chat messages and your server files are never sent.</p>
+<h2 id="how-long-it-is-kept"><a class="anchor" href="#how-long-it-is-kept" aria-hidden="true">#</a>How long it is kept</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>What</th>
+<th>Kept for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>License service</td>
+<td>Install records for a key</td>
+<td>Removed 30 days after an install was last seen, 50 installs per key at most</td>
+</tr>
+<tr>
+<td>License service</td>
+<td>Key record (buyer, key id, issue date, Discord id)</td>
+<td>While the key exists</td>
+</tr>
+<tr>
+<td>License service</td>
+<td>Hourly notice counters</td>
+<td>2 hours</td>
+</tr>
+<tr>
+<td>Private Discord channel</td>
+<td>Install, startup and activity notices</td>
+<td>Deleted automatically after 30 days</td>
+</tr>
+<tr>
+<td>Private Discord channel</td>
+<td>Alerts about revoked keys, shared keys and modified jars</td>
+<td>Deleted automatically after 1 year</td>
+</tr>
+<tr>
+<td>Private Discord channel</td>
+<td>Records of issued licenses</td>
+<td>While the license exists</td>
+</tr>
+<tr>
+<td>Support</td>
+<td>Ticket transcripts in a private staff channel</td>
+<td>Deleted automatically after 1 year</td>
+</tr>
+</tbody></table></div>
+<h2 id="connections-made-by-optional-features"><a class="anchor" href="#connections-made-by-optional-features" aria-hidden="true">#</a>Connections made by optional features</h2>
+<p>Some features that ship off contact other services once you turn them on. This applies to every copy:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Who your server contacts</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><a href="../../chatalyst/en/anonymous">Anonymous mode</a></td>
+<td>Mojang, to download the skins of the disguise accounts.</td>
+</tr>
+<tr>
+<td><a href="../../mado/en/web-panel">Web panel</a> (Mado) with <code>Panel.Textures.Download: true</code></td>
+<td>Mojang, to download the Minecraft client once for its textures.</td>
+</tr>
+<tr>
+<td><a href="../../mado/en/web-panel">Web panel</a> (Mado)</td>
+<td>Mojang&#39;s texture server (textures.minecraft.net), to show the skin of a player.</td>
+</tr>
+<tr>
+<td><a href="../../mado/en/web-panel">Web panel</a> (Mado) with <code>Panel.Discord_OAuth</code> filled in</td>
+<td>Discord, for the &quot;Sign in with Discord&quot; button.</td>
+</tr>
+<tr>
+<td><a href="../../hashi/en/discord-bot">Discord bot</a></td>
+<td>Discord. Some of its messages use player head pictures from mc-heads.net.</td>
+</tr>
+<tr>
+<td><a href="../../kanban/en/kanban">Holograms</a> (Kanban) with an image from a web address</td>
+<td>That address, to download the picture. Addresses on private networks are refused.</td>
+</tr>
+</tbody></table></div>
+<h2 id="modified-jars"><a class="anchor" href="#modified-jars" aria-hidden="true">#</a>Modified jars</h2>
+<p>If the integrity check of a paid plugin fails, the plugin tries once to notify the license service before refusing to start. The notice carries whatever its <code>License.Key</code> holds, plus the same server details listed above. It is kept only when that key is valid. Without a valid key it is discarded.</p>
+<h2 id="your-options"><a class="anchor" href="#your-options" aria-hidden="true">#</a>Your options</h2>
+<p>Use a BuiltByBit copy if you want no contact with the author. To see or delete what is stored about your key or your tickets, open a ticket. We may keep what is needed to tell whether a key was revoked or to handle a dispute.</p>
+<p>Using Discord, BuiltByBit or Cloudflare is also subject to their own privacy policies.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="upgrading"><span>Previous</span><strong>Updating</strong></a><a class="pager-next" href="faq"><span>Next</span><strong>FAQ</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

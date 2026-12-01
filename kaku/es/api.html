@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>API para desarrolladores · Docs de Kaku</title>
+  <meta name="description" content="Para desarrolladores de plugins - el servicio de Chatalyst, la API de títulos y logros, sus eventos y los valores de PlaceholderAPI.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/es/api">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/api">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/api">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/api">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Kaku">
+  <meta property="og:title" content="API para desarrolladores">
+  <meta property="og:description" content="Para desarrolladores de plugins - el servicio de Chatalyst, la API de títulos y logros, sus eventos y los valores de PlaceholderAPI.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/es/api.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/es/" aria-label="Docs de Kaku">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/api" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Referencia</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Empezar</p><a class="nav-link" href="install">Instalación en 5 minutos</a><a class="nav-link" href="family">Gestionar la familia</a><a class="nav-link" href="upgrading">Actualizar</a><a class="nav-link" href="privacy">Privacidad</a><a class="nav-link" href="faq">Preguntas frecuentes</a><a class="nav-link" href="troubleshooting">Problemas comunes</a></div><div class="nav-group"><p class="nav-group-title">El núcleo</p><a class="nav-link" href="storage">Almacenamiento y base de datos</a><a class="nav-link" href="network">Redes con proxy y Redis</a><a class="nav-link" href="configuration">Archivos de configuración</a><a class="nav-link" href="localization">Idiomas y mensajes</a><a class="nav-link" href="compatibility">Compatibilidad y conflictos</a><a class="nav-link" href="performance">Rendimiento</a></div><div class="nav-group"><p class="nav-group-title">Referencia</p><a class="nav-link" href="commands">Comandos</a><a class="nav-link" href="permissions">Permisos</a><a class="nav-link is-active" aria-current="page" href="api">API para desarrolladores</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#conseguir-la-api">Conseguir la API</a></li><li class="toc-h2"><a href="#servicio-de-titulos-y-logros">Servicio de títulos y logros</a></li><li class="toc-h3"><a href="#tratar-los-resultados-tipados">Tratar los resultados tipados</a></li><li class="toc-h3"><a href="#evaluar-el-progreso-sin-riesgos">Evaluar el progreso sin riesgos</a></li><li class="toc-h2"><a href="#eventos">Eventos</a></li><li class="toc-h2"><a href="#parties-para-tu-plugin">Parties para tu plugin</a></li><li class="toc-h2"><a href="#consultas">Consultas</a></li><li class="toc-h2"><a href="#eventos-del-chat">Eventos del chat</a></li><li class="toc-h2"><a href="#placeholderapi">PlaceholderAPI</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Referencia</p><h1>API para desarrolladores</h1><p class="lead">Para desarrolladores de plugins - el servicio de Chatalyst, la API de títulos y logros, sus eventos y los valores de PlaceholderAPI.</p></header>
+<article class="prose">
+<p>Esta página es para desarrolladores que quieren conectar su propio plugin con la familia. Los dueños de servidores no la necesitan.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>La API se reparte entre dos plugins. <strong>Kaku</strong>, el core gratuito, tiene la API de títulos y logros: <code>TitlesApi</code> y las clases <code>Title*Event</code>, en el paquete <code>dev.kaku.core.api</code> de <code>Kaku-&lt;versión&gt;.jar</code> (la implementa <a href="../../kanban/es/kanban">Kanban</a>). <strong>Chatalyst</strong>, el plugin de chat, tiene todo lo demás de esta página: <code>ChatalystApi</code>, <code>ChatalystParties</code> y los eventos del chat, en el paquete <code>dev.kaku.chatalyst.api</code> de <code>Chatalyst-API-&lt;versión&gt;.jar</code>. Si solo usas títulos, puedes compilar solo contra Kaku y obtener <code>TitlesApi</code> del <code>ServicesManager</code> de Bukkit, sin depender de Chatalyst.</p>
+</div>
+<p>Chatalyst ofrece un servicio versionado, un jar de API aparte para compilar, eventos que saltan después de guardar los datos y valores de PlaceholderAPI.</p>
+<h2 id="conseguir-la-api"><a class="anchor" href="#conseguir-la-api" aria-hidden="true">#</a>Conseguir la API</h2>
+<p>Instala el jar normal de Chatalyst en el servidor. Guarda el <code>Chatalyst-API-&lt;versión&gt;.jar</code>, más pequeño, solo en tu proyecto.</p>
+<ol>
+<li>Copia el jar de la API a la carpeta <code>libs/</code> de tu proyecto.</li>
+<li>Decláralo como <code>compileOnly</code> (Gradle) o <code>provided</code> (Maven), para que nunca se empaquete.</li>
+<li>Añade Chatalyst a <code>depend</code> (obligatorio) o <code>softdepend</code> (opcional) en tu <code>plugin.yml</code>.</li>
+<li>Obtén <code>ChatalystApi</code> en <code>onEnable()</code>.</li>
+</ol>
+<div class="code-block"><div class="code-head"><span class="code-lang">kotlin</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-kotlin">dependencies {
+    compileOnly(files(&quot;libs/Chatalyst-API-2.0.0.jar&quot;))
+    // Solo si usas títulos: TitlesApi y las clases Title*Event están en el jar de Kaku.
+    compileOnly(files(&quot;libs/Kaku-&lt;versión&gt;.jar&quot;))
+}</code></pre></div>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">depend: [Chatalyst]</code></pre></div>
+<div class="code-block"><div class="code-head"><span class="code-lang">java</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-java">ChatalystApi api = ChatalystApi.get()
+    .orElseThrow(() -&gt; new IllegalStateException(&quot;Chatalyst is unavailable&quot;));
+TitlesApi titles = api.titles();
+
+TitleProfile profile = titles.profile(player.getUniqueId());
+titles.equipped(player.getUniqueId()).ifPresent(title -&gt;
+    getLogger().info(title.displayName()));</code></pre></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p><code>ChatalystApi.API_VERSION</code> no depende de la versión del plugin.</p>
+</div>
+<h2 id="servicio-de-titulos-y-logros"><a class="anchor" href="#servicio-de-titulos-y-logros" aria-hidden="true">#</a>Servicio de títulos y logros</h2>
+<p>Las interfaces públicas de <code>TitlesApi</code> y los eventos <code>Title*Event</code> viven en <strong>Kaku</strong>, en el paquete <code>dev.kaku.core.api</code> (antes de la API 4 de Kaku era <code>dev.chatalyst.api</code>: vuelve a compilar con los nombres nuevos), y los implementa <strong><a href="../../kanban/es/kanban">Kanban</a></strong>. Cuando Kanban está instalado, <code>ChatalystApi.titles()</code> delega en él; sin Kanban devuelve una implementación no disponible (catálogo vacío y mutaciones con estado de fallo). Los plugins que no dependen de Chatalyst también pueden pedir <code>TitlesApi</code> directamente al <code>ServicesManager</code> de Bukkit.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Área</th>
+<th>Operaciones</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Lectura</td>
+<td><code>catalog</code>, <code>catalogFor</code>, <code>find</code>, <code>equipped</code>, <code>isUnlocked</code>, <code>profile</code>, <code>collections</code>, <code>ranking</code></td>
+</tr>
+<tr>
+<td>Cambios del jugador</td>
+<td><code>equip</code>, <code>unequip</code>, <code>grant</code>, <code>revoke</code>, con resultados tipados y contexto de autor, causa y motivo</td>
+</tr>
+<tr>
+<td>Progreso</td>
+<td><code>progress</code> y <code>evaluate</code> devuelven futuros y se ejecutan en el planificador de la entidad del jugador (Folia incluido)</td>
+</tr>
+<tr>
+<td>Administración del catálogo</td>
+<td><code>create</code>, <code>update</code>, <code>duplicate</code>, <code>delete</code>, presentación de colecciones y ajustes del catálogo</td>
+</tr>
+</tbody></table></div>
+<p>Todos los objetos devueltos son instantáneas inmutables. Los títulos secretos bloqueados no traen definición en <code>catalogFor</code>, y los ocultos bloqueados no aparecen.</p>
+<h3 id="tratar-los-resultados-tipados"><a class="anchor" href="#tratar-los-resultados-tipados" aria-hidden="true">#</a>Tratar los resultados tipados</h3>
+<p>Trata <code>SUCCESS</code> y <code>NO_CHANGE</code> como éxito, y registra el resto con su mensaje:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">java</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-java">TitleMutationResult result = titles.equip(
+    player.getUniqueId(), &quot;champion&quot;, TitleMutationContext.api());
+
+if (!result.successful()) {
+    getLogger().warning(result.status() + &quot;: &quot; + result.message());
+}</code></pre></div>
+<h3 id="evaluar-el-progreso-sin-riesgos"><a class="anchor" href="#evaluar-el-progreso-sin-riesgos" aria-hidden="true">#</a>Evaluar el progreso sin riesgos</h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">java</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-java">titles.evaluate(player).thenAccept(result -&gt; {
+    if (result.successful() &amp;&amp; !result.unlocked().isEmpty()) {
+        getLogger().info(&quot;New titles: &quot; + result.unlocked().size());
+    }
+});</code></pre></div>
+<h2 id="eventos"><a class="anchor" href="#eventos" aria-hidden="true">#</a>Eventos</h2>
+<p>Los eventos de títulos saltan solo después de guardar el cambio. Llevan un <code>TitleMutationContext</code> con la causa, el autor si lo hay y el motivo.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Evento</th>
+<th>Cuándo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>TitleUnlockEvent</code></td>
+<td>Se guarda un desbloqueo nuevo, permanente o de temporada.</td>
+</tr>
+<tr>
+<td><code>TitleEquipEvent</code></td>
+<td>Un título pasa a ser el elegido por el jugador.</td>
+</tr>
+<tr>
+<td><code>TitleUnequipEvent</code></td>
+<td>Se quita el título elegido, también al revocarlo.</td>
+</tr>
+<tr>
+<td><code>TitleRevokeEvent</code></td>
+<td>Se quita un desbloqueo.</td>
+</tr>
+<tr>
+<td><code>TitleCollectionCompleteEvent</code></td>
+<td>Un desbloqueo nuevo completa una colección.</td>
+</tr>
+<tr>
+<td><code>TitleCatalogChangeEvent</code></td>
+<td>Se crea, cambia, duplica o borra un título.</td>
+</tr>
+</tbody></table></div>
+<p><code>ChannelMessageEvent</code>, <code>ChannelSwitchEvent</code>, <code>RuleMatchEvent</code> y <code>RuleReplaceEvent</code> también están en <code>dev.kaku.chatalyst.api</code> (antes de la API 3 de Chatalyst era <code>dev.chatalyst.api</code>). Si un evento es asíncrono, programa el acceso al mundo o a entidades en el planificador correcto.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">java</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-java">@EventHandler
+public void onTitleUnlock(TitleUnlockEvent event) {
+    getLogger().info(event.getPlayerId() + &quot; unlocked &quot; + event.getTitle().id());
+}</code></pre></div>
+<h2 id="parties-para-tu-plugin"><a class="anchor" href="#parties-para-tu-plugin" aria-hidden="true">#</a>Parties para tu plugin</h2>
+<p>Añade tu propio grupo a los canales <code>Type: PARTY</code>. Regístralo en <code>onLoad()</code>, porque Chatalyst lee sus canales mientras arranca. Si lo registras más tarde, ejecuta <code>/cht reload</code>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">java</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-java">@Override
+public void onLoad() {
+    if (getServer().getPluginManager().getPlugin(&quot;Chatalyst&quot;) != null) {
+        ChatalystParties.register(&quot;myplugin-claim&quot;, player -&gt; {
+            String claim = claimIdOf(player);
+            return claim == null ? List.of() : List.of(claim);
+        });
+    }
+}</code></pre></div>
+<p>Devuelve todos los grupos del jugador. Dos jugadores comparten el canal cuando sus grupos coinciden en alguno, y una lista vacía significa que no tiene grupo. Se ejecuta en el hilo del propio jugador cada dos segundos más o menos, así que debe ser rápido. Añade <code>softdepend: [Chatalyst]</code> a tu <code>plugin.yml</code> y úsalo en <code>chat.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Channels:
+  List:
+    claims:
+      Type: PARTY
+      Party: myplugin-claim
+      Format: chat</code></pre></div>
+<h2 id="consultas"><a class="anchor" href="#consultas" aria-hidden="true">#</a>Consultas</h2>
+<p><code>ChatalystApi.get()</code> también responde a esto, desde cualquier hilo:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Método</th>
+<th>Responde</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>isMuted(UUID)</code></td>
+<td>El jugador no puede hablar, por un muteo de <a href="../../mamori/es/mamori">Mamori</a> o de otro plugin de muteos (<code>External_Mutes</code> en <code>integrations.yml</code>).</td>
+</tr>
+<tr>
+<td><code>isChatLocked()</code></td>
+<td>El chat está bloqueado con <code>/chatlock</code>.</td>
+</tr>
+<tr>
+<td><code>channelExists(String)</code></td>
+<td>Ese canal está cargado.</td>
+</tr>
+</tbody></table></div>
+<h2 id="eventos-del-chat"><a class="anchor" href="#eventos-del-chat" aria-hidden="true">#</a>Eventos del chat</h2>
+<p>Todos se pueden cancelar.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Evento</th>
+<th>Cuándo</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>PlayerMuteEvent</code></td>
+<td>Antes de que <a href="../../mamori/es/mamori">Mamori</a> mutee a un jugador. Lo lanza Chatalyst, así que necesita los dos plugins instalados. <code>getUntil()</code> vale <code>-1</code> si es permanente.</td>
+</tr>
+<tr>
+<td><code>PlayerMentionEvent</code></td>
+<td>Antes de avisar a un jugador mencionado. Cancelarlo quita el sonido.</td>
+</tr>
+<tr>
+<td><code>PrivateMessageEvent</code></td>
+<td>Antes de entregar un mensaje privado.</td>
+</tr>
+</tbody></table></div>
+<h2 id="placeholderapi"><a class="anchor" href="#placeholderapi" aria-hidden="true">#</a>PlaceholderAPI</h2>
+<p>Los placeholders de Chatalyst funcionan en cualquier plugin que soporte PlaceholderAPI, y de forma nativa en TAB. La lista completa está en <a href="../../chatalyst/es/placeholders">Placeholders</a>.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="permissions"><span>Anterior</span><strong>Permisos</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"kaku","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

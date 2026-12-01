@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="matsuri">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Live events · Matsuri Docs</title>
+  <meta name="description" content="Six minigames a streamer or the owner launches from a menu with /live. Every arena builds itself in the sky and disappears when the game ends. They come with Matsuri.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/matsuri/en/live-events">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/matsuri/en/live-events">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/matsuri/es/live-events">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/matsuri/en/live-events">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Matsuri Docs">
+  <meta property="og:title" content="Live events">
+  <meta property="og:description" content="Six minigames a streamer or the owner launches from a menu with /live. Every arena builds itself in the sky and disappears when the game ends. They come with Matsuri.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/matsuri/en/live-events.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/matsuri/MATSURI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#C3D825;--brand-deep:#52600F;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../matsuri/en/" aria-label="Matsuri Docs">
+        <img class="brand-lockup" src="../../theme/brands/matsuri/MATSURI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/live-events" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Matsuri</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../matsuri/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Matsuri</p><a class="nav-link" href="matsuri">Matsuri (events)</a><a class="nav-link" href="events">Scheduled events</a><a class="nav-link is-active" aria-current="page" href="live-events">Live events</a><a class="nav-link" href="giveaways">Giveaways</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#how-to-turn-it-on">How to turn it on</a></li><li class="toc-h2"><a href="#the-six-games">The six games</a></li><li class="toc-h3"><a href="#parkour-styles">Parkour styles</a></li><li class="toc-h2"><a href="#the-two-menus">The two menus</a></li><li class="toc-h2"><a href="#prizes">Prizes</a></li><li class="toc-h2"><a href="#if-the-server-goes-down">If the server goes down</a></li><li class="toc-h2"><a href="#configuration">Configuration</a></li><li class="toc-h3"><a href="#settings-of-each-game">Settings of each game</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Matsuri</p><h1>Live events</h1><p class="lead">Six minigames a streamer or the owner launches from a menu with /live. Every arena builds itself in the sky and disappears when the game ends. They come with Matsuri.</p></header>
+<article class="prose">
+<p>A live event is a minigame the whole server is invited to. Someone picks a game in a menu, players join during a short sign-up, the arena builds itself in the sky above whoever launched it, and when the game ends the winners get their prize and everyone is sent back. Nobody has to build, select or configure an arena.</p>
+<p>Everyone gets back their place, game mode, flight, health, hunger and effects. Inventories are never touched.</p>
+<p>Live events are part of <a href="matsuri">Matsuri</a>, the events plugin of the family. They need Matsuri and Kaku, and do <strong>not</strong> need Chatalyst.</p>
+<h2 id="how-to-turn-it-on"><a class="anchor" href="#how-to-turn-it-on" aria-hidden="true">#</a>How to turn it on</h2>
+<p>Live events are an optional extra and ship off. Set <code>Enabled: true</code> in <code>plugins/Matsuri/live-events.yml</code> and run <code>/matsuri reload</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Live_Events:
+  Enabled: true</code></pre></div>
+<p>Then type <code>/live</code> (also <code>/liveevent</code> and <code>/envivo</code>). The settings menu of the owner saves its changes in the same file.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Default</th>
+<th>What it allows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>matsuri.live.join</code></td>
+<td>everyone</td>
+<td>Join and play.</td>
+</tr>
+<tr>
+<td><code>matsuri.live.host</code></td>
+<td>nobody</td>
+<td>The streamer menu: launch events with your own items as the prize. Give it to your streamer rank.</td>
+</tr>
+<tr>
+<td><code>matsuri.live.admin</code></td>
+<td>operators</td>
+<td>The owner menu: any prize, settings, force the start and cancel anyone&#39;s event.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The old names <code>chatalyst.live.join</code>, <code>chatalyst.live.host</code> and <code>chatalyst.live.admin</code> still work.</p>
+</div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/live</code></td>
+<td>Opens your menu. Without <code>host</code> or <code>admin</code>, it joins the open event.</td>
+</tr>
+<tr>
+<td><code>/live join</code>, <code>/live leave</code></td>
+<td>Join or leave. <code>leave</code> also works with live events turned off.</td>
+</tr>
+<tr>
+<td><code>/live claim</code></td>
+<td>Collect prizes or deposited items waiting for you. It still works with <code>Live_Events.Enabled: false</code>, because those items are yours.</td>
+</tr>
+<tr>
+<td><code>/live host</code></td>
+<td>Opens the streamer menu, for an admin who also has <code>matsuri.live.host</code>.</td>
+</tr>
+<tr>
+<td><code>/live cancel</code></td>
+<td>Cancels your own event; admins can cancel any. Works from the console.</td>
+</tr>
+<tr>
+<td><code>/live start</code></td>
+<td>Admins only: starts now with whoever has joined. Works from the console.</td>
+</tr>
+</tbody></table></div>
+<h2 id="the-six-games"><a class="anchor" href="#the-six-games" aria-hidden="true">#</a>The six games</h2>
+<p><strong>Parkour.</strong> A new obstacle course every time: long jumps, walls with a window, low tunnels, ladder towers, slime drops, honey, soul sand and ice. Each section has its own colour and ends in a checkpoint; fall and you return to it. First to the finish wins. The streamer also picks a <a href="#parkour-styles">style</a>.</p>
+<p><strong>Block Hideout.</strong> Hiders turn into one of the blocks that decorate the room, and seekers hit blocks to find them. Hiders who are never found beat everyone else.</p>
+<p><strong>Falling Floor.</strong> Tiles crack when you step on them and whole waves of floor fall away. The last player standing wins.</p>
+<p><strong>Red Light, Green Light.</strong> Run while the light is green and freeze when it turns red. Moving on red sends you back to the start, or knocks you out on Hard; the first across the far line wins.</p>
+<p><strong>Ring Race.</strong> Cross a circuit of rings in order over narrow bridges. Fall and you return to your last ring; on Hard some bridges blink.</p>
+<p><strong>Hidden Path.</strong> The way to the golden gate is invisible. Every block someone steps on shows up for good, in that runner&#39;s colour, so the first one takes the risk and the rest follow the trail. Every few blocks there is a checkpoint that lights up as a sea lantern when stepped on; fall and you return to the last one you reached, or to the start. On Easy faint particles hint at the next three blocks and on Normal at the next one; Hard gives no hints, turns more and adds one-block gaps to jump. The first to the gate wins, and whoever does not get there is ranked by how far they went.</p>
+<p>Each game has three difficulties, and every arena is generated again each time.</p>
+<h3 id="parkour-styles"><a class="anchor" href="#parkour-styles" aria-hidden="true">#</a>Parkour styles</h3>
+<p>Difficulty decides how far and how precisely you jump. The style decides which obstacles come up. The Parkour screen has a <em>Style</em> button next to <em>Difficulty</em> (left click for the next style, right click for the previous one), and any style works with any difficulty.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Style</th>
+<th>What comes up</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Mix (default)</td>
+<td>Every section takes one of the other five, without repeating one until all have been used and never the same twice in a row. Runners are told the style of each new section.</td>
+</tr>
+<tr>
+<td>Classic</td>
+<td>A bit of everything, with a long jump to close each section when it fits.</td>
+</tr>
+<tr>
+<td>Tower</td>
+<td>Ladder towers, half-block steps and shelves on a wall: the course keeps climbing.</td>
+</tr>
+<tr>
+<td>Technical</td>
+<td>Walls with a window, walls to jump around and low tunnels. With <code>Pieces.Chains</code> and <code>Pieces.Posts</code> on, also chains, iron bars and posts.</td>
+</tr>
+<tr>
+<td>Bounce</td>
+<td>Slime drops, honey and soul sand, climbing back up on steps.</td>
+</tr>
+<tr>
+<td>Speedrun</td>
+<td>Long jumps and packed-ice runways, built for sprinting.</td>
+</tr>
+</tbody></table></div>
+<p><strong>How hard the jumps are.</strong> Easy is all walking jumps on wide landings. Normal starts walking and then asks for running jumps: up to 3 blocks on the flat, and 4 only when the landing is 2 or more blocks lower. Hard starts with running jumps, then precise jumps onto small landings, and its last sections are <em>Expert</em>: the longest jumps, 4 blocks onto a landing at least 1 block lower, always in a straight line from a full block with room for a run-up. A 4-block jump on the flat never appears: in vanilla it falls just short even with a perfect run-up. <code>Max_Tier</code> can lower that ceiling for each difficulty. Runners are told when a section gets harder, and a short tip shows up the first time they meet a ladder, a slime drop, honey and so on. Every jump is checked to be possible when the course is generated.</p>
+<p>A runner who spends 6 seconds without standing on the course, for example crouching on a slime pad instead of bouncing, is sent back to their checkpoint.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p><strong>Bedrock and older clients.</strong> Chains, iron bars, walls and fences used as posts are thin shapes. Bedrock players (Geyser) and clients joining with an older version through ViaVersion collide with them differently, so they slip or get pulled back. That is why <code>Pieces.Chains</code> and <code>Pieces.Posts</code> ship off. Turn them on if everyone plays on Java with the server&#39;s version.</p>
+</div>
+<h2 id="the-two-menus"><a class="anchor" href="#the-two-menus" aria-hidden="true">#</a>The two menus</h2>
+<p><strong>Streamer menu</strong> (<code>matsuri.live.host</code>). The six game cards, <em>My prizes</em> (the chest with what you give away), the state of the current event and, from there, cancelling your own.</p>
+<p><strong>Owner menu</strong> (<code>matsuri.live.admin</code>). The six game cards, <em>Settings</em>, the state of the current event (click to force the start, shift + right click to cancel) and <em>History</em>.</p>
+<p>Click a game card to choose the difficulty (and, in Parkour, the style), the sign-up time, the number of winners (1 to 5, within <code>Max_Winners</code>) and the prizes. <em>Test arena</em> builds the arena just for you, with nothing announced and no prize. <em>Launch</em> shows a summary before anything is announced.</p>
+<p><em>Settings</em> turns each game on or off and changes the player limits, the maximum of winners, whether events without a prize are allowed and which worlds can host one. Nothing can be changed while an event is running. The changes are written to <code>plugins/Matsuri/live-events.yml</code> and applied at once.</p>
+<p>Only one event or <a href="giveaways">giveaway</a> runs at a time.</p>
+<h2 id="prizes"><a class="anchor" href="#prizes" aria-hidden="true">#</a>Prizes</h2>
+<p><strong>The owner</strong> sets one prize per place: an entry of the <a href="giveaways">giveaway</a> catalogue, money, or a copy of the item in their hand. The owner&#39;s own item is not taken.</p>
+<p><strong>A streamer</strong> gives away their own items. They deposit them in <em>My prizes</em>, and the chest keeps them when it closes. When the event is launched the stacks are shared in turns (first stack to 1st place, second to 2nd, and so on) and the chest is locked. What nobody wins, or everything if the event is cancelled, comes back to the streamer.</p>
+<p>A winner with a full inventory collects what is left with <code>/live claim</code>.</p>
+<p>Money prizes need Vault and an economy plugin, like in the giveaways.</p>
+<h2 id="if-the-server-goes-down"><a class="anchor" href="#if-the-server-goes-down" aria-hidden="true">#</a>If the server goes down</h2>
+<ul>
+<li><strong>The arena.</strong> Everything placed is written to a journal first, so it is removed at the next start. Blocks are only placed in air, and your own blocks are never changed.</li>
+<li><strong>The players.</strong> Whoever was inside is sent back with their previous state when they join again.</li>
+<li><strong>A streamer&#39;s items.</strong> They are stored durably in the common storage of Kaku and wait for their owner: <code>/live claim</code>.</li>
+<li><strong>An owner&#39;s prizes.</strong> A prize still waiting to be delivered is held in memory, like in giveaways. If the server stops during the podium it can be lost; check the console.</li>
+<li><strong>The event itself</strong> is not resumed. Launch it again.</li>
+</ul>
+<p>A <code>/matsuri reload</code> cancels the event that is running: everyone is sent back and nothing is lost.</p>
+<h2 id="configuration"><a class="anchor" href="#configuration" aria-hidden="true">#</a>Configuration</h2>
+<p>All settings are under <code>Live_Events</code> in <code>plugins/Matsuri/live-events.yml</code>.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns live events on.</td>
+</tr>
+<tr>
+<td><code>Command</code> / <code>Command_Aliases</code></td>
+<td><code>live</code> / <code>liveevent</code>, <code>envivo</code></td>
+<td>Command names.</td>
+</tr>
+<tr>
+<td><code>Worlds</code></td>
+<td>empty</td>
+<td>Worlds where an event may be launched. Empty means all except the Nether and the End.</td>
+</tr>
+<tr>
+<td><code>Min_Players</code> / <code>Max_Players</code></td>
+<td><code>2</code> / <code>30</code></td>
+<td>With fewer than the minimum the event is cancelled; sign-up closes at the maximum.</td>
+</tr>
+<tr>
+<td><code>Max_Winners</code></td>
+<td><code>3</code></td>
+<td>How many places can win a prize (1 to 5).</td>
+</tr>
+<tr>
+<td><code>Allow_No_Prize</code></td>
+<td><code>true</code></td>
+<td>Allows events just for fun.</td>
+</tr>
+<tr>
+<td><code>Host_Can_Play</code></td>
+<td><code>true</code></td>
+<td>Whoever launches may also play.</td>
+</tr>
+<tr>
+<td><code>Signup_Seconds</code></td>
+<td><code>30, 60, 120, 300</code></td>
+<td>Sign-up lengths offered in the menu.</td>
+</tr>
+<tr>
+<td><code>Countdown_Seconds</code></td>
+<td><code>3</code></td>
+<td>The countdown before the game starts.</td>
+</tr>
+<tr>
+<td><code>Test_Seconds</code></td>
+<td><code>30</code></td>
+<td>How long a test arena stays.</td>
+</tr>
+<tr>
+<td><code>Podium_Seconds</code></td>
+<td><code>8</code></td>
+<td>Time on the podium before everyone is sent back.</td>
+</tr>
+<tr>
+<td><code>Host_Cooldown_Seconds</code></td>
+<td><code>120</code></td>
+<td>Wait between two events of the same streamer. Owners have none.</td>
+</tr>
+<tr>
+<td><code>Allowed_Commands</code></td>
+<td><code>msg</code>, <code>r</code>, <code>tell</code></td>
+<td>Commands usable inside an event, besides <code>/live</code>.</td>
+</tr>
+<tr>
+<td><code>Money_Step</code></td>
+<td><code>100</code></td>
+<td>What one click on the money button adds (left click) or removes (right click). With Shift it is 10 times as much. In the prizes menu, Shift + right click on a place clears its prize.</td>
+</tr>
+<tr>
+<td><code>Arena.Height_Above_Ground</code></td>
+<td><code>40</code></td>
+<td>Air between the ground and the arena floor. Never below 40.</td>
+</tr>
+<tr>
+<td><code>Arena.Blocks_Per_Tick</code></td>
+<td><code>200</code></td>
+<td>Building speed.</td>
+</tr>
+<tr>
+<td><code>Arena.Search_Step</code> / <code>Arena.Search_Rings</code></td>
+<td><code>48</code> / <code>2</code></td>
+<td>Where else to look when the arena does not fit.</td>
+</tr>
+<tr>
+<td><code>Effects.Max_Particles_Per_Tick</code></td>
+<td><code>600</code></td>
+<td>Limit shared by the event&#39;s effects.</td>
+</tr>
+<tr>
+<td><code>Effects.Particle</code> / <code>Effects.Colors</code></td>
+<td><code>DUST</code> / white, gold, aqua</td>
+<td>How the arenas are drawn.</td>
+</tr>
+<tr>
+<td><code>Effects.Fireworks</code></td>
+<td><code>true</code></td>
+<td>Fireworks on arrivals and the podium.</td>
+</tr>
+<tr>
+<td><code>Effects.Sounds</code></td>
+<td>see file</td>
+<td>The shared sounds. Some game cues have a fixed sound of their own.</td>
+</tr>
+<tr>
+<td><code>Menu</code></td>
+<td>see file</td>
+<td>Slots, materials and <code>Model_Data</code> of the menu buttons.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>In Ring Race, the rings each runner sees are always gold and white <code>DUST</code>: they do not follow <code>Effects.Particle</code>, <code>Effects.Colors</code> or the particle limit.</p>
+</div>
+<h3 id="settings-of-each-game"><a class="anchor" href="#settings-of-each-game" aria-hidden="true">#</a>Settings of each game</h3>
+<p>Every game under <code>Games</code> has <code>Enabled</code> (<code>true</code>), <code>Max_Seconds</code> and <code>Icon</code>. Where three values are shown they are Easy / Normal / Hard. 20 ticks are one second.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Game</th>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>parkour</code></td>
+<td><code>Max_Seconds</code></td>
+<td><code>300</code></td>
+<td>Time limit.</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Sections</code></td>
+<td><code>3 / 4 / 6</code></td>
+<td>Sections, each ending in a checkpoint.</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Platforms_Per_Section</code></td>
+<td><code>5</code></td>
+<td>Obstacles in each section (2 to 10).</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Style</code></td>
+<td><code>MIXED</code></td>
+<td>Style picked by default in the menu: <code>CLASSIC</code>, <code>TOWER</code>, <code>TECHNICAL</code>, <code>BOUNCE</code>, <code>SPEED</code> or <code>MIXED</code>.</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Styles</code></td>
+<td>all six, Mix first</td>
+<td>Styles offered in the menu, in this order. Remove one to hide it.</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Max_Tier</code></td>
+<td><code>1 / 2 / 4</code></td>
+<td>Hardest jump level: <code>1</code> walk, <code>2</code> run, <code>3</code> precise, <code>4</code> expert (4-block jumps onto a lower landing).</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Pieces</code></td>
+<td>all <code>true</code> except <code>Chains</code> and <code>Posts</code></td>
+<td>Turns obstacle families off: <code>Stairs</code>, <code>Walls</code>, <code>Ladders</code>, <code>Slime</code>, <code>Honey</code> (with soul sand), <code>Ice</code>, <code>Chains</code>, <code>Posts</code> and <code>Moving</code> (platforms that blink or appear ahead of the leader). Plain jumps are always on.</td>
+</tr>
+<tr>
+<td><code>parkour</code></td>
+<td><code>Ghost_Percent</code></td>
+<td><code>0 / 10 / 25</code></td>
+<td>Share of the plain platforms that stay invisible and only show as particles.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Max_Seconds</code></td>
+<td><code>180</code></td>
+<td>Time limit; whoever is still hidden wins.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Hide_Seconds</code></td>
+<td><code>25 / 20 / 15</code></td>
+<td>Head start of the hiders.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Miss_Limit</code></td>
+<td><code>0 / 3 / 2</code></td>
+<td>Wrong blocks in a row that stun a seeker. <code>0</code> = no penalty.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Stun_Seconds</code></td>
+<td><code>3</code></td>
+<td>Length of the stun.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Lock_Ticks</code></td>
+<td><code>30 / 40 / 60</code></td>
+<td>Time standing still to snap into the grid.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Found_Become_Seekers</code></td>
+<td><code>0 / 0 / 1</code></td>
+<td><code>1</code> = a found hider starts seeking.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Hint_Seconds</code></td>
+<td><code>25</code></td>
+<td>Time between hints. <code>0</code> = no hints.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Size_Percent</code></td>
+<td><code>100</code></td>
+<td>Room size.</td>
+</tr>
+<tr>
+<td><code>hide</code></td>
+<td><code>Decor_Percent</code></td>
+<td><code>16 / 13 / 10</code></td>
+<td>Floor covered with decoration.</td>
+</tr>
+<tr>
+<td><code>floor</code></td>
+<td><code>Max_Seconds</code></td>
+<td><code>180</code></td>
+<td>Time limit.</td>
+</tr>
+<tr>
+<td><code>floor</code></td>
+<td><code>Layers</code></td>
+<td><code>1 / 2 / 3</code></td>
+<td>Stacked floors.</td>
+</tr>
+<tr>
+<td><code>floor</code></td>
+<td><code>Fuse_Ticks</code></td>
+<td><code>30 / 20 / 12</code></td>
+<td>Time before a stepped tile vanishes.</td>
+</tr>
+<tr>
+<td><code>floor</code></td>
+<td><code>Max_Tiles</code></td>
+<td><code>144</code></td>
+<td>Largest floor, in tiles per layer.</td>
+</tr>
+<tr>
+<td><code>floor</code></td>
+<td><code>Particles_Per_Tick</code></td>
+<td><code>80</code></td>
+<td>Particles for the tile outlines.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Max_Seconds</code></td>
+<td><code>180</code></td>
+<td>Time limit.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Length</code></td>
+<td><code>50 / 70 / 95</code></td>
+<td>Blocks from start to finish.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Width</code></td>
+<td><code>13 / 11 / 9</code></td>
+<td>Width of the corridor.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Obstacles</code></td>
+<td><code>0 / 4 / 7</code></td>
+<td>Holes, narrow stretches and steps. Easy never has holes.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Green_Min_Ticks</code> / <code>Green_Max_Ticks</code></td>
+<td><code>80-140 / 60-120 / 40-90</code></td>
+<td>Length of a green light.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Amber_Ticks</code></td>
+<td><code>24 / 16 / 4</code></td>
+<td>Warning before red.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Red_Min_Ticks</code> / <code>Red_Max_Ticks</code></td>
+<td><code>40-60 / 40-80 / 40-90</code></td>
+<td>Length of a red light.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Grace_Ticks</code></td>
+<td><code>12 / 7 / 8</code></td>
+<td>Time to stop; a little more with high ping.</td>
+</tr>
+<tr>
+<td><code>lights</code></td>
+<td><code>Margin_Cm</code></td>
+<td><code>60 / 35 / 25</code></td>
+<td>Drift allowed on red, in hundredths of a block.</td>
+</tr>
+<tr>
+<td><code>rings</code></td>
+<td><code>Max_Seconds</code></td>
+<td><code>300</code></td>
+<td>Time limit.</td>
+</tr>
+<tr>
+<td><code>rings</code></td>
+<td><code>Rings</code></td>
+<td><code>8 / 11 / 14</code></td>
+<td>Rings in the circuit (3 to 18).</td>
+</tr>
+<tr>
+<td><code>rings</code></td>
+<td><code>Pieces_Per_Link</code></td>
+<td><code>2</code></td>
+<td>Bridge pieces between two rings.</td>
+</tr>
+<tr>
+<td><code>rings</code></td>
+<td><code>Blink_On_Ticks</code> / <code>Blink_Off_Ticks</code></td>
+<td><code>70</code> / <code>30</code></td>
+<td>Blinking bridges, Hard only.</td>
+</tr>
+<tr>
+<td><code>rings</code></td>
+<td><code>Closing_Seconds</code></td>
+<td><code>10</code></td>
+<td>Time left once the podium is full.</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>Max_Seconds</code></td>
+<td><code>240</code></td>
+<td>Time limit.</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>Length</code></td>
+<td><code>24 / 38 / 54</code></td>
+<td>Blocks of the hidden path (12 to 120).</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>Checkpoint_Every</code></td>
+<td><code>8</code></td>
+<td>Path blocks between two checkpoints (4 to 20).</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>Hints</code></td>
+<td><code>true</code></td>
+<td>Faint particles over the next blocks, on Easy and Normal. Hard never has them.</td>
+</tr>
+<tr>
+<td><code>path</code></td>
+<td><code>Closing_Seconds</code></td>
+<td><code>10</code></td>
+<td>Time left once the podium is full.</td>
+</tr>
+</tbody></table></div>
+</article>
+      <nav class="pager"><a class="pager-prev" href="events"><span>Previous</span><strong>Scheduled events</strong></a><a class="pager-next" href="giveaways"><span>Next</span><strong>Giveaways</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"matsuri","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

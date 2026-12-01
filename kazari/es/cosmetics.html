@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="kazari">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Archivo de cosméticos · Docs de Kazari</title>
+  <meta name="description" content="Cómo define cosmetics.yml cada pieza de Kazari, con su ranura, rareza, precio, icono y las capas de formas, partículas, colores, animación y efectos por evento que dibuja.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kazari/es/cosmetics">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kazari/en/cosmetics">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kazari/es/cosmetics">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kazari/en/cosmetics">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Kazari">
+  <meta property="og:title" content="Archivo de cosméticos">
+  <meta property="og:description" content="Cómo define cosmetics.yml cada pieza de Kazari, con su ranura, rareza, precio, icono y las capas de formas, partículas, colores, animación y efectos por evento que dibuja.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kazari/es/cosmetics.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kazari/KAZARI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#A59ACA;--brand-deep:#675287;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kazari/es/" aria-label="Docs de Kazari">
+        <img class="brand-lockup" src="../../theme/brands/kazari/KAZARI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/cosmetics" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Kazari</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kazari/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Kazari</p><a class="nav-link" href="kazari">Kazari</a><a class="nav-link is-active" aria-current="page" href="cosmetics">Archivo de cosméticos</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#una-pieza-paso-a-paso">Una pieza, paso a paso</a></li><li class="toc-h2"><a href="#opciones-de-la-pieza">Opciones de la pieza</a></li><li class="toc-h2"><a href="#capas">Capas</a></li><li class="toc-h3"><a href="#formas">Formas</a></li><li class="toc-h3"><a href="#ajustes-de-la-forma">Ajustes de la forma</a></li><li class="toc-h2"><a href="#animacion">Animación</a></li><li class="toc-h2"><a href="#particulas-en-movimiento">Partículas en movimiento</a></li><li class="toc-h2"><a href="#capas-por-evento">Capas por evento</a></li><li class="toc-h2"><a href="#particulas">Partículas</a></li><li class="toc-h3"><a href="#particulas-con-un-bloque-o-un-objeto">Partículas con un bloque o un objeto</a></li><li class="toc-h3"><a href="#colores">Colores</a></li><li class="toc-h2"><a href="#mas-ejemplos">Más ejemplos</a></li><li class="toc-h2"><a href="#consejos">Consejos</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Kazari</p><h1>Archivo de cosméticos</h1><p class="lead">Cómo define cosmetics.yml cada pieza de Kazari, con su ranura, rareza, precio, icono y las capas de formas, partículas, colores, animación y efectos por evento que dibuja.</p></header>
+<article class="prose">
+<p><code>plugins/Kazari/cosmetics.yml</code> es la lista de todas las piezas que pueden llevar los jugadores. Trae 120 piezas (40 auras, 40 estelas de movimiento y 40 estelas de proyectil), y puedes cambiarlas, quitarlas o añadir las tuyas. Cada pieza es una entrada corta: para quién es, cómo se llama, cuánto cuesta y qué partículas dibuja. Cómo las usan los jugadores está en <a href="kazari">Kazari</a>.</p>
+<p>Después de editar el archivo, ejecuta <code>/kazari reload</code>. Una pieza con un error se <strong>salta</strong>, las demás siguen funcionando, y la consola dice qué pieza y qué falla. <code>/kazari status</code> muestra cuántas piezas se cargaron y cuántas tuvieron problemas.</p>
+<p>El principio del archivo trae una referencia corta de todo lo de esta página: partículas, formas, animación, partículas en movimiento y capas por evento, cada una con una o dos capas de ejemplo.</p>
+<h2 id="una-pieza-paso-a-paso"><a class="anchor" href="#una-pieza-paso-a-paso" aria-hidden="true">#</a>Una pieza, paso a paso</h2>
+<p>Esta es <code>sakura_canopy</code>, del archivo:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">sakura_canopy:
+  slot: aura
+  name: { en: &quot;Sakura Canopy&quot;, es: &quot;Copa de sakura&quot; }
+  description: { en: &quot;A swaying crown of blossom sheds petals around you; land and they scatter in a ring.&quot;, es: &quot;Una copa de flores se mece y deja caer pétalos a tu alrededor; al aterrizar se abren en un anillo.&quot; }
+  icon: PINK_PETALS
+  rarity: rare
+  price: 3600
+  every: 2
+  layers:
+    - { shape: ring, points: 20, radius: 0.56, offset: 2.27, tilt: 12, spin: 1.2,
+        particle: dust, color: &quot;#B97489-#F2A0A1-#FFE1D9&quot;, size: 0.65, color_cycle: 80, bob: 0.05, ripple: 2, period: 40 }
+    - { shape: petals, points: 8, radius: 0.6, height: 2.2, offset: 0.05, flow: 0.25,
+        particle: dust, color: &quot;#F7A8C4-#FFE1EC&quot;, size: 0.55 }
+    - { shape: cloud, points: 2, radius: 0.58, offset: 2.3, particle: cherry_leaves }
+    - { shape: wave, points: 24, radius: 1.3, offset: 0.1, trigger: land, duration: 10,
+        particle: dust, color: &quot;#FFE1EC-#F7A8C4&quot;, size: 0.7 }</code></pre></div>
+<p>Tiene cuatro capas: un aro inclinado sobre la cabeza cuyos colores lo recorren, pétalos que caen alrededor del jugador, unas hojas de cerezo y un anillo que se abre en el suelo cuando el jugador aterriza. El archivo escribe cada capa en una línea entre llaves; es el mismo YAML que una clave por línea.</p>
+<p>La clave de primer nivel (<code>sakura_canopy</code>) es el <strong>id</strong> de la pieza. Es permanente: es lo que usan <code>/kazari give</code> y <code>/kazari equip</code>, bajo lo que se guardan las piezas de cada jugador y el final de su permiso, <code>kazari.cosmetic.sakura_canopy</code>. Usa solo letras minúsculas, dígitos y guiones bajos (hasta 48). No cambies el id de una pieza que ya tienen los jugadores: lo que poseen se guarda por id.</p>
+<p>El orden del archivo es el orden del armario, dentro de cada rareza.</p>
+<h2 id="opciones-de-la-pieza"><a class="anchor" href="#opciones-de-la-pieza" aria-hidden="true">#</a>Opciones de la pieza</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>slot</code></td>
+<td>ninguno (obligatoria)</td>
+<td>Dónde se lleva: <code>aura</code> (alrededor del jugador), <code>trail</code> (detrás de sus pies mientras se mueve) o <code>projectile</code> (en las flechas y otros proyectiles que dispara).</td>
+</tr>
+<tr>
+<td><code>name</code></td>
+<td>ninguno (obligatoria)</td>
+<td>El nombre que ven los jugadores: <code>{ en: &quot;...&quot;, es: &quot;...&quot; }</code>, un texto por idioma. Un texto simple en lugar de un mapa se usa como nombre en inglés.</td>
+</tr>
+<tr>
+<td><code>description</code></td>
+<td>vacía</td>
+<td>Una línea corta con la misma forma que <code>name</code>.</td>
+</tr>
+<tr>
+<td><code>icon</code></td>
+<td><code>AMETHYST_SHARD</code></td>
+<td>El objeto que la representa en el armario, cualquier nombre de material de Minecraft. Un nombre que no existe en tu servidor salta la pieza.</td>
+</tr>
+<tr>
+<td><code>rarity</code></td>
+<td><code>common</code></td>
+<td><code>common</code>, <code>rare</code>, <code>epic</code> o <code>legendary</code>. Decide la fila del armario donde queda la pieza.</td>
+</tr>
+<tr>
+<td><code>price</code></td>
+<td>ninguno</td>
+<td>Precio en dinero del juego, <code>0</code> o más. Necesita Vault y un plugin de economía. Sin precio, la pieza se desbloquea solo con un permiso o con <code>/kazari give</code>.</td>
+</tr>
+<tr>
+<td><code>every</code></td>
+<td><code>2</code></td>
+<td>Ticks entre dos dibujados, de <code>1</code> a <code>20</code> (20 ticks son un segundo). Un número mayor es más ligero para el servidor. Casi todas las piezas incluidas usan <code>2</code> y unas pocas usan <code>1</code>.</td>
+</tr>
+<tr>
+<td><code>layers</code></td>
+<td>ninguno (obligatoria)</td>
+<td>La lista de formas que dibuja la pieza, al menos una. Mira <a href="#capas">Capas</a>.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Tener una pieza en el archivo no se la da a nadie. Los jugadores la consiguen comprándola (si tiene <code>price</code>), con <code>/kazari give &lt;jugador&gt; &lt;id&gt;</code> o con el permiso <code>kazari.cosmetic.&lt;id&gt;</code>. <code>kazari.cosmetic.aura.*</code>, <code>kazari.cosmetic.trail.*</code>, <code>kazari.cosmetic.projectile.*</code> y <code>kazari.cosmetic.*</code> desbloquean una ranura entera o todo.</p>
+</div>
+<h2 id="capas"><a class="anchor" href="#capas" aria-hidden="true">#</a>Capas</h2>
+<p>Una pieza la dibujan una o varias <strong>capas</strong> a la vez. Cada capa es una forma hecha de partículas, así que un halo con unos pétalos que caen son dos capas. Todas las capas de una pieza comparten el mismo ancla: el jugador en un aura, sus pies en una estela y el proyectil en vuelo en una estela de proyectil.</p>
+<p>Cada capa tiene una <code>shape</code>, los ajustes de esa forma y la partícula con la que se dibuja. También puede tener <a href="#animacion">animación</a>, <a href="#particulas-en-movimiento">partículas en movimiento</a> y un <a href="#capas-por-evento">disparador</a> que la reproduce solo cuando pasa algo.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>shape</code></td>
+<td>ninguno (obligatoria)</td>
+<td>Una de las <a href="#formas">formas</a>.</td>
+</tr>
+<tr>
+<td><code>particle</code></td>
+<td><code>dust</code></td>
+<td>La partícula. Mira <a href="#particulas">Partículas</a>.</td>
+</tr>
+<tr>
+<td><code>color</code></td>
+<td><code>&quot;#FFFFFF&quot;</code></td>
+<td>Solo para <code>dust</code>, <code>dust_color_transition</code> y <code>entity_effect</code>. Mira <a href="#colores">Colores</a>.</td>
+</tr>
+<tr>
+<td><code>size</code></td>
+<td><code>1.0</code></td>
+<td>Tamaño del polvo, de <code>0.3</code> a <code>2.0</code>. Solo para <code>dust</code> y <code>dust_color_transition</code>.</td>
+</tr>
+<tr>
+<td><code>block</code></td>
+<td>ninguno</td>
+<td>El bloque de <code>block</code>, <code>falling_dust</code> y <code>dust_pillar</code>, que lo necesitan. Mira <a href="#particulas-con-un-bloque-o-un-objeto">Partículas con un bloque o un objeto</a>.</td>
+</tr>
+<tr>
+<td><code>item</code></td>
+<td>ninguno</td>
+<td>El objeto de <code>item</code>, que lo necesita.</td>
+</tr>
+<tr>
+<td><code>when</code></td>
+<td>las cinco</td>
+<td>Dibuja esta capa solo mientras el jugador hace una de estas cosas: <code>idle</code>, <code>moving</code>, <code>sneaking</code>, <code>flying</code>, <code>swimming</code>. Escribe un valor o una lista: <code>when: [moving, sneaking]</code>.</td>
+</tr>
+</tbody></table></div>
+<p>Una clave desconocida en una capa salta la pieza entera.</p>
+<h3 id="formas"><a class="anchor" href="#formas" aria-hidden="true">#</a>Formas</h3>
+<p>Hay 22 formas. Cada una dibuja <code>points</code> partículas por vuelta, así que una forma con más puntos se ve más densa y cuesta más.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Forma</th>
+<th>Qué dibuja</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>point</code></td>
+<td>Un solo punto. Va bien para la cabeza de un proyectil.</td>
+</tr>
+<tr>
+<td><code>ring</code></td>
+<td>Un círculo plano.</td>
+</tr>
+<tr>
+<td><code>halo</code></td>
+<td>Un círculo pequeño pensado para la parte alta de la cabeza.</td>
+</tr>
+<tr>
+<td><code>orbit</code></td>
+<td>Partículas que recorren un círculo. Por defecto giran rápido.</td>
+</tr>
+<tr>
+<td><code>crown</code></td>
+<td>Un círculo con puntas que suben y bajan. <code>arms</code> es el número de puntas.</td>
+</tr>
+<tr>
+<td><code>helix</code></td>
+<td>Una espiral que sube. <code>arms</code> es cuántos hilos tiene.</td>
+</tr>
+<tr>
+<td><code>spiral</code></td>
+<td>Una espiral plana que se abre desde el centro. <code>arms</code> es cuántos hilos tiene.</td>
+</tr>
+<tr>
+<td><code>sphere</code></td>
+<td>Una bola de partículas.</td>
+</tr>
+<tr>
+<td><code>wings</code></td>
+<td>Un par de alas detrás del jugador. Siempre siguen hacia donde mira, y <code>spin</code> las hace aletear.</td>
+</tr>
+<tr>
+<td><code>cloud</code></td>
+<td>Una nubecilla de partículas dispersas. Su reparto lo fijan sus ajustes, así que siempre se ve igual.</td>
+</tr>
+<tr>
+<td><code>line</code></td>
+<td>Una línea vertical.</td>
+</tr>
+<tr>
+<td><code>star</code></td>
+<td>El contorno plano de una estrella. <code>arms</code> es el número de puntas (<code>3</code> a <code>24</code>) e <code>inner</code> lo hondos que son los cortes entre ellas.</td>
+</tr>
+<tr>
+<td><code>polygon</code></td>
+<td>Un polígono regular plano. <code>arms</code> es el número de lados (<code>3</code> a <code>12</code>). Con <code>step: 2</code> o más dibuja una estrella poligonal: 5 lados y <code>step: 2</code> es un pentagrama, 6 lados y <code>step: 2</code> un hexagrama.</td>
+</tr>
+<tr>
+<td><code>heart</code></td>
+<td>Un corazón de pie. Sigue hacia donde mira el jugador y por defecto queda un poco detrás de él.</td>
+</tr>
+<tr>
+<td><code>vortex</code></td>
+<td>Un embudo de tornado: tan ancho como <code>radius</code> arriba y <code>radius × taper</code> abajo. <code>arms</code> hilos (<code>1</code> a <code>12</code>) lo suben en <code>turns</code> vueltas.</td>
+</tr>
+<tr>
+<td><code>beam</code></td>
+<td><code>arms</code> columnas verticales (<code>1</code> a <code>12</code>) sobre un círculo de <code>radius</code>. Con un solo brazo, la columna queda en el centro.</td>
+</tr>
+<tr>
+<td><code>zigzag</code></td>
+<td>Un rayo de <code>arms</code> tramos (<code>2</code> a <code>40</code>) cuyos codos se separan hasta <code>radius</code>. Se dibuja con un trazo nuevo en cada <code>period</code>.</td>
+</tr>
+<tr>
+<td><code>petals</code></td>
+<td>Partículas que caen desde <code>height</code> hasta el suelo y vuelven a empezar arriba. <code>flow</code> es lo rápido que caen.</td>
+</tr>
+<tr>
+<td><code>galaxy</code></td>
+<td>Brazos en espiral (<code>arms</code>, <code>1</code> a <code>8</code>) con algo de grosor y un núcleo brillante.</td>
+</tr>
+<tr>
+<td><code>infinity</code></td>
+<td>Un ocho plano. <code>tilt: 90</code> lo pone de pie.</td>
+</tr>
+<tr>
+<td><code>feathers</code></td>
+<td>Alas hechas de <code>arms</code> plumas por lado (<code>2</code> a <code>12</code>). Como <code>wings</code>, siempre siguen hacia donde mira el jugador y <code>spin</code> las hace aletear.</td>
+</tr>
+<tr>
+<td><code>wave</code></td>
+<td>Un aro que crece del 15 % de su tamaño hasta <code>radius</code> en cada <code>period</code> y se apaga mientras crece.</td>
+</tr>
+</tbody></table></div>
+<p><code>ring</code>, <code>halo</code>, <code>orbit</code> y <code>wave</code> usan el mismo círculo; solo se diferencian en sus valores por defecto (<code>halo</code> es más pequeño y queda a la altura de la cabeza, <code>orbit</code> gira, <code>wave</code> crece y se apaga). Para poner de pie una forma plana, usa <code>tilt: 90</code>; con <code>follow_yaw: true</code> además mira hacia donde mira el jugador.</p>
+<h3 id="ajustes-de-la-forma"><a class="anchor" href="#ajustes-de-la-forma" aria-hidden="true">#</a>Ajustes de la forma</h3>
+<p>Todos son opcionales. Las distancias están en bloques.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>points</code></td>
+<td>depende de la forma</td>
+<td>Partículas por vuelta, de <code>1</code> a <code>200</code>. Por defecto: <code>point</code> 1, <code>ring</code> 24, <code>halo</code> 16, <code>crown</code> 25, <code>helix</code>, <code>spiral</code>, <code>star</code>, <code>polygon</code> y <code>heart</code> 30, <code>orbit</code> el número de <code>arms</code>, <code>sphere</code>, <code>wings</code> y <code>galaxy</code> 40, <code>cloud</code> y <code>zigzag</code> 20, <code>line</code> 10, <code>infinity</code> y <code>wave</code> 32, <code>vortex</code> 36, <code>beam</code> 16, <code>petals</code> 12, <code>feathers</code> 50.</td>
+</tr>
+<tr>
+<td><code>radius</code></td>
+<td><code>1.0</code> (<code>halo</code> <code>0.35</code>, <code>crown</code> <code>0.3</code>, <code>star</code> y <code>heart</code> <code>0.6</code>, <code>polygon</code>, <code>infinity</code>, <code>vortex</code> y <code>petals</code> <code>0.9</code>, <code>beam</code> <code>0.25</code>, <code>zigzag</code> <code>0.3</code>, <code>galaxy</code> <code>1.2</code>, <code>wave</code> <code>1.5</code>, <code>feathers</code> <code>1.1</code>)</td>
+<td>Tamaño de la forma, de <code>0.05</code> a <code>5</code>. Lo usan todas las formas salvo <code>point</code> y <code>line</code>.</td>
+</tr>
+<tr>
+<td><code>height</code></td>
+<td><code>0</code> (<code>helix</code>, <code>line</code> y <code>vortex</code> <code>2.0</code>, <code>crown</code> <code>0.15</code>, <code>beam</code> <code>3.0</code>, <code>zigzag</code> <code>2.2</code>, <code>petals</code> <code>2.4</code>)</td>
+<td>Altura de la forma, de <code>0</code> a <code>5</code>. Lo usan <code>crown</code>, <code>helix</code>, <code>cloud</code>, <code>line</code>, <code>vortex</code>, <code>beam</code>, <code>zigzag</code> y <code>petals</code>.</td>
+</tr>
+<tr>
+<td><code>offset</code></td>
+<td><code>0</code> (<code>halo</code> <code>2.15</code>, <code>crown</code> <code>2.1</code>, <code>sphere</code>, <code>heart</code> e <code>infinity</code> <code>1.0</code>, <code>wings</code> <code>1.2</code>, <code>feathers</code> <code>1.25</code>, <code>cloud</code> <code>2.6</code>, <code>wave</code> y <code>galaxy</code> <code>0.1</code>, <code>petals</code> <code>0.3</code>)</td>
+<td>Cuánto se sube la capa desde su ancla, de <code>-5</code> a <code>10</code>. Un halo a la altura de la cabeza usa en torno a <code>2.1</code>.</td>
+</tr>
+<tr>
+<td><code>behind</code></td>
+<td><code>0</code> (<code>wings</code> <code>0.3</code>, <code>feathers</code> <code>0.25</code>, <code>heart</code> <code>0.45</code>)</td>
+<td>Cuánto se echa hacia atrás la capa, respecto a donde mira el jugador, de <code>-5</code> a <code>5</code>.</td>
+</tr>
+<tr>
+<td><code>tilt</code></td>
+<td><code>0</code></td>
+<td>Inclina la forma, en grados, de <code>-360</code> a <code>360</code>.</td>
+</tr>
+<tr>
+<td><code>spin</code></td>
+<td><code>0</code> (<code>orbit</code> <code>6</code>)</td>
+<td>Grados que gira por tick, de <code>-360</code> a <code>360</code>. Un número negativo gira al revés. En <code>wings</code> y <code>feathers</code> marca lo rápido que aletean.</td>
+</tr>
+<tr>
+<td><code>arms</code></td>
+<td><code>1</code> (<code>crown</code> y <code>star</code> <code>5</code>, <code>polygon</code>, <code>zigzag</code> y <code>feathers</code> <code>6</code>, <code>vortex</code> <code>3</code>, <code>galaxy</code> <code>2</code>)</td>
+<td>Número de puntas, hilos, lados o tramos en <code>crown</code>, <code>helix</code>, <code>spiral</code>, <code>orbit</code>, <code>star</code>, <code>polygon</code>, <code>vortex</code>, <code>beam</code>, <code>zigzag</code>, <code>galaxy</code> y <code>feathers</code>. De <code>1</code> a <code>200</code>, salvo los rangos que da para cada forma la tabla de arriba.</td>
+</tr>
+<tr>
+<td><code>turns</code></td>
+<td><code>1</code> (<code>vortex</code> <code>2</code>, <code>galaxy</code> <code>0.9</code>)</td>
+<td>Cuántas vueltas da una <code>helix</code>, una <code>spiral</code>, un <code>vortex</code> o una <code>galaxy</code>, más de <code>0</code> y hasta <code>20</code>.</td>
+</tr>
+<tr>
+<td><code>inner</code></td>
+<td><code>0.45</code></td>
+<td>Solo <code>star</code>: el tamaño de las esquinas de dentro respecto a las puntas, de <code>0.1</code> a <code>0.95</code>.</td>
+</tr>
+<tr>
+<td><code>step</code></td>
+<td><code>1</code></td>
+<td>Solo <code>polygon</code>: une cada esquina con la que está <code>step</code> puestos más allá, de <code>1</code> a <code>5</code> y como mucho la mitad del número de lados.</td>
+</tr>
+<tr>
+<td><code>taper</code></td>
+<td><code>0.2</code></td>
+<td>Solo <code>vortex</code>: lo ancho que es abajo respecto a arriba, de <code>0</code> a <code>1</code>.</td>
+</tr>
+<tr>
+<td><code>follow_yaw</code></td>
+<td><code>false</code> (<code>heart</code> <code>true</code>, <code>wings</code> y <code>feathers</code> siempre <code>true</code>)</td>
+<td><code>true</code> hace que la forma gire con la dirección en que mira el jugador. Sin ello, la forma conserva su propia orientación.</td>
+</tr>
+</tbody></table></div>
+<p>Un número fuera de su rango, o un valor del tipo equivocado, salta la pieza y la consola lo explica.</p>
+<h2 id="animacion"><a class="anchor" href="#animacion" aria-hidden="true">#</a>Animación</h2>
+<p>Cada capa tiene un ciclo de <code>period</code> ticks, y estas claves cambian la capa a lo largo de ese ciclo. Todas son opcionales; una capa sin ellas se dibuja igual en cada vuelta.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>period</code></td>
+<td><code>40</code> (<code>wave</code> <code>24</code>, <code>zigzag</code> <code>6</code>; en una <a href="#capas-por-evento">capa por evento</a>, su <code>duration</code>)</td>
+<td>Largo del ciclo en ticks, de <code>2</code> a <code>1200</code>.</td>
+</tr>
+<tr>
+<td><code>pulse</code></td>
+<td><code>0</code></td>
+<td>La forma respira: su tamaño oscila en esta fracción, de <code>0</code> a <code>0.9</code>.</td>
+</tr>
+<tr>
+<td><code>bob</code></td>
+<td><code>0</code></td>
+<td>La capa flota arriba y abajo tantos bloques, de <code>0</code> a <code>2</code>.</td>
+</tr>
+<tr>
+<td><code>size_pulse</code></td>
+<td><code>0</code></td>
+<td>Las partículas de polvo crecen y encogen en esta fracción, de <code>0</code> a <code>0.9</code>.</td>
+</tr>
+<tr>
+<td><code>ripple</code></td>
+<td><code>0</code></td>
+<td>Desplaza la oscilación de <code>pulse</code>, <code>bob</code> y <code>size_pulse</code> a lo largo de la forma, de <code>-8</code> a <code>8</code>. <code>1</code> es una onda alrededor de ella.</td>
+</tr>
+<tr>
+<td><code>arm_phase</code></td>
+<td><code>0</code></td>
+<td>Desplaza la oscilación entre brazos, de <code>-1</code> a <code>1</code>. <code>0.25</code> hace que cada brazo vaya un cuarto de ciclo más tarde.</td>
+</tr>
+<tr>
+<td><code>phase</code></td>
+<td><code>0</code></td>
+<td>Desplaza el ciclo entero, de <code>0</code> a <code>1</code>, para escalonar capas que comparten <code>period</code>.</td>
+</tr>
+<tr>
+<td><code>window</code></td>
+<td><code>[0, 1]</code></td>
+<td>La capa solo se dibuja en esa parte del ciclo, dos números de <code>0</code> a <code>1</code> que deben ser distintos. <code>[0.9, 0.1]</code> da la vuelta por el final. Sirve para latidos y destellos.</td>
+</tr>
+<tr>
+<td><code>fade</code></td>
+<td><code>0</code></td>
+<td>Hace aparecer y apagarse la capa en esta parte de la ventana, de <code>0</code> a <code>0.5</code>: menos partículas y más pequeñas en los bordes.</td>
+</tr>
+<tr>
+<td><code>fade_in</code>, <code>fade_out</code></td>
+<td><code>0</code> (<code>wave</code> <code>fade_out</code> <code>0.6</code>)</td>
+<td>Lo mismo para cada lado por separado, de <code>0</code> a <code>1</code>. Juntos no pueden pasar de <code>1</code>.</td>
+</tr>
+<tr>
+<td><code>grow</code></td>
+<td><code>[1, 1]</code> (<code>wave</code> <code>[0.15, 1]</code>)</td>
+<td>Escala la forma del primer número al segundo a lo largo de la ventana, cada uno de <code>0</code> a <code>3</code>. Sirve para ondas expansivas y estallidos.</td>
+</tr>
+<tr>
+<td><code>color_cycle</code></td>
+<td><code>0</code> (apagado)</td>
+<td>La rampa de color recorre la forma, de ida y vuelta, una vez en tantos ticks, de <code>2</code> a <code>2400</code>. Un número negativo la recorre al revés.</td>
+</tr>
+<tr>
+<td><code>flow</code></td>
+<td><code>0</code> (<code>petals</code> <code>0.25</code>)</td>
+<td>Los puntos avanzan a lo largo del trazo, en vueltas por segundo, de <code>-5</code> a <code>5</code>. Funciona en <code>helix</code>, <code>spiral</code>, <code>line</code>, <code>vortex</code>, <code>beam</code>, <code>star</code>, <code>polygon</code>, <code>heart</code>, <code>infinity</code>, <code>galaxy</code> y <code>petals</code>.</td>
+</tr>
+</tbody></table></div>
+<p>Ejemplos del principio del archivo:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">- { shape: heart, radius: 0.45, offset: 2.25, pulse: 0.25, size_pulse: 0.4, period: 30 }
+- { shape: ring, radius: 0.7, period: 30, window: [0.0, 0.2], grow: [0.8, 1.4], fade_out: 0.8 }
+- { shape: vortex, height: 2.2, flow: 0.4, color: &quot;#2A0E4A-#7A3BD0-#E4C8FF&quot;, color_cycle: 60 }</code></pre></div>
+<h2 id="particulas-en-movimiento"><a class="anchor" href="#particulas-en-movimiento" aria-hidden="true">#</a>Partículas en movimiento</h2>
+<p>Cada partícula de una capa puede salir con una velocidad, en bloques por tick. Solo la muestran las partículas que conservan su velocidad: <code>end_rod</code>, <code>flame</code>, <code>soul_fire_flame</code>, <code>small_flame</code>, <code>soul</code>, <code>firework</code>, <code>electric_spark</code>, <code>wax_on</code>, <code>wax_off</code>, <code>scrape</code>, <code>snowflake</code>, <code>bubble_pop</code>, <code>crit</code>, <code>enchanted_hit</code>, <code>cloud</code>, <code>poof</code>, <code>totem_of_undying</code>, <code>smoke</code>, <code>large_smoke</code>, <code>white_smoke</code>, <code>campfire_cosy_smoke</code>, <code>campfire_signal_smoke</code>, <code>sculk_soul</code>, <code>squid_ink</code>, <code>glow_squid_ink</code> e <code>item</code>. El polvo apenas se mueve, porque el cliente del juego solo conserva una décima parte de su velocidad.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>velocity</code></td>
+<td><code>none</code></td>
+<td>La dirección: <code>outward</code> (hacia fuera desde el centro de la forma), <code>inward</code>, <code>up</code>, <code>down</code>, <code>swirl</code> (alrededor del centro), <code>forward</code> (hacia donde mira el jugador, o hacia donde vuela el proyectil) o <code>backward</code>.</td>
+</tr>
+<tr>
+<td><code>speed</code></td>
+<td><code>0.08</code> con <code>velocity</code>, <code>0</code> sin ella</td>
+<td>Bloques por tick en esa dirección, de <code>0</code> a <code>2</code>. Entre <code>0.05</code> y <code>0.3</code> queda bien.</td>
+</tr>
+<tr>
+<td><code>drift</code></td>
+<td><code>[0, 0, 0]</code></td>
+<td>Un empuje constante respecto al jugador, <code>[derecha, arriba, delante]</code>, cada uno de <code>-1</code> a <code>1</code>.</td>
+</tr>
+<tr>
+<td><code>jitter</code></td>
+<td><code>0</code></td>
+<td>Una dispersión al azar que se suma a cada partícula, de <code>0</code> a <code>1</code>.</td>
+</tr>
+</tbody></table></div>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">- { shape: ring, points: 3, radius: 0.95, particle: end_rod, velocity: up, speed: 0.06 }
+- { shape: point, particle: end_rod, velocity: backward, speed: 0.08, jitter: 0.02 }</code></pre></div>
+<h2 id="capas-por-evento"><a class="anchor" href="#capas-por-evento" aria-hidden="true">#</a>Capas por evento</h2>
+<p><code>trigger</code> hace que una capa se reproduzca una vez cuando pasa algo, en lugar de en cada vuelta. Escribe <code>trigger:</code>, no <code>on:</code>: YAML lee un <code>on</code> suelto como <code>true</code>, y la pieza se salta con un mensaje en consola que lo explica.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>trigger</code></td>
+<td>ninguno</td>
+<td><code>jump</code> (saltar), <code>land</code> (aterrizar tras una caída de 1,5 bloques o más) o <code>equip</code> (al ponerse la pieza o empezar a probarla) en auras y estelas; <code>impact</code> (donde da el proyectil) en estelas de proyectil. Un disparador que no encaja con la ranura de la pieza la salta.</td>
+</tr>
+<tr>
+<td><code>duration</code></td>
+<td><code>1</code></td>
+<td>Ticks que sigue dibujándose, de <code>1</code> a <code>60</code>. Su ciclo de animación es la duración salvo que <code>period</code> diga otra cosa, así que <code>grow</code> y <code>fade</code> se reproducen una vez.</td>
+</tr>
+<tr>
+<td><code>cooldown</code></td>
+<td><code>jump</code> y <code>land</code> <code>10</code>, <code>impact</code> <code>4</code>, <code>equip</code> <code>0</code></td>
+<td>Ticks antes de poder reproducirse otra vez, de <code>0</code> a <code>1200</code>. Una capa <code>impact</code> nunca espera menos que su <code>duration</code>, así que los impactos no se amontonan.</td>
+</tr>
+</tbody></table></div>
+<p><code>duration</code> y <code>cooldown</code> solo funcionan junto con <code>trigger</code>; en una capa sin él saltan la pieza. Una pieza necesita al menos una capa sin <code>trigger</code>.</p>
+<p>Las capas por evento no cuentan en el coste de cada vuelta: usan el hueco que dejan los cosméticos del jugador bajo <code>Performance.Max_Particles_Per_Player</code>, y si no hay hueco toman prestada una parte mientras duran. Los efectos de <code>equip</code> de un jugador esperan 10 ticks entre uno y otro, sea cual sea la pieza.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">- { shape: wave, radius: 1.8, trigger: land, duration: 10, color: &quot;#CFE8FF-#6E8AA8&quot; }
+- { shape: sphere, points: 24, radius: 0.2, trigger: impact, particle: firework,
+    velocity: outward, speed: 0.22 }</code></pre></div>
+<h2 id="particulas"><a class="anchor" href="#particulas" aria-hidden="true">#</a>Partículas</h2>
+<p><code>particle</code> acepta cualquiera de estos nombres, en minúsculas. Todas existen desde Minecraft 1.21.1.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Grupo</th>
+<th>Partículas</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Con color</td>
+<td><code>dust</code>, <code>dust_color_transition</code>, <code>entity_effect</code></td>
+</tr>
+<tr>
+<td>Con un bloque</td>
+<td><code>block</code>, <code>falling_dust</code>, <code>dust_pillar</code></td>
+</tr>
+<tr>
+<td>Con un objeto</td>
+<td><code>item</code></td>
+</tr>
+<tr>
+<td>Simples</td>
+<td><code>end_rod</code>, <code>flame</code>, <code>soul_fire_flame</code>, <code>small_flame</code>, <code>soul</code>, <code>cherry_leaves</code>, <code>note</code>, <code>heart</code>, <code>firework</code>, <code>electric_spark</code>, <code>glow</code>, <code>wax_on</code>, <code>wax_off</code>, <code>scrape</code>, <code>snowflake</code>, <code>bubble_pop</code>, <code>enchant</code>, <code>witch</code>, <code>totem_of_undying</code>, <code>crit</code>, <code>enchanted_hit</code>, <code>cloud</code>, <code>poof</code>, <code>nautilus</code>, <code>dripping_honey</code>, <code>falling_honey</code>, <code>falling_nectar</code>, <code>falling_spore_blossom</code>, <code>spore_blossom_air</code>, <code>composter</code>, <code>happy_villager</code>, <code>angry_villager</code>, <code>smoke</code>, <code>large_smoke</code>, <code>white_smoke</code>, <code>campfire_cosy_smoke</code>, <code>campfire_signal_smoke</code>, <code>ash</code>, <code>white_ash</code>, <code>crimson_spore</code>, <code>warped_spore</code>, <code>portal</code>, <code>reverse_portal</code>, <code>dragon_breath</code>, <code>squid_ink</code>, <code>glow_squid_ink</code>, <code>sculk_soul</code>, <code>sculk_charge_pop</code>, <code>dripping_obsidian_tear</code>, <code>falling_obsidian_tear</code>, <code>dust_plume</code>, <code>small_gust</code>, <code>trial_spawner_detection</code>, <code>trial_spawner_detection_ominous</code>, <code>ominous_spawning</code>, <code>vault_connection</code>, <code>raid_omen</code>, <code>trial_omen</code>, <code>infested</code>, <code>item_cobweb</code>, <code>egg_crack</code>, <code>damage_indicator</code></td>
+</tr>
+</tbody></table></div>
+<p>Solo <code>dust</code>, <code>dust_color_transition</code> y <code>entity_effect</code> admiten <code>color</code>, y solo <code>dust</code> y <code>dust_color_transition</code> admiten <code>size</code>; las demás se dibujan con su aspecto propio. <code>dust</code> es la que da al plugin sus colores suaves, y es la que se usa por defecto.</p>
+<p>Un nombre que no está en la lista salta la pieza. Los nombres antiguos de Bukkit (<code>redstone</code>, <code>villager_happy</code>, <code>spell_witch</code>...) se leen como los nombres de ahora. Si a tu servidor le falta alguna de estas partículas, solo se saltan las capas que la usan, con un aviso en consola, y el resto de la pieza sigue funcionando.</p>
+<h3 id="particulas-con-un-bloque-o-un-objeto"><a class="anchor" href="#particulas-con-un-bloque-o-un-objeto" aria-hidden="true">#</a>Partículas con un bloque o un objeto</h3>
+<p><code>block</code>, <code>falling_dust</code> y <code>dust_pillar</code> necesitan <code>block:</code> con un nombre de bloque, e <code>item</code> necesita <code>item:</code> con un nombre de objeto. Sin él, o con <code>block:</code> o <code>item:</code> en otra partícula, la pieza se salta.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">- { shape: point, points: 1, particle: falling_dust, block: BROWN_CONCRETE_POWDER }
+- { shape: sphere, points: 8, particle: item, item: EMERALD, radius: 0.1, offset: 0.15, velocity: outward,
+    speed: 0.18, trigger: impact }</code></pre></div>
+<p>Un <code>item</code> que no existe en tu servidor salta la pieza. Un <code>block</code> que no es un bloque en tu servidor deja esa capa sin dibujar, con un aviso en consola.</p>
+<h3 id="colores"><a class="anchor" href="#colores" aria-hidden="true">#</a>Colores</h3>
+<p><code>color</code> es un color hexadecimal entre comillas (para que YAML conserve la <code>#</code>), o un degradado de hasta <strong>seis</strong> colores unidos con guiones. El degradado recorre la forma: el primer punto tiene el primer color y el último punto el último. Sin comillas YAML lee la <code>#</code> como un comentario y la pieza se salta con un mensaje que lo explica.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">color: &quot;#E4DCD1-#FFF8EB&quot;
+color: &quot;#F19191-#F2BB75-#E3D97D-#84C69D-#79B3D1-#AE95D4&quot;</code></pre></div>
+<p>Con <code>dust_color_transition</code>, cada partícula empieza en su propio color del degradado y pasa al último color, así que dos colores bastan para un cambio sencillo.</p>
+<h2 id="mas-ejemplos"><a class="anchor" href="#mas-ejemplos" aria-hidden="true">#</a>Más ejemplos</h2>
+<p>Una pieza sin precio, así que necesita un permiso o <code>/kazari give</code>. Es <code>wisteria_pins</code>, del archivo:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">wisteria_pins:
+  slot: aura
+  name: { en: &quot;Wisteria Pins&quot;, es: &quot;Horquilla de glicinia&quot; }
+  description: { en: &quot;Two lilac pins frame a silver tassel that sheds tiny petals.&quot;, es: &quot;Dos puntas lilas enmarcan un colgante de plata que suelta pétalos diminutos.&quot; }
+  icon: AMETHYST_SHARD
+  rarity: common
+  every: 2
+  layers:
+    - { shape: crown, arms: 2, points: 18, radius: 0.25, offset: 2.07, tilt: 9, follow_yaw: true,
+        particle: dust, color: &quot;#A59ACA-#D8C6E4&quot;, size: 0.65, size_pulse: 0.2, period: 50 }
+    - { shape: line, points: 5, height: 0.21, offset: 1.91, behind: 0.28, follow_yaw: true,
+        particle: dust, color: &quot;#D8C6E4-#F3EBF6&quot;, size: 0.48, color_cycle: 40 }
+    - { shape: petals, points: 3, radius: 0.22, height: 1.7, offset: 0.2, behind: 0.28, follow_yaw: true, flow: 0.2,
+        particle: dust, color: &quot;#B9A6D8-#E8DDF2&quot;, size: 0.45 }</code></pre></div>
+<p>Una estela de proyectil con una cuenta que respira, burbujas que suben y dos capas que se reproducen donde da, <code>river_bubbles</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">river_bubbles:
+  slot: projectile
+  name: { en: &quot;River Bubbles&quot;, es: &quot;Burbujas de río&quot; }
+  description: { en: &quot;A breathing blue bead sheds rising bubbles and splashes a ripple where it lands.&quot;, es: &quot;Una cuenta azul que respira suelta burbujas que suben y salpica una onda al caer.&quot; }
+  icon: NAUTILUS_SHELL
+  rarity: common
+  price: 650
+  every: 2
+  layers:
+    - { shape: point, points: 1, particle: dust, color: &quot;#9ED8DD-#E8FBFF&quot;, size: 1.0, size_pulse: 0.3, period: 10,
+        color_cycle: 30 }
+    - { shape: cloud, points: 3, radius: 0.2, height: 0.1, offset: -0.05, particle: bubble_pop, velocity: up,
+        speed: 0.03, jitter: 0.02 }
+    - { shape: wave, points: 12, particle: dust, color: &quot;#E8FBFF-#6FBFD0&quot;, size: 0.6, radius: 0.8, offset: 0.05,
+        trigger: impact, duration: 8 }
+    - { shape: sphere, points: 6, particle: bubble_pop, radius: 0.15, offset: 0.1, velocity: up, speed: 0.08,
+        jitter: 0.04, trigger: impact }</code></pre></div>
+<h2 id="consejos"><a class="anchor" href="#consejos" aria-hidden="true">#</a>Consejos</h2>
+<ul>
+<li>Prueba una pieza en movimiento antes de añadirle más puntos. Los efectos pequeños quedan mejor ligeros.</li>
+<li>El coste de una pieza es la suma de los <code>points</code> de las capas que dibuja en un mismo tick (sin contar las <a href="#capas-por-evento">capas por evento</a>). Si supera <code>Performance.Max_Particles_Per_Player</code> en la <a href="kazari#configyml">configuración de Kazari</a>, la pieza se dibuja menos densa, no se corta.</li>
+<li>Para que una pieza sea gratis para todos, da el permiso <code>kazari.cosmetic.&lt;id&gt;</code> al grupo por defecto en tu plugin de permisos.</li>
+<li>Para retirar una pieza, borra su entrada del archivo y ejecuta <code>/kazari reload</code>: desaparece del armario.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="kazari"><span>Anterior</span><strong>Kazari</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"kazari","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

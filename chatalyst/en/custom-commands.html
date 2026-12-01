@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="chatalyst">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Custom commands · Chatalyst Docs</title>
+  <meta name="description" content="Create your own simple commands like /website or /vote that show a message or run console commands, without any coding.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/chatalyst/en/custom-commands">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/chatalyst/en/custom-commands">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/chatalyst/es/custom-commands">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/chatalyst/en/custom-commands">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chatalyst Docs">
+  <meta property="og:title" content="Custom commands">
+  <meta property="og:description" content="Create your own simple commands like /website or /vote that show a message or run console commands, without any coding.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/chatalyst/en/custom-commands.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/chatalyst/CHATALYST_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#2CA9E1;--brand-deep:#005882;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../chatalyst/en/" aria-label="Chatalyst Docs">
+        <img class="brand-lockup" src="../../theme/brands/chatalyst/CHATALYST_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a>
+        <a class="language-switch" href="../es/custom-commands" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Optional extras</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../chatalyst/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="overview">What is Chatalyst</a><a class="nav-link" href="first-chat">Your first chat</a><a class="nav-link" href="features">Turn on extras</a><a class="nav-link" href="license">License &amp; activation</a></div><div class="nav-group"><p class="nav-group-title">Chat</p><a class="nav-link" href="formats">Chat formats</a><a class="nav-link" href="channels">Channels</a><a class="nav-link" href="mentions">Mentions</a><a class="nav-link" href="private-messages">Private messages</a><a class="nav-link" href="nicknames">Colors &amp; nicknames</a><a class="nav-link" href="join-messages">Join, quit &amp; death messages</a><a class="nav-link" href="chat-filter">Filter, anti-spam &amp; anti-bot</a><a class="nav-link" href="rules-engine">Rules engine</a></div><div class="nav-group"><p class="nav-group-title">Chat oversight</p><a class="nav-link" href="spying">Spy &amp; logs</a><a class="nav-link" href="anonymous">Anonymous mode</a><a class="nav-link" href="newcomers">Newcomers</a></div><div class="nav-group"><p class="nav-group-title">Optional extras</p><a class="nav-link" href="announcements">Announcements</a><a class="nav-link" href="mail">Mail</a><a class="nav-link" href="player-tools">Player tools</a><a class="nav-link" href="auto-responses">Auto responses</a><a class="nav-link is-active" aria-current="page" href="custom-commands">Custom commands</a><a class="nav-link" href="marriage">Marriage</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="placeholders">Placeholders</a><a class="nav-link" href="variables">Variables</a><a class="nav-link" href="integrations">Integrations</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"><a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#create-a-command">Create a command</a></li><li class="toc-h2"><a href="#options">Options</a></li><li class="toc-h2"><a href="#example-a-vote-command-that-gives-a-reward">Example: a vote command that gives a reward</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Optional extras</p><h1>Custom commands</h1><p class="lead">Create your own simple commands like /website or /vote that show a message or run console commands, without any coding.</p></header>
+<article class="prose">
+<p>Custom commands are small commands you create yourself, such as <code>/website</code>, <code>/vote</code> or <code>/rules</code>. Each one can show a few lines of text and run console commands. You write them in a config file; no coding is needed.</p>
+<p>They are ready to use: the default file already includes <code>/web</code> as an example.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>Your Discord invite does not go here. <code>/discord</code> belongs to <a href="../../hashi/en/discord-bot">Hashi</a>, the Discord bot: typed on its own it shows the invite you write in <code>plugins/Hashi/lang/&lt;language&gt;.yml</code> (<code>discord.invite</code>). If an older Chatalyst left a <code>discord</code> block here, Hashi copies its invite once the first time it starts, and that block keeps answering only <code>/chatalyst:discord</code> and its aliases.</p>
+</div>
+<h2 id="create-a-command"><a class="anchor" href="#create-a-command" aria-hidden="true">#</a>Create a command</h2>
+<p>Open <code>plugins/Chatalyst/integrations.yml</code> and find <code>Command_Aliases</code>. This is the shipped example:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Command_Aliases:
+  web:
+    Aliases: [website, pagina]
+    Permission: &quot;&quot;
+    # Messages = default (English). Messages_es = Spanish clients (optional).
+    Messages:
+      - &quot;&lt;green&gt;Our website: &lt;white&gt;&lt;underlined&gt;https://example.com&quot;
+    Messages_es:
+      - &quot;&lt;green&gt;Nuestra web: &lt;white&gt;&lt;underlined&gt;https://example.com&quot;</code></pre></div>
+<p>Change the links to yours, or copy a block to make a new command. The name of the block (<code>web</code>) is the command.</p>
+<p>Save and run <code>/cht reload</code>: new, changed and removed commands apply straight away, tab completion included.</p>
+<p>If a plugin of the family (Ichiba, Matsuri, Hashi...) has a real command with the same name, your custom command gives way to it and still answers as <code>/chatalyst:&lt;name&gt;</code>.</p>
+<h2 id="options"><a class="anchor" href="#options" aria-hidden="true">#</a>Options</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Aliases</code></td>
+<td>Other names for the same command, for example <code>[website]</code> makes <code>/website</code> work too.</td>
+</tr>
+<tr>
+<td><code>Permission</code></td>
+<td>Permission needed to use it. Empty means everyone.</td>
+</tr>
+<tr>
+<td><code>Messages</code></td>
+<td>Lines shown to the player. MiniMessage colors and links work.</td>
+</tr>
+<tr>
+<td><code>Messages_es</code></td>
+<td>Optional Spanish lines, shown to players whose game is in any variant of Spanish. If empty, they see <code>Messages</code>.</td>
+</tr>
+<tr>
+<td><code>Commands</code></td>
+<td>Console commands to run when the player uses it.</td>
+</tr>
+</tbody></table></div>
+<h2 id="example-a-vote-command-that-gives-a-reward"><a class="anchor" href="#example-a-vote-command-that-gives-a-reward" aria-hidden="true">#</a>Example: a vote command that gives a reward</h2>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  vote:
+    Aliases: [votar]
+    Permission: &quot;&quot;
+    Messages:
+      - &quot;&lt;gold&gt;Vote for us at https://example.com/vote&quot;
+    Commands:
+      - &quot;give {player_name} minecraft:emerald 1&quot;</code></pre></div>
+<p><code>{player_name}</code> is replaced with the player who used the command. See <a href="placeholders">Placeholders</a> for more. When the console runs a custom command, placeholders are left as they are.</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Commands run from the console every time the command is used. A reward like the one above can be repeated as often as the player wants, so only give rewards that are safe to repeat, or give the command a <code>Permission</code>.</p>
+</div>
+<div class="callout callout-tip"><p class="callout-title">Tip</p><p>To change what the player sees when they type a command that does not exist, use <code>Unknown_Command</code> in <code>chat.yml</code> (on or off, and whether to suggest the closest command). The text itself is under <code>unknown-command</code> in <code>plugins/Chatalyst/lang/</code>.</p>
+</div>
+</article>
+      <nav class="pager"><a class="pager-prev" href="auto-responses"><span>Previous</span><strong>Auto responses</strong></a><a class="pager-next" href="marriage"><span>Next</span><strong>Marriage</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"chatalyst","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

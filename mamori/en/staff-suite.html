@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="mamori">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Staff suite · Mamori Docs</title>
+  <meta name="description" content="An optional, menu-driven moderation toolkit with bans, kicks, freezes, connection bans, vanish, staff mode, history and inventory checks.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/mamori/en/staff-suite">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/mamori/en/staff-suite">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/mamori/es/staff-suite">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/mamori/en/staff-suite">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mamori Docs">
+  <meta property="og:title" content="Staff suite">
+  <meta property="og:description" content="An optional, menu-driven moderation toolkit with bans, kicks, freezes, connection bans, vanish, staff mode, history and inventory checks.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/mamori/en/staff-suite.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/mamori/MAMORI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#EB6101;--brand-deep:#A3420B;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../mamori/en/" aria-label="Mamori Docs">
+        <img class="brand-lockup" src="../../theme/brands/mamori/MAMORI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/staff-suite" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Moderation</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../mamori/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="mamori">Mamori (staff moderation)</a></div><div class="nav-group"><p class="nav-group-title">Moderation</p><a class="nav-link" href="punishments">Mutes, bans &amp; warnings</a><a class="nav-link is-active" aria-current="page" href="staff-suite">Staff suite</a><a class="nav-link" href="reports">Reports &amp; support</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#turn-it-on">Turn it on</a></li><li class="toc-h2"><a href="#what-it-includes">What it includes</a></li><li class="toc-h2"><a href="#who-owns-ban-kick-and-vanish">Who owns /ban, /kick and /vanish</a></li><li class="toc-h2"><a href="#punishment-announcements">Punishment announcements</a></li><li class="toc-h2"><a href="#the-ban-screen-and-appeals">The ban screen and appeals</a></li><li class="toc-h2"><a href="#repeat-offenders">Repeat offenders</a></li><li class="toc-h2"><a href="#staff-mode">Staff mode</a></li><li class="toc-h2"><a href="#rank-hierarchy">Rank hierarchy</a></li><li class="toc-h2"><a href="#x-ray">X-ray</a></li><li class="toc-h2"><a href="#reasons-without-typing">Reasons without typing</a></li><li class="toc-h2"><a href="#connections-alts-and-privacy">Connections, alts and privacy</a></li><li class="toc-h2"><a href="#lockdown">Lockdown</a></li><li class="toc-h2"><a href="#accountability">Accountability</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Moderation</p><h1>Staff suite</h1><p class="lead">An optional, menu-driven moderation toolkit with bans, kicks, freezes, connection bans, vanish, staff mode, history and inventory checks.</p></header>
+<article class="prose">
+<p>The staff suite gives your team everything to handle a problem player from one menu: ban, kick, freeze, vanish, check inventories and read a player&#39;s history. Staff do not need to memorize commands; <code>/staff</code> opens a dashboard with buttons for each action.</p>
+<p>It is part of <a href="mamori">Mamori</a>, the staff moderation plugin of the family. It ships <strong>off</strong>, so Mamori never fights a staff plugin you already use. Turn it on only if you want Mamori to be your moderation plugin.</p>
+<h2 id="turn-it-on"><a class="anchor" href="#turn-it-on" aria-hidden="true">#</a>Turn it on</h2>
+<p>In <code>plugins/Mamori/staff.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Staff_Moderation:
+  Enabled: true</code></pre></div>
+<p>Then restart the server or run <code>/mamori reload</code>. While it is off, none of its commands are registered.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The record of player connections is kept even while the suite is off. Read <a href="#connections-alts-and-privacy">Connections, alts and privacy</a>.</p>
+</div>
+<h2 id="what-it-includes"><a class="anchor" href="#what-it-includes" aria-hidden="true">#</a>What it includes</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>Commands</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Dashboard</td>
+<td><code>/staff</code> opens the menu: player list, reports, frozen players and tools.</td>
+</tr>
+<tr>
+<td>Punishments</td>
+<td><code>/kick</code>, <code>/warn</code>, <code>/ban</code>, <code>/tempban</code>, <code>/unban</code>, <code>/unwarn</code>. Reasons come from presets or are typed privately.</td>
+</tr>
+<tr>
+<td>Connection bans and mutes</td>
+<td><code>/banip</code>, <code>/unbanip</code>, <code>/ipmute</code>, <code>/unipmute</code>: act on the account and its connection.</td>
+</tr>
+<tr>
+<td>Freeze</td>
+<td><code>/freeze</code>, <code>/unfreeze</code>: stop a player for a review. Leaving during the review gives a permanent ban.</td>
+</tr>
+<tr>
+<td>Vanish and staff mode</td>
+<td><code>/vanish</code>: invisible, silent and unable to change the world while watching. <code>/staff on</code>: hidden from tab, <code>/msg</code> and <code>/tpa</code>, read-only chests, and back where you started.</td>
+</tr>
+<tr>
+<td>X-ray</td>
+<td><code>/xray</code>: see the chosen ores around you through stone. Optional detector of suspicious mining.</td>
+</tr>
+<tr>
+<td>Inventories and chests</td>
+<td><code>/invsee</code>, <code>/echest</code>, <code>/vaultsee</code> (needs PlayerVaultsX), <code>/clearinventory</code>, <code>/chestview</code> (open any container read-only).</td>
+</tr>
+<tr>
+<td>Player lookup</td>
+<td><code>/check</code>, <code>/seen</code>, <code>/history</code>, <code>/note</code>.</td>
+</tr>
+<tr>
+<td>Accounts</td>
+<td><code>/dupeip</code>, <code>/ipreport</code>, <code>/iphistory</code>, <code>/namehistory</code>, <code>/lastuuid</code>.</td>
+</tr>
+<tr>
+<td>Active punishments</td>
+<td><code>/checkban</code>, <code>/checkmute</code>, <code>/checkwarn</code>, <code>/banlist</code>, <code>/mutelist</code>, <code>/warnlist</code>.</td>
+</tr>
+<tr>
+<td>Team control</td>
+<td><code>/staffhistory</code>, <code>/staffrollback</code>, <code>/prunehistory</code>, <code>/lockdown</code>, <code>/banstyle</code>.</td>
+</tr>
+<tr>
+<td>Teleport</td>
+<td><code>/tpto</code>, <code>/tphere</code>.</td>
+</tr>
+</tbody></table></div>
+<p>Most tools also have Spanish aliases. The full list with permissions is in <a href="../../kaku/en/commands">Commands</a>. <code>mamori.staff.*</code> gives almost everything; give <code>mamori.command.lockdown</code>, <code>mamori.command.staffrollback</code>, <code>mamori.command.prunehistory</code>, <code>mamori.command.banstyle</code> and <code>mamori.staff.ip</code> separately, to high ranks only.</p>
+<p>With <a href="../../mado/en/web-panel">Mado</a>, the web panel plugin, staff can also review players and sanctions from a browser.</p>
+<h2 id="who-owns-ban-kick-and-vanish"><a class="anchor" href="#who-owns-ban-kick-and-vanish" aria-hidden="true">#</a>Who owns /ban, /kick and /vanish</h2>
+<p>With the suite on, Mamori takes the plain command names even if another plugin registered them first, so its tools are the ones that answer. If you turn the suite off again, the other plugin gets them back.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Command_Priority: true
+  Exempt_Ops: true</code></pre></div>
+<ul>
+<li><code>Command_Priority: false</code> only takes names no other plugin uses. The <code>/mamori:ban</code> form always works.</li>
+<li><code>Exempt_Ops: true</code> means operators can never be punished or frozen. Set it to <code>false</code> on small servers where trusted players keep OP.</li>
+</ul>
+<h2 id="punishment-announcements"><a class="anchor" href="#punishment-announcements" aria-hidden="true">#</a>Punishment announcements</h2>
+<p>Bans, kicks, warnings and unbans are announced in chat to everyone, on the whole network. Add <code>-s</code> to keep one quiet:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/ban -s Steve X-Ray</code></pre></div>
+<p>A silent punishment is only shown to staff with <code>mamori.notify.silent</code>. For <code>/mute</code>, <code>-s</code> means something else: a <a href="punishments#soft-mute">soft mute</a>.</p>
+<p><code>/banstyle</code> opens a menu to pick how bans look: one of four chat designs, a sound, and an animated title on screen. It saves the choice to <code>plugins/Mamori/staff.yml</code> under <code>Staff_Moderation.Broadcast</code>. Set <code>Staff_Moderation.Broadcast.Enabled: false</code> if only staff should see punishments.</p>
+<h2 id="the-ban-screen-and-appeals"><a class="anchor" href="#the-ban-screen-and-appeals" aria-hidden="true">#</a>The ban screen and appeals</h2>
+<p>A banned player sees the reason, who banned them, the time left, the date and the punishment number. Add your appeal link and it shows on that screen too:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Staff_Moderation:
+  Appeal_Link: &quot;https://example.com/appeal&quot;
+  Appeal_Link_es: &quot;https://example.com/es/apelar&quot;</code></pre></div>
+<p>Empty (the default) shows no link. <code>Appeal_Link_es</code> is used for players with the game in Spanish. Write only the address or plain text: colors are removed.</p>
+<h2 id="repeat-offenders"><a class="anchor" href="#repeat-offenders" aria-hidden="true">#</a>Repeat offenders</h2>
+<p>Several kicks or warning points turn into an automatic ban, and each new one lasts longer.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Escalation:
+    Enabled: true
+    Kicks_For_Ban: 3
+    Kick_Window: 30d
+    Kick_Merge_Minutes: 10
+    Count_Console_Kicks: false
+    Warn_Points_For_Ban: 8
+    Ban_Durations: [7d, 30d, perm]</code></pre></div>
+<ul>
+<li>Three kicks within 30 days ban the player. Kicks by the same staff member less than 10 minutes apart count as one.</li>
+<li>Reaching 8 warning points also bans them. <code>0</code> turns either trigger off.</li>
+<li>The first automatic ban lasts 7 days, the second 30 days, and then it is permanent.</li>
+<li>Console kicks (for example from an anticheat) do not count unless <code>Count_Console_Kicks: true</code>.</li>
+</ul>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p><code>Warn_Points_For_Ban</code> shares its points with <a href="punishments#warning-points"><code>Warning_Points</code></a>. Keep it higher than your highest threshold there. With the same number, the ban wins and that last step never runs. The default thresholds end at 8, so raise <code>Warn_Points_For_Ban</code> if you want the 6 hour mute to happen.</p>
+</div>
+<h2 id="staff-mode"><a class="anchor" href="#staff-mode" aria-hidden="true">#</a>Staff mode</h2>
+<p><code>/staff on</code> (or the mode button in <code>/staff</code>) swaps your inventory for the staff kit. Your real inventory is saved to disk first and comes back when you leave, even after a crash.</p>
+<p>While you are in staff mode:</p>
+<ul>
+<li><strong>Nobody knows you are online.</strong> You leave the tab list and the player counter, and nobody can <code>/msg</code> you, <code>/tpa</code> to you or tab-complete your name. This covers the family&#39;s own commands and plugins that respect hidden players (tested with EssentialsX). It applies to everyone entering staff mode, with or without the <code>/vanish</code> permission.</li>
+<li><strong>You can check any chest.</strong> Right-click a chest, barrel, shulker or any container to see a read-only copy: no lid, no sound, nothing can be taken out. Each look goes to the staff audit.</li>
+<li><strong>You come back where you started.</strong> Teleport to whoever you need to watch; when you leave staff mode you are sent back to where you turned it on.</li>
+</ul>
+<p>The kit slots (counted from 0): inspector (0), freeze (1), X-ray vision (2), staff panel (4), go to a player (6), vanish (7) and leave (8). X-ray vision, go to a player and vanish only appear if you have their permission (<code>mamori.command.xray</code>, <code>mamori.staff.teleport</code> and <code>mamori.command.vanish</code>); the other tools are always there.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Staff_Mode:
+    Vanish_On_Enter: true
+    Allow_Flight: true
+    Night_Vision: true
+    Noclip: false
+    Decoy: false
+    AntiXray_Bypass: false
+    Chest_View: true
+    Return_On_Exit: true
+    Toggle_On_Command: false</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Night_Vision</code></td>
+<td>Night vision while in staff mode.</td>
+</tr>
+<tr>
+<td><code>Noclip</code></td>
+<td>Flying into a wall switches you to spectator only while you are inside blocks.</td>
+</tr>
+<tr>
+<td><code>Decoy</code></td>
+<td>Leaves a mannequin with your skin and armor where you turned the mode on (Minecraft 1.21.9 or newer).</td>
+</tr>
+<tr>
+<td><code>AntiXray_Bypass</code></td>
+<td>Shows real ores instead of Paper&#39;s fake ones. Needs <code>anticheat.anti-xray.use-permission: true</code> in <code>config/paper-world-defaults.yml</code>.</td>
+</tr>
+<tr>
+<td><code>Toggle_On_Command</code></td>
+<td><code>true</code> = a plain <code>/staff</code> turns the mode on and off. The dashboard stays on <code>/staff menu</code>.</td>
+</tr>
+</tbody></table></div>
+<h2 id="rank-hierarchy"><a class="anchor" href="#rank-hierarchy" aria-hidden="true">#</a>Rank hierarchy</h2>
+<p>Nobody can freeze, ban, kick, mute, warn, IP-ban, edit the inventory of or clear the inventory of a staff member of the <strong>same rank or higher</strong>. A helper cannot freeze another helper; a moderator can. Ordinary players are not affected.</p>
+<p>A rank is a number. Give it with the permission <code>chatalyst.rank.&lt;number&gt;</code> (for example helper <code>chatalyst.rank.10</code>, moderator <code>chatalyst.rank.20</code>, admin <code>chatalyst.rank.30</code>), or let Mamori read the <code>weight</code> of your LuckPerms groups. The highest wins. &quot;Staff&quot; means anyone with <code>mamori.command.staff</code>. Console and OP stay above everyone.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Hierarchy:
+    Enabled: true
+    Use_LuckPerms_Weight: true
+    Same_Rank_Can_Punish: false</code></pre></div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>Offline staff members are looked up through LuckPerms. Without LuckPerms the hierarchy only protects them while they are online.</p>
+</div>
+<h2 id="x-ray"><a class="anchor" href="#x-ray" aria-hidden="true">#</a>X-ray</h2>
+<p>Two tools to catch players who use an x-ray mod or texture pack.</p>
+<p><strong>Vision</strong> (<code>/xray</code>, the spyglass in the staff kit, or the button in <code>/staff</code>): glowing outlines, seen through stone, on the ores you pick around you. Diamonds, ancient debris, emeralds, any other ore, spawners and chests. Only you see them, and nothing changes in the world. The menu picks the ores and the radius (8 to 48 blocks). It comes with the staff suite; permission <code>mamori.command.xray</code>.</p>
+<p><strong>Detector</strong> (off by default): it watches what players mine and ranks them, so you know whom to watch. Unlike the vision, it works even with the staff suite off.</p>
+<ul>
+<li>It counts <strong>veins</strong>, not blocks: a vein of 8 diamonds is one find.</li>
+<li>A <strong>blind</strong> vein is one whose first block touched no air, water or lava. The player&#39;s own tunnel does not count. Nobody can see such an ore without x-ray.</li>
+<li>It compares valuable veins against the stone mined, forgets old luck over time and ignores ores a player placed and broke again.</li>
+</ul>
+<p>Staff with <code>mamori.xray.alerts</code> get a message for every valuable vein, with a clickable <code>[TP]</code> to it, and a warning when someone&#39;s score gets high. The <code>[TP]</code> button, in the alerts and in <code>/xray check</code>, also needs <code>mamori.command.tp</code> (op by default), the same permission as <code>/tpto</code> and <code>/tphere</code>. <code>/xray suspects</code> lists suspects by score. The score is a review priority, never proof: always go and watch first.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Xray:
+  Vision:
+    Enabled: true
+    Default_Radius: 24
+    Max_Radius: 48
+    Max_Markers: 200
+  Detector:
+    Enabled: false
+    Valuable_Ores: [diamond, debris, emerald]
+    Alert_Every_Vein: true
+    Alert_Score: 70</code></pre></div>
+<h2 id="reasons-without-typing"><a class="anchor" href="#reasons-without-typing" aria-hidden="true">#</a>Reasons without typing</h2>
+<p>The menus offer preset reasons, so staff click instead of type. &quot;Custom reason&quot; is always there too: the staff member types it in chat and it is captured privately. Edit the lists in <code>plugins/Mamori/staff.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Reason_Presets:
+    - &quot;Hacks / modified client&quot;
+    - &quot;X-Ray&quot;
+    - &quot;Toxicity / harassment&quot;
+    - &quot;Advertising&quot;
+    - &quot;Griefing&quot;
+    - &quot;Punishment evasion&quot;</code></pre></div>
+<p><code>Reason_Presets_es</code> holds the Spanish versions.</p>
+<h2 id="connections-alts-and-privacy"><a class="anchor" href="#connections-alts-and-privacy" aria-hidden="true">#</a>Connections, alts and privacy</h2>
+<p><code>/check</code> and <code>/dupeip</code> show accounts that joined from the same connection. Remember that siblings or a shared café also share a connection: it is a clue, not proof.</p>
+<p><strong>What is stored.</strong> To link accounts, Mamori saves a hash of each IP address <strong>and the IP address itself</strong>. Both stay on your server (or your own database). Nothing is sent anywhere else. This record is kept even while the staff suite is off, so mention it in your privacy policy.</p>
+<p><strong>Who sees it.</strong> The alt hint in <code>/check</code> needs <code>mamori.staff.alts</code>. Real IP addresses are only shown to staff with <code>mamori.staff.ip</code>; everyone else sees a short code.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Staff_Moderation:
+  Track_Alts: true
+  Alts_Retention_Days: 365
+  Import_Old_Connections: true</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Track_Alts</code></td>
+<td><code>true</code></td>
+<td>Groups accounts that share a connection. <code>false</code> stops the grouping, but each player&#39;s last connection is still saved so <code>/banip</code> works by name.</td>
+</tr>
+<tr>
+<td><code>Alts_Retention_Days</code></td>
+<td><code>365</code></td>
+<td>Connection data not seen for this many days is deleted, once a day. <code>0</code> = keep it forever. The list of player names stays. With <code>Track_Alts</code> off, the saved last connection (address included) is not deleted.</td>
+</tr>
+<tr>
+<td><code>Import_Old_Connections</code></td>
+<td><code>true</code></td>
+<td>On the first start, reads old connections from the server&#39;s <code>logs</code> folder and from EssentialsX, so players from before Mamori show up too. <code>false</code> = start empty.</td>
+</tr>
+</tbody></table></div>
+<p>Set <code>Import_Old_Connections: false</code> <strong>before</strong> the first start if you do not want old logs read. Staff with <code>mamori.staff.ip</code> can run the import again with <code>/dupeip import</code>.</p>
+<h2 id="lockdown"><a class="anchor" href="#lockdown" aria-hidden="true">#</a>Lockdown</h2>
+<p><code>/lockdown &lt;reason&gt;</code> stops everyone except staff from joining, on every server that shares the same storage. Use it during a bot attack or when a staff account is stolen. Players who are already online stay.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/lockdown Maintenance, back in 10 minutes
+/lockdown end</code></pre></div>
+<p>Players with <code>mamori.lockdown.bypass</code> can still join.</p>
+<h2 id="accountability"><a class="anchor" href="#accountability" aria-hidden="true">#</a>Accountability</h2>
+<p>Every punishment gets a number and goes into the player&#39;s history, shown by <code>/check</code>, <code>/history</code> and the history menu.</p>
+<ul>
+<li><code>/staffhistory &lt;staff&gt;</code> lists what one staff member did.</li>
+<li><code>/staffrollback &lt;staff&gt; &lt;time&gt;</code> is for a stolen account. It lifts the bans that person placed in that time and removes those bans and kicks from player histories. It shows a summary first and waits for your confirmation.</li>
+<li><code>/prunehistory &lt;player&gt; [time]</code> deletes old history, also after a confirmation. It does not lift active punishments.</li>
+</ul>
+<p>With <strong>Staff security</strong> on (<code>Staff_Security.Enabled</code> in <code>plugins/Mamori/staff.yml</code>), sensitive staff commands are also copied to the console and, with the <a href="../../hashi/en/discord-bot">Hashi</a> Discord bot, to the private staff channel. See <a href="mamori#records-and-detection">Mamori</a>.</p>
+<div class="callout callout-tip"><p class="callout-title">Tip</p><p>Mamori has more optional guards in <code>plugins/Mamori/detection.yml</code>: <code>Staff_Item_Audit</code> (items staff spawn), <code>Item_Watch</code> (valuable items in inventories) and <code>Anti_Exploit</code>. Each ships off with its own <code>Enabled</code> switch and works with or without the staff suite.</p>
+</div>
+</article>
+      <nav class="pager"><a class="pager-prev" href="punishments"><span>Previous</span><strong>Mutes, bans &amp; warnings</strong></a><a class="pager-next" href="reports"><span>Next</span><strong>Reports &amp; support</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"mamori","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="MAMORI — Protection">
+<title>MAMORI — Protection</title>
+<desc>A roof stroke shelters a deep returning hook. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(384 307) scale(2.2849) translate(-97 -90)">
+<path fill-rule="evenodd" d="M91 34 C98 23 99 14 95 7 C109 9 123 22 122 30 C121 37 109 39 97 41 Z"/>
+<path fill-rule="evenodd" d="M5 101 C19 88 30 60 54 49 C81 37 123 46 154 37 C169 33 178 27 187 20 C185 40 171 56 150 60 C122 66 99 59 77 62 C49 65 41 84 24 94 C16 99 10 100 5 101 Z"/>
+<path fill-rule="evenodd" d="M43 88 C66 88 90 79 109 69 C132 57 151 61 164 73 C145 73 137 83 132 99 L119 140 C113 159 98 170 79 170 C81 160 74 147 61 135 C70 138 78 141 86 142 C91 142 94 139 96 133 L110 91 C89 103 66 108 43 88 Z"/>
+</g>
+<g transform="translate(86.000 513.017) scale(1.24948)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 64V0H16L47 35 78 0H94V64H78V23L49 55H44L16 23V64Z"/>
+<path transform="translate(97 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(185 0)" fill-rule="evenodd" d="M0 64V0H16L47 35 78 0H94V64H78V23L49 55H44L16 23V64Z"/>
+<path transform="translate(285 0)" fill-rule="evenodd" d="M36 0H47C69 0 83 11 83 32C83 53 69 64 47 64H36C14 64 0 53 0 32C0 11 14 0 36 0Z M36 14C22 14 16 20 16 32C16 45 23 50 36 50H47C60 50 67 45 67 32C67 20 60 14 47 14Z"/>
+<path transform="translate(374 0)" fill-rule="evenodd" d="M0 0H49C67 0 76 7 76 21C76 32 70 38 59 41L79 64H59L40 42H26L32 29H48C56 29 60 27 60 21C60 16 56 14 48 14H16V64H0Z"/>
+<path transform="translate(460 0)" fill-rule="evenodd" d="M0 6 6 0H17V58L11 64H0Z"/>
+</g>
+</g>
+</svg>

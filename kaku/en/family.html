@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Manage the family · Kaku Docs</title>
+  <meta name="description" content="See which plugins of the family are running, read their commands in one place, diagnose them, reload them in the right order and know what happens when one does not start.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/family">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/family">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/family">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/family">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="Manage the family">
+  <meta property="og:description" content="See which plugins of the family are running, read their commands in one place, diagnose them, reload them in the right order and know what happens when one does not start.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/family.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/family" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Getting started</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link is-active" aria-current="page" href="family">Manage the family</a><a class="nav-link" href="upgrading">Updating</a><a class="nav-link" href="privacy">Privacy</a><a class="nav-link" href="faq">FAQ</a><a class="nav-link" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#what-the-family-is">What the family is</a></li><li class="toc-h2"><a href="#the-kaku-command">The /kaku command</a></li><li class="toc-h3"><a href="#permissions">Permissions</a></li><li class="toc-h3"><a href="#kaku-status">/kaku status</a></li><li class="toc-h3"><a href="#the-states">The states</a></li><li class="toc-h3"><a href="#kaku-doctor">/kaku doctor</a></li><li class="toc-h3"><a href="#kaku-help">/kaku help</a></li><li class="toc-h3"><a href="#reloading">Reloading</a></li><li class="toc-h2"><a href="#when-a-plugin-does-not-start">When a plugin does not start</a></li><li class="toc-h3"><a href="#your-tebex-purchases-are-not-lost">Your Tebex purchases are not lost</a></li><li class="toc-h2"><a href="#isolated-modules">Isolated modules</a></li><li class="toc-h2"><a href="#what-each-person-sees">What each person sees</a></li><li class="toc-h2"><a href="#after-installing">After installing</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Getting started</p><h1>Manage the family</h1><p class="lead">See which plugins of the family are running, read their commands in one place, diagnose them, reload them in the right order and know what happens when one does not start.</p></header>
+<article class="prose">
+<p>Chatalyst is one plugin of a family of nine: Kaku (the free core), Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari. You do not have to learn nine sets of commands to look after them. <strong>Kaku is the front desk</strong>: one command, <code>/kaku</code>, shows what is installed and whether it is healthy, lists the commands of every plugin, diagnoses them and reloads them for you.</p>
+<p>This page covers the family as a whole. Each plugin keeps its own page: <a href="../../mamori/en/mamori">Mamori</a>, <a href="../../ichiba/en/ichiba">Ichiba</a>, <a href="../../matsuri/en/matsuri">Matsuri</a>, <a href="../../kanban/en/kanban">Kanban</a>, <a href="../../mado/en/mado">Mado</a>, <a href="../../hashi/en/discord-bot">Hashi</a> and <a href="../../kazari/en/kazari">Kazari</a>.</p>
+<h2 id="what-the-family-is"><a class="anchor" href="#what-the-family-is" aria-hidden="true">#</a>What the family is</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plugin</th>
+<th>What it carries</th>
+<th>Folder</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>The free core: the shared <a href="storage">storage</a>, the rank catalog, the family&#39;s texts and this front desk.</td>
+<td><code>plugins/Kaku/</code></td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>The chat: formats, channels, the chat filter, private messages, mail and nicknames.</td>
+<td><code>plugins/Chatalyst/</code></td>
+</tr>
+<tr>
+<td><a href="../../mamori/en/mamori">Mamori</a></td>
+<td>Staff moderation: <a href="../../mamori/en/punishments">mutes, bans and warnings</a>, the <a href="../../mamori/en/staff-suite">staff suite</a> (<code>/staff</code>), <a href="../../mamori/en/reports">reports</a> and detection.</td>
+<td><code>plugins/Mamori/</code></td>
+</tr>
+<tr>
+<td><a href="../../ichiba/en/ichiba">Ichiba</a></td>
+<td>Auction house, trade, balance top, gift boxes, rentals, the item store and Tebex.</td>
+<td><code>plugins/Ichiba/</code></td>
+</tr>
+<tr>
+<td><a href="../../matsuri/en/matsuri">Matsuri</a></td>
+<td>The chat quiz, <a href="../../matsuri/en/giveaways">giveaways</a>, scheduled events and live minigames.</td>
+<td><code>plugins/Matsuri/</code></td>
+</tr>
+<tr>
+<td><a href="../../kanban/en/kanban">Kanban</a></td>
+<td>Everything the player sees: tab list, <a href="../../kanban/en/nametags">nametags</a>, <a href="../../kanban/en/tags">tags and titles</a>, scoreboard, MOTD, boss bar, action bar and <a href="../../kanban/en/signs">floating signs</a>.</td>
+<td><code>plugins/Kanban/</code></td>
+</tr>
+<tr>
+<td><a href="../../mado/en/mado">Mado</a></td>
+<td>The <a href="../../mado/en/web-panel">web panel</a>.</td>
+<td><code>plugins/Mado/</code></td>
+</tr>
+<tr>
+<td><a href="../../hashi/en/discord-bot">Hashi</a></td>
+<td>The <a href="../../hashi/en/discord-bot">Discord bot</a>: chat bridge, account linking and ranks in Discord.</td>
+<td><code>plugins/Hashi/</code></td>
+</tr>
+<tr>
+<td><a href="../../kazari/en/kazari">Kazari</a></td>
+<td>Free particle cosmetics: auras and trails.</td>
+<td><code>plugins/Kazari/</code></td>
+</tr>
+</tbody></table></div>
+<p>They are separate jars and each one asks only for Kaku. Install the ones you want. When the server finishes loading, Kaku writes one line in the console with the plugins that are running:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Family: Chatalyst 2.0.0, Ichiba 2.0.0, Mado 2.0.0. Run /kaku.</code></pre></div>
+<h2 id="the-kaku-command"><a class="anchor" href="#the-kaku-command" aria-hidden="true">#</a>The <code>/kaku</code> command</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/kaku</code> or <code>/kaku status</code></td>
+<td>Lists every plugin of the family with its version and state.</td>
+</tr>
+<tr>
+<td><code>/kaku doctor [plugin]</code></td>
+<td>Diagnoses Kaku and every plugin, or only the one you name.</td>
+</tr>
+<tr>
+<td><code>/kaku help [plugin] [page]</code></td>
+<td>The commands of the whole family in one list.</td>
+</tr>
+<tr>
+<td><code>/kaku reload [all | plugin]</code></td>
+<td>Reloads Kaku (with no word), one plugin or the whole family.</td>
+</tr>
+<tr>
+<td><code>/kaku storage [status | import]</code></td>
+<td>The <a href="storage">shared storage</a> and the YAML import.</td>
+</tr>
+</tbody></table></div>
+<p>The plugin names are <code>kaku</code>, <code>chatalyst</code>, <code>mamori</code>, <code>ichiba</code>, <code>matsuri</code>, <code>kanban</code>, <code>mado</code>, <code>hashi</code> and <code>kazari</code>, and tab completion offers the ones you have. If you type one that is not installed, Kaku answers <code>No piece called foo. Available: ...</code> with the real list. Everything also works from the console.</p>
+<h3 id="permissions"><a class="anchor" href="#permissions" aria-hidden="true">#</a>Permissions</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Default</th>
+<th>What it allows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>kaku.admin</code></td>
+<td>op</td>
+<td>All of <code>/kaku</code>. It includes <code>kaku.help</code>.</td>
+</tr>
+<tr>
+<td><code>kaku.help</code></td>
+<td>op</td>
+<td>Only <code>/kaku help</code>. Players do not get it by default; you can grant it, for example to your helpers.</td>
+</tr>
+</tbody></table></div>
+<p>Someone with only <code>kaku.help</code> who types <code>/kaku</code> sees the help. Any other subcommand answers <code>You don&#39;t have permission.</code></p>
+<h3 id="kaku-status"><a class="anchor" href="#kaku-status" aria-hidden="true">#</a><code>/kaku status</code></h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">✦ Kaku 2.0.0 · API 4 · 6 piece(s) of the family
+ - Chatalyst 2.0.0 · running
+ Features: 11 on · 27 off · /cht features lists them
+ - Matsuri 2.0.0 · running
+ Modules on: 1 · events
+ - chatgames off · chatgames.yml · Chat_Games.Enabled: true turns it on
+ - giveaway off · giveaway.yml · Giveaway.Enabled: true turns it on
+ - live-events off · live-events.yml · Live_Events.Enabled: true turns it on
+ - Ichiba 2.0.0 · running
+ Modules on: 1 · market
+ - rental off · rentals.yml · Rentals.Enabled: true turns it on
+ - gifts off · gifts.yml · Gifts.Enabled: true turns it on
+ - baltop off · config.yml · Balance_Top.Enabled: true turns it on
+ - store off · store.yml · Store.Enabled: true turns it on
+ - Mado 2.0.0 · running
+ Web panel: listening on 127.0.0.1:8799
+ - Kanban 2.0.0 · running
+ Kanban: tab list, fancy nametags, titles (12)
+ - Hashi 2.0.0 · running
+ Discord bot: off (Discord.Enabled: false)
+ Linked accounts: 0 · rank sync: off · link required: off
+ Chatalyst: installed · without it the bot has no chat channels, sanctions or reports
+ Storage: YAML · plugins/Chatalyst/data · server lobby</code></pre></div>
+<p>The exact lines depend on what you have installed. A plugin may add a short block under its own line: Chatalyst says how many features are on and off (<code>Features: 45 on · 8 off · /cht features lists them</code>), Mamori lists which of its parts are running, off or failed to start, Ichiba and Matsuri list the modules that are on and, for each one that is off, the file and setting that turn it on (out of the box almost everything is off), Kanban says what it is drawing, Hashi says whether the bot is connected, and Mado says whether the web panel is listening, off, or on but not listening.</p>
+<h3 id="the-states"><a class="anchor" href="#the-states" aria-hidden="true">#</a>The states</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>State</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>running</code></td>
+<td>The plugin started and reports no problem.</td>
+<td>Nothing.</td>
+</tr>
+<tr>
+<td><code>running with errors</code></td>
+<td>It started, but something inside it is broken. The line under it says what.</td>
+<td>Run <code>/kaku doctor &lt;plugin&gt;</code> and read the console.</td>
+</tr>
+<tr>
+<td><code>running, but it does not report to /kaku</code></td>
+<td>It is a plugin of the family, but a version that does not join the front desk. It works, but <code>/kaku</code> cannot say more.</td>
+<td>Update it to the same version as Kaku.</td>
+</tr>
+<tr>
+<td><code>did not start</code></td>
+<td>The plugin is installed but switched itself off.</td>
+<td>Read the console from the very beginning: it says why. See <a href="#when-a-plugin-does-not-start">when a plugin does not start</a>.</td>
+</tr>
+</tbody></table></div>
+<h3 id="kaku-doctor"><a class="anchor" href="#kaku-doctor" aria-hidden="true">#</a><code>/kaku doctor</code></h3>
+<p>The doctor asks every plugin to check itself and prints one section for each:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">✦ Family doctor
+» Kaku
+   ✓ Nothing to report.
+» Chatalyst
+   ! &lt;what it found&gt;
+» Ichiba
+   ✓ Nothing to report.</code></pre></div>
+<p><code>/kaku doctor ichiba</code> checks only that plugin. If a plugin cannot run some of its checks, you read <code>Some checks could not run: &lt;reason&gt;</code> instead of a false &quot;nothing to report&quot;. <code>/chatalyst doctor</code> is the same doctor. To test the Discord connection use <code>/hashi doctor</code>; <code>/chatalyst doctor discord</code> is just a shortcut for it and tells you so when Hashi is not installed.</p>
+<h3 id="kaku-help"><a class="anchor" href="#kaku-help" aria-hidden="true">#</a><code>/kaku help</code></h3>
+<p><code>/kaku help</code> lists the commands of every plugin, grouped by plugin, and only the ones <strong>you</strong> can use. A command that cannot work on this server is hidden too: <code>/baltop</code> without Vault, or the commands of a module that did not start. Clicking a command places it in your chat. When there are many, the list has pages:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/kaku help
+/kaku help 2
+/kaku help ichiba
+/kaku help ichiba 2</code></pre></div>
+<p><code>/chatalyst help</code> and <code>/cht help</code> show this same list. It is no longer a list of Chatalyst only.</p>
+<h3 id="reloading"><a class="anchor" href="#reloading" aria-hidden="true">#</a>Reloading</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it reloads</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/kaku reload</code></td>
+<td>Kaku only: its <code>config.yml</code> (the storage settings) and <code>ranks.yml</code>.</td>
+</tr>
+<tr>
+<td><code>/kaku reload &lt;plugin&gt;</code></td>
+<td>One plugin: <code>chatalyst</code>, <code>mamori</code>, <code>ichiba</code>, <code>matsuri</code>, <code>kanban</code>, <code>mado</code>, <code>hashi</code> or <code>kazari</code>.</td>
+</tr>
+<tr>
+<td><code>/kaku reload all</code></td>
+<td>The whole family, one plugin at a time.</td>
+</tr>
+<tr>
+<td><code>/chatalyst reload</code></td>
+<td>Chatalyst only. It ends by telling you that <code>/kaku reload all</code> reloads everything.</td>
+</tr>
+<tr>
+<td>The &quot;Reload configuration&quot; button of the <a href="../../mado/en/web-panel">web panel</a></td>
+<td>The whole family, like <code>/kaku reload all</code>.</td>
+</tr>
+</tbody></table></div>
+<p><code>/kaku reload all</code> goes plugin by plugin and <strong>Mado is always the last</strong>, because reloading it can restart the web server that carries the request. You get one line per plugin:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text"> ✓ Kaku · reloaded in 12 ms
+ ✓ Chatalyst · reloaded in 140 ms
+ ✓ Ichiba · reloaded in 31 ms
+ ✗ Matsuri · failed after 9 ms: &lt;reason&gt;
+ - Mado · is not running</code></pre></div>
+<ul>
+<li><code>reloaded</code> worked.</li>
+<li><code>failed after ... ms: &lt;reason&gt;</code> did not. The other plugins still reload.</li>
+<li><code>has nothing to reload from here</code> and <code>is not running</code> are not errors.</li>
+</ul>
+<p>Only one reload runs at a time. If you ask for another too soon, Kaku says <code>Another reload is still running; try again in a moment.</code></p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>If you changed <code>Panel.Port</code>, <code>Panel.Bind</code> or <code>Panel.Enabled</code> in Mado, the answer arrives first and the panel moves a second later: sign in again.</p>
+</div>
+<h2 id="when-a-plugin-does-not-start"><a class="anchor" href="#when-a-plugin-does-not-start" aria-hidden="true">#</a>When a plugin does not start</h2>
+<p>A plugin of the family can fail to start (a config file with a mistake, a missing library, a bug). The server keeps running and Kaku keeps working, so you can see what happened:</p>
+<ol>
+<li><strong>Console.</strong> The plugin writes the reason when it starts. Read the log from the very beginning, not from the end.</li>
+<li><strong><code>/kaku status</code></strong> shows <code>did not start</code> next to it.</li>
+<li><strong><code>/kaku doctor &lt;plugin&gt;</code></strong> lists what is wrong in its files.</li>
+<li>Fix the cause and restart the server.</li>
+</ol>
+<p>If Kaku itself cannot start, no plugin of the family starts. See <a href="storage#when-kaku-does-not-start">when Kaku does not start</a>.</p>
+<p>The commands of a plugin that did not start do not exist. If someone types one that Kaku knows about, they read <code>&lt;plugin&gt; did not start, so &lt;command&gt; was not handled. Read the console from the very beginning to see why.</code></p>
+<h3 id="your-tebex-purchases-are-not-lost"><a class="anchor" href="#your-tebex-purchases-are-not-lost" aria-hidden="true">#</a>Your Tebex purchases are not lost</h3>
+<p>Tebex delivers a purchase by running a command in the console, such as <code>ichiba tebex ...</code>. If Ichiba is installed but did not start, nobody would answer that command and a paid purchase would be lost. Kaku prevents it:</p>
+<ul>
+<li><p>When the server finishes loading, Kaku answers the words <code>ichiba</code> and <code>chatalyst</code>, <strong>only for the plugin that did not start</strong> and only if no other plugin has taken the word. The console says so for each word:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/ichiba is not answered because Ichiba did not start: Kaku answers it so a purchase sent to it is saved instead of lost.</code></pre></div>
+</li>
+<li><p>A purchase delivery that arrives in the console (<code>ichiba tebex ...</code>, <code>ichiba store give ...</code> or the same with <code>chatalyst</code>) is <strong>saved in the queue</strong> of the shared storage. The console shows it in red and the online staff get the same warning:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">The store is not running, so a purchase arrived with nowhere to go and was SAVED (not delivered): /ichiba tebex grant ... . It will be delivered when the store starts.</code></pre></div>
+</li>
+<li><p>When Ichiba starts, it delivers what is waiting, <strong>once</strong>. The same purchase arriving twice is stored once.</p>
+</li>
+<li><p>Queries such as <code>ichiba store status</code> and anything a player types are not saved. They only get the <code>did not start</code> answer.</p>
+</li>
+<li><p>If the purchase could not even be saved, the console says <code>The store is not running AND the purchase could NOT be saved ... It was NOT recorded: deliver it by hand.</code> Give that purchase to the player by hand.</p>
+</li>
+</ul>
+<p>What you do: fix the reason Ichiba did not start and restart. The saved purchases are delivered by themselves. Kaku gives the word back as soon as the plugin that owns it starts.</p>
+<h2 id="isolated-modules"><a class="anchor" href="#isolated-modules" aria-hidden="true">#</a>Isolated modules</h2>
+<p>Ichiba and Matsuri are made of modules (the market, the store, Tebex, the quiz, the events...). Each one starts on its own. If one fails when it starts, <strong>only that module is switched off</strong> and the others keep running. A broken market does not stop the store, Tebex or the <code>/chatalyst</code> safety net through which purchases arrive.</p>
+<p>When it happens:</p>
+<ul>
+<li>The console shows <code>Module &#39;&lt;name&gt;&#39; failed to start and was switched off (&lt;reason&gt;). The modules that started keep running.</code></li>
+<li><code>/kaku status</code> lists it under its plugin, as <code>! &lt;module&gt; did not start: &lt;reason&gt;</code>.</li>
+<li><code>/kaku doctor &lt;plugin&gt;</code> reports it too.</li>
+<li>The commands of that module disappear from <code>/kaku help</code>.</li>
+</ul>
+<p>Fix the reason (usually a file) and restart the server: a module that failed is tried again on the next start, not on a reload.</p>
+<h2 id="what-each-person-sees"><a class="anchor" href="#what-each-person-sees" aria-hidden="true">#</a>What each person sees</h2>
+<p>The tab completion of <code>/chatalyst</code> shows each person only what they can use: a player sees the player commands, a moderator the moderation ones and an admin everything. <code>/kaku help</code> follows the same rule.</p>
+<h2 id="after-installing"><a class="anchor" href="#after-installing" aria-hidden="true">#</a>After installing</h2>
+<p>Right after installing a plugin of the family, run <code>/kaku</code>. Every plugin you put in <code>plugins/</code> should say <code>running</code>. Then run <code>/kaku doctor</code> and read what it reports.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="install"><span>Previous</span><strong>Install in 5 minutes</strong></a><a class="pager-next" href="upgrading"><span>Next</span><strong>Updating</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

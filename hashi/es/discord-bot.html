@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="hashi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Bot de Discord · Docs de Hashi</title>
+  <meta name="description" content="Hashi, el bot de Discord bidireccional de la familia. Puente de chat, vinculación de cuentas, sincronía de rangos y baneos, roles de castigo y herramientas de staff desde Discord, sin DiscordSRV.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/hashi/es/discord-bot">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/hashi/en/discord-bot">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/hashi/es/discord-bot">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/hashi/en/discord-bot">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Hashi">
+  <meta property="og:title" content="Bot de Discord">
+  <meta property="og:description" content="Hashi, el bot de Discord bidireccional de la familia. Puente de chat, vinculación de cuentas, sincronía de rangos y baneos, roles de castigo y herramientas de staff desde Discord, sin DiscordSRV.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/hashi/es/discord-bot.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/hashi/HASHI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#68BE8D;--brand-deep:#286342;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../hashi/es/" aria-label="Docs de Hashi">
+        <img class="brand-lockup" src="../../theme/brands/hashi/HASHI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/discord-bot" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Hashi</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../hashi/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Hashi</p><a class="nav-link is-active" aria-current="page" href="discord-bot">Bot de Discord</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#comandos-y-permisos">Comandos y permisos</a></li><li class="toc-h2"><a href="#crear-el-bot">Crear el bot</a></li><li class="toc-h2"><a href="#puente-de-chat">Puente de chat</a></li><li class="toc-h3"><a href="#webhook">Webhook</a></li><li class="toc-h3"><a href="#quien-puede-hablar-hacia-el-juego">Quién puede hablar hacia el juego</a></li><li class="toc-h3"><a href="#menciones-y-emojis">Menciones y emojis</a></li><li class="toc-h3"><a href="#tarjetas-del-mercado">Tarjetas del mercado</a></li><li class="toc-h2"><a href="#vinculacion-de-cuentas">Vinculación de cuentas</a></li><li class="toc-h3"><a href="#premio-por-vincular">Premio por vincular</a></li><li class="toc-h3"><a href="#premio-por-impulsar-el-servidor">Premio por impulsar el servidor</a></li><li class="toc-h3"><a href="#vinculacion-obligatoria">Vinculación obligatoria</a></li><li class="toc-h2"><a href="#sincronia-de-rangos">Sincronía de rangos</a></li><li class="toc-h2"><a href="#sincronia-de-baneos">Sincronía de baneos</a></li><li class="toc-h2"><a href="#roles-de-castigo">Roles de castigo</a></li><li class="toc-h2"><a href="#canal-de-staff">Canal de staff</a></li><li class="toc-h2"><a href="#limites">Límites</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Hashi</p><h1>Bot de Discord</h1><p class="lead">Hashi, el bot de Discord bidireccional de la familia. Puente de chat, vinculación de cuentas, sincronía de rangos y baneos, roles de castigo y herramientas de staff desde Discord, sin DiscordSRV.</p></header>
+<article class="prose">
+<p><strong>Hashi</strong> es el plugin de Discord de la familia. Lleva su propio bot: se conecta cuando arranca tu servidor y se desconecta cuando se apaga, así que no hay DiscordSRV, ni procesos externos, ni webhooks que tengas que montar (uno <a href="#webhook">opcional</a> enseña el nombre y la cabeza de cada jugador). Un solo bot lo hace todo: refleja el chat en los dos sentidos, vincula cuentas de Minecraft con Discord, mantiene sincronizados los rangos y los baneos, y le da a tu staff un canal privado para atender reportes y moderar desde Discord.</p>
+<p>Hashi solo necesita <a href="../../kaku/es/family">Kaku</a>, el núcleo gratuito. <strong>No</strong> necesita Chatalyst ni <a href="../../mamori/es/mamori">Mamori</a>: con Chatalyst instalado el bot lleva además tus canales de chat; con Mamori, el plugin de moderación de staff, muestra sanciones y reportes; con <a href="../../ichiba/es/ichiba">Ichiba</a> puede pagar premios y publicar tarjetas del mercado; sin ellos, esas partes simplemente no hacen nada.</p>
+<p>Todo viene apagado. Enciendes solo las partes que quieras, en la sección <code>Discord</code> de <code>plugins/Hashi/config.yml</code>. Después de editarlo, ejecuta <code>/hashi reload</code>.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p><strong>El bot vivía dentro de Chatalyst.</strong> La primera vez que arranca, Hashi copia la sección <code>Discord</code> de <code>plugins/Chatalyst/integrations.yml</code> (token incluido); tus cuentas vinculadas y los rangos siguen funcionando porque viven en el mismo almacenamiento, y los textos que habías editado pasan a <code>plugins/Hashi/lang/</code>. Chatalyst conserva su copia antigua sin tocar: <strong>borra la sección <code>Discord</code> de <code>integrations.yml</code> cuando hayas comprobado que todo funciona</strong>, porque hasta entonces el token está en dos archivos. A partir de ahí edita solo <code>plugins/Hashi/config.yml</code>. Si Chatalyst es una versión antigua que aún lleva su propio bot, Hashi deja el suyo apagado (dos bots con un mismo token se pisarían) y lo dice en la consola: actualiza Chatalyst.</p>
+</div>
+<h2 id="comandos-y-permisos"><a class="anchor" href="#comandos-y-permisos" aria-hidden="true">#</a>Comandos y permisos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Qué hace</th>
+<th>Permiso</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/discord &lt;link|unlink|status&gt;</code></td>
+<td>Vincula o desvincula tu propia cuenta de Discord</td>
+<td><code>hashi.command.discord</code> (todos)</td>
+</tr>
+<tr>
+<td><code>/hashi status</code></td>
+<td>Cómo va el bot</td>
+<td><code>hashi.admin</code> (op) o <code>kaku.admin</code></td>
+</tr>
+<tr>
+<td><code>/hashi doctor</code></td>
+<td>Le pregunta a Discord si el bot tiene los permisos, la posición de rol y los intents que necesita tu configuración</td>
+<td><code>hashi.admin</code> o <code>kaku.admin</code></td>
+</tr>
+<tr>
+<td><code>/hashi reload</code></td>
+<td>Recarga <code>config.yml</code>, los textos y la conexión con Discord</td>
+<td><code>hashi.admin</code> o <code>kaku.admin</code></td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permiso</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>hashi.admin</code></td>
+<td>op</td>
+<td>Usar <code>/hashi</code></td>
+</tr>
+<tr>
+<td><code>hashi.command.discord</code></td>
+<td>todos</td>
+<td>Usar <code>/discord</code></td>
+</tr>
+<tr>
+<td><code>hashi.discord.exempt</code></td>
+<td>op</td>
+<td>Nunca queda retenido por la <a href="#vinculacion-obligatoria">vinculación obligatoria</a></td>
+</tr>
+<tr>
+<td><code>hashi.discord.mention</code></td>
+<td>nadie</td>
+<td>Avisar a un miembro de Discord escribiendo <code>@nombre</code> en el juego</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Antes se llamaban <code>chatalyst.command.discord</code>, <code>chatalyst.discord.exempt</code> y <code>chatalyst.discord.mention</code>. <strong>Los nombres antiguos siguen funcionando</strong>: si concediste alguno en LuckPerms, no tienes que cambiar nada. Usa los nombres nuevos para lo que concedas a partir de ahora.</p>
+</div>
+<p><code>/chatalyst doctor discord</code> sigue funcionando: es un atajo de <code>/hashi doctor</code>. Los comandos <code>/chatalyst discordlink</code>, <code>discordcode</code> y <code>discordunlink</code>, que un bot externo o la web de tu tienda pueden llamar por consola, también siguen funcionando y responden igual; necesitan Hashi instalado para hacer algo.</p>
+<p>Sin Hashi, <code>/discord</code> no existe.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Este bot es tuyo: lo creas tú y sirve a tu comunidad. Kagi es otro bot distinto. Lleva los tickets de soporte y las licencias que da el autor en el <a href="https://discord.gg/uWTNeBmMT3" rel="noopener">Discord de Kazuo Community</a>, no forma parte del plugin y nunca se conecta a tu servidor.</p>
+</div>
+<h2 id="crear-el-bot"><a class="anchor" href="#crear-el-bot" aria-hidden="true">#</a>Crear el bot</h2>
+<ol>
+<li>Abre el <a href="https://discord.com/developers/applications" rel="noopener">Discord Developer Portal</a>, pulsa <strong>New Application</strong>, ponle un nombre y créala.</li>
+<li>Entra en <strong>Bot</strong> y pulsa <strong>Reset Token</strong>. Copia el token: funciona como una contraseña. No lo compartas nunca.</li>
+<li>En <strong>Privileged Gateway Intents</strong>, activa <strong>MESSAGE CONTENT INTENT</strong>. Activa también <strong>SERVER MEMBERS INTENT</strong> si vas a sincronizar rangos de Discord hacia Minecraft, usar <code>Mentions</code> o usar el premio por boostear.</li>
+<li>Entra en <strong>Installation</strong>, deja <strong>Guild Install</strong> y añade el scope <code>bot</code>. Dale <strong>View Channels</strong>, <strong>Send Messages</strong> y <strong>Read Message History</strong>. Añade <strong>Manage Roles</strong> para la sincronía de rangos o el rol de vinculado, y <strong>Ban Members</strong> para la sincronía de baneos.</li>
+<li>Usa el enlace de instalación para meter el bot en tu servidor de Discord.</li>
+<li>En Discord, abre <strong>Ajustes de usuario &gt; Avanzado</strong> y activa el <strong>Modo desarrollador</strong>. Haz clic derecho en tu servidor y en tu canal de chat para copiar sus IDs.</li>
+<li>Rellena <code>plugins/Hashi/config.yml</code>:</li>
+</ol>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Enabled: true
+  Bot_Token: &quot;TU_TOKEN_PRIVADO&quot;
+  Guild_Id: &quot;123456789012345678&quot;
+  Channel_Id: &quot;234567890123456789&quot;</code></pre></div>
+<ol start="8">
+<li>Reinicia el servidor o ejecuta <code>/hashi reload</code>. La consola confirma qué cuenta de bot se ha conectado.</li>
+</ol>
+<p>Ejecuta <code>/hashi doctor</code> cuando quieras: le pregunta directamente a Discord si el bot tiene los permisos, la posición de rol y los intents que necesita tu configuración.</p>
+<p><code>/kaku doctor hashi</code> revisa el archivo en sí, sin hablar con Discord: IDs que faltan o no valen, y ajustes que juntos no hacen nada, como <code>Staff.Commands_From_Discord</code> sin <code>Handle_From_Discord</code>, o sacar de Discord a los baneados permanentes sin la <a href="#sincronia-de-baneos">sincronía de baneos</a>.</p>
+<div class="callout callout-danger"><p class="callout-title">Peligro</p><p>Si tu token se filtra alguna vez, reinícialo en el Developer Portal de inmediato. Quien tenga el token controla el bot.</p>
+</div>
+<div class="callout callout-tip"><p class="callout-title">Consejo</p><p>Para la sincronía de rangos, el rol de vinculado, la sincronía de baneos y los roles de castigo, sube el rol del bot <strong>por encima</strong> de todos los roles que tenga que dar, quitar o banear, en <strong>Ajustes del servidor &gt; Roles</strong>. Discord no deja que un bot gestione roles iguales o superiores al suyo.</p>
+</div>
+<h2 id="puente-de-chat"><a class="anchor" href="#puente-de-chat" aria-hidden="true">#</a>Puente de chat</h2>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Activity: &quot;with {online}/{max} players&quot;
+  Activity_Refresh_Seconds: 60
+  Minecraft_To_Discord: true
+  Discord_To_Minecraft: true
+  Channel_Ids: {}
+  To_Discord_Format: &quot;**{player}**: {message}&quot;
+  Channel_Formats: {}
+  To_Minecraft_Format: &quot;&lt;blue&gt;[Discord] &lt;white&gt;{discord_user}&lt;gray&gt;: &lt;reset&gt;{message}&quot;
+  Max_Inbound_Length: 256
+  Announce_Join_Quit: false
+  Join_Message: &quot;{player} joined&quot;
+  Quit_Message: &quot;{player} left&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Activity</code></td>
+<td><code>with {online}/{max} players</code></td>
+<td>El estado &quot;Jugando a…&quot; del bot. <code>{online}</code> nunca cuenta al staff en vanish</td>
+</tr>
+<tr>
+<td><code>Activity_Refresh_Seconds</code></td>
+<td><code>60</code></td>
+<td>Cada cuánto se actualiza el estado</td>
+</tr>
+<tr>
+<td><code>Minecraft_To_Discord</code></td>
+<td><code>true</code></td>
+<td>Envía el chat del juego a Discord</td>
+</tr>
+<tr>
+<td><code>Discord_To_Minecraft</code></td>
+<td><code>true</code></td>
+<td>Envía los mensajes de Discord al juego</td>
+</tr>
+<tr>
+<td><code>Channel_Ids</code></td>
+<td><code>{}</code></td>
+<td>Asigna un canal del juego a su propio canal de Discord, por ejemplo <code>trade: &quot;123...&quot;</code></td>
+</tr>
+<tr>
+<td><code>To_Discord_Format</code></td>
+<td><code>**{player}**: {message}</code></td>
+<td>Cómo se ve un mensaje del juego en Discord</td>
+</tr>
+<tr>
+<td><code>Channel_Formats</code></td>
+<td><code>{}</code></td>
+<td>Un aspecto distinto por canal del juego, para que comercio y subastas se distingan aunque compartan sala en Discord. Placeholders: <code>{player}</code>, <code>{message}</code>, <code>{channel}</code></td>
+</tr>
+<tr>
+<td><code>To_Minecraft_Format</code></td>
+<td>ver arriba</td>
+<td>Cómo se ve un mensaje de Discord en el juego</td>
+</tr>
+<tr>
+<td><code>Max_Inbound_Length</code></td>
+<td><code>256</code></td>
+<td>Longitud máxima de un mensaje de Discord que entra al juego</td>
+</tr>
+<tr>
+<td><code>Announce_Join_Quit</code></td>
+<td><code>false</code></td>
+<td>Publica las entradas y salidas en Discord</td>
+</tr>
+<tr>
+<td><code>Join_Message</code> / <code>Quit_Message</code></td>
+<td><code>{player} joined</code> / <code>{player} left</code></td>
+<td>El texto que se publica en cada caso, con <code>Announce_Join_Quit</code> activado</td>
+</tr>
+</tbody></table></div>
+<p>El canal principal refleja el chat global. Los canales privados y locales nunca salen del juego salvo que los asignes en <code>Channel_Ids</code>. Los mensajes de Discord pasan por el filtro de groserías antes de que nadie los vea en el juego, el bot ignora a otros bots y webhooks, y nada escrito en el juego puede mencionar a <code>@everyone</code> ni a un rol en Discord.</p>
+<h3 id="webhook"><a class="anchor" href="#webhook" aria-hidden="true">#</a>Webhook</h3>
+<p>De fábrica el bot escribe cada línea del juego él mismo (<code>**Nombre**: mensaje</code>). Con un webhook, las líneas que van a <code>Channel_Id</code> salen como si las escribiera cada jugador, con su nombre y su cabeza.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Webhook:
+    Url: &quot;&quot;
+    Name_Format: &quot;{player}&quot;
+    Avatar_Url: &quot;https://mc-heads.net/avatar/{player}/128&quot;
+    Format: &quot;{message}&quot;
+    Rank_Tags: {}</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Url</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Un webhook <strong>del canal <code>Channel_Id</code></strong> (ajustes del canal &gt; <strong>Integraciones</strong> &gt; <strong>Webhooks</strong>). Vacío = sin webhook. No lo compartas: quien lo tenga puede escribir ahí</td>
+</tr>
+<tr>
+<td><code>Name_Format</code></td>
+<td><code>{player}</code></td>
+<td>Nombre que sale en cada línea. Discord rechaza <code>discord</code> y <code>clyde</code> en el nombre de un webhook, así que se quitan</td>
+</tr>
+<tr>
+<td><code>Avatar_Url</code></td>
+<td><code>https://mc-heads.net/avatar/{player}/128</code></td>
+<td>Imagen de cada línea. Vacío = la imagen propia del webhook</td>
+</tr>
+<tr>
+<td><code>Format</code></td>
+<td><code>{message}</code></td>
+<td>Texto del mensaje. Marcadores: <code>{message}</code>, <code>{player}</code>, <code>{rank_tag}</code>. Vacío = <code>{message}</code></td>
+</tr>
+<tr>
+<td><code>Rank_Tags</code></td>
+<td><code>{}</code></td>
+<td>En qué se convierte <code>{rank_tag}</code> según el grupo principal de LuckPerms, por ejemplo <code>vip: &quot;:star:&quot;</code>. Se usa tal cual, así que valen los emojis propios. Un grupo sin entrada no pone nada</td>
+</tr>
+</tbody></table></div>
+<p>Solo usa el webhook el chat que va a <code>Channel_Id</code>: los canales asignados a otro canal de Discord, las entradas y salidas y todo lo demás siguen saliendo del bot. <code>To_Discord_Format</code> y <code>Channel_Formats</code> no se aplican a las líneas del webhook. Si el webhook falla (borrado o URL mal copiada), la línea la manda el bot con <code>To_Discord_Format</code> y la consola avisa, así que el chat no se pierde.</p>
+<h3 id="quien-puede-hablar-hacia-el-juego"><a class="anchor" href="#quien-puede-hablar-hacia-el-juego" aria-hidden="true">#</a>Quién puede hablar hacia el juego</h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Inbound:
+    Linked_Only: false
+    Use_Minecraft_Name: true
+    Unlinked_Reply: &quot;Link your account to talk to the server: run **/discord link** in game, then `{link_command} &lt;code&gt;` here.&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Linked_Only</code></td>
+<td><code>false</code></td>
+<td><code>true</code> = solo llegan al juego las cuentas vinculadas. Las demás reciben una reacción y una pista corta</td>
+</tr>
+<tr>
+<td><code>Use_Minecraft_Name</code></td>
+<td><code>true</code></td>
+<td>Una cuenta vinculada sale con su nombre de Minecraft en vez del de Discord</td>
+</tr>
+<tr>
+<td><code>Unlinked_Reply</code></td>
+<td>ver arriba</td>
+<td>La pista. Vacío = solo la reacción</td>
+</tr>
+</tbody></table></div>
+<h3 id="menciones-y-emojis"><a class="anchor" href="#menciones-y-emojis" aria-hidden="true">#</a>Menciones y emojis</h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Mentions:
+    Enabled: false
+    Max_Per_Message: 3
+  Emoji_Replacements: {}</code></pre></div>
+<p>Con <code>Mentions.Enabled: true</code>, un jugador con <code>hashi.discord.mention</code> puede avisar a un miembro de Discord escribiendo <code>@nombre</code> en el juego. El nombre tiene que coincidir exactamente y <strong>SERVER MEMBERS INTENT</strong> tiene que estar activado. <code>Emoji_Replacements</code> cambia símbolos del juego por emojis de Discord a la salida, por ejemplo <code>&quot;:fire:&quot;: &quot;\U0001F525&quot;</code>.</p>
+<h3 id="tarjetas-del-mercado"><a class="anchor" href="#tarjetas-del-mercado" aria-hidden="true">#</a>Tarjetas del mercado</h3>
+<p>Cuando se cierra una venta o una subasta en el <a href="../../ichiba/es/market">mercado</a>, el bot puede publicar una tarjeta con el vendedor, el comprador, el objeto y el precio.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Market:
+    Enabled: false
+    Channel_Id: &quot;&quot;
+    Sales: true
+    Auctions: true
+    Returns: false</code></pre></div>
+<p>Con <code>Channel_Id</code> vacío se usa el canal principal. <code>Returns</code> (publicaciones caducadas, retiradas o sin vender) viene apagado porque es lo más ruidoso.</p>
+<h2 id="vinculacion-de-cuentas"><a class="anchor" href="#vinculacion-de-cuentas" aria-hidden="true">#</a>Vinculación de cuentas</h2>
+<p>Los jugadores vinculan su cuenta de Minecraft con Discord en dos pasos:</p>
+<ol>
+<li>En el juego: <code>/discord link</code>. Reciben un código corto.</li>
+<li>En Discord: envían <code>!link CÓDIGO</code> al bot, por mensaje privado o en el canal configurado.</li>
+</ol>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Linking:
+    Enabled: true
+    Command: &quot;!link&quot;
+    Channel_Id: &quot;&quot;
+    Linked_Role_Id: &quot;&quot;
+    Nickname_Format: &quot;&quot;
+    Code_Expires_Seconds: 600</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>true</code></td>
+<td>Permite vincular</td>
+</tr>
+<tr>
+<td><code>Command</code></td>
+<td><code>!link</code></td>
+<td>El comando de Discord que completa la vinculación</td>
+</tr>
+<tr>
+<td><code>Channel_Id</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Canal donde se acepta el comando. Vacío = cualquier canal. Los mensajes privados al bot siempre funcionan</td>
+</tr>
+<tr>
+<td><code>Linked_Role_Id</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Rol que se da al vincular y se quita al desvincular. Vacío = ninguno</td>
+</tr>
+<tr>
+<td><code>Nickname_Format</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Apodo de Discord que se pone cuando el jugador vincula mandando <code>!link</code> al bot, por ejemplo <code>&quot;{discord} [{account}]&quot;</code>. <code>{discord}</code> es su nombre en Discord (recortado para caber en los 32 caracteres de Discord) y <code>{account}</code> el de Minecraft. Vacío = no se tocan los apodos. El bot necesita <strong>Manage Nicknames</strong> y un rol por encima del miembro; al desvincular no se restaura el apodo anterior</td>
+</tr>
+<tr>
+<td><code>Code_Expires_Seconds</code></td>
+<td><code>600</code></td>
+<td>Cuánto dura un código</td>
+</tr>
+</tbody></table></div>
+<p>La vinculación se guarda por el UUID de la cuenta, así que un cambio de nombre o un <code>/nick</code> nunca la rompen. <code>/discord unlink</code> la elimina y <code>/discord status</code> la muestra (también valen <code>/discord vincular</code>, <code>desvincular</code> y <code>estado</code>). Un <code>/discord</code> a secas enseña la invitación de tu servidor si el texto <code>discord.invite</code> de <code>plugins/Hashi/lang/</code> tiene una, y tu estado de vinculación si no. <code>Discord.Linked_Accounts</code> de <code>config.yml</code> es un mapa vacío para vinculaciones que añades a mano, como <code>&lt;UUID de Minecraft&gt;: &quot;&lt;ID de usuario de Discord&gt;&quot;</code>. Solo se usa para los mensajes privados de reportes y las reglas de Discord por jugador; la mayoría de servidores nunca lo necesita. Los códigos son de un solo uso y funcionan entre servidores que comparten base de datos. El staff vinculado puede usar además el bot para entrar en el <a href="../../mado/es/web-panel">panel web</a>.</p>
+<h3 id="premio-por-vincular"><a class="anchor" href="#premio-por-vincular" aria-hidden="true">#</a>Premio por vincular</h3>
+<p>Da un premio, una sola vez, a quien vincule su cuenta. <code>Product</code> es el identificador de un producto de tu <a href="../../ichiba/es/store">tienda</a>, que ahora es parte de <a href="../../ichiba/es/ichiba">Ichiba</a>. Cada cuenta de Minecraft y cada cuenta de Discord lo cobra una única vez.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Este premio (igual que el <a href="#premio-por-impulsar-el-servidor">de impulsar el servidor de Discord</a>, <code>Discord.Boost.Product</code>) necesita la <strong>tienda de Ichiba</strong> en marcha: el producto se entrega por ella. Sin Ichiba, o con <code>Store.Enabled: false</code>, no hay tienda y el premio espera: la consola dice <code>... could not be queued (STORE_OFF ...)</code> y se vuelve a ofrecer más tarde. No se pierde nada y nadie cobra dos veces.</p>
+</div>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Linking:
+    Reward:
+      Enabled: false
+      Product: &quot;&quot;
+      Message: &quot;&quot;
+      Requirements:
+        Min_Discord_Age_Days: 0
+        Min_Playtime_Minutes: 0
+        One_Per_Ip: false
+        Messages:
+          Too_New: &quot;&quot;
+          Playtime: &quot;&quot;
+          Same_Ip: &quot;&quot;</code></pre></div>
+<p><code>Message</code> se ve en el juego (MiniMessage) cuando el premio queda apuntado. <code>Requirements</code> evita que las cuentas alternativas lo cobren una y otra vez. Nunca impiden vincular, solo el premio:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Min_Discord_Age_Days</code></td>
+<td><code>0</code></td>
+<td>Antigüedad mínima de la cuenta de Discord, en días. <code>0</code> = cualquiera</td>
+</tr>
+<tr>
+<td><code>Min_Playtime_Minutes</code></td>
+<td><code>0</code></td>
+<td>Tiempo mínimo jugado en este servidor, en minutos. <code>0</code> = ninguno</td>
+</tr>
+<tr>
+<td><code>One_Per_Ip</code></td>
+<td><code>false</code></td>
+<td>Un premio por dirección IP (solo se guarda su hash). Otra cuenta desde la misma IP se queda sin él para siempre</td>
+</tr>
+<tr>
+<td><code>Messages.Too_New</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Se dice en el juego cuando la cuenta de Discord es demasiado nueva. <code>{days}</code> = días que faltan</td>
+</tr>
+<tr>
+<td><code>Messages.Playtime</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Se dice cuando falta tiempo de juego. <code>{minutes}</code> = minutos que faltan</td>
+</tr>
+<tr>
+<td><code>Messages.Same_Ip</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Se dice cuando esa IP ya cobró el premio</td>
+</tr>
+</tbody></table></div>
+<p>Un mensaje vacío no dice nada. El premio retenido por antigüedad o por tiempo de juego queda pendiente y se vuelve a comprobar cada 5 minutos mientras el jugador esté conectado; la explicación se manda justo al vincular.</p>
+<h3 id="premio-por-impulsar-el-servidor"><a class="anchor" href="#premio-por-impulsar-el-servidor" aria-hidden="true">#</a>Premio por impulsar el servidor</h3>
+<p>Agradece a quien impulsa (boost) tu servidor de Discord. Mientras alguien lo impulsa puede recibir un grupo de LuckPerms y un rol de Discord, y cada boost paga un producto de la tienda una vez. Viene apagado: el <code>config.yml</code> de fábrica ya trae el bloque <code>Discord.Boost</code>, con <code>Enabled: false</code>. Rellénalo y enciéndelo.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Boost:
+    Enabled: true
+    Required_Boosts: 1
+    Check_Minutes: 10
+    Group: &quot;booster&quot;
+    Role_Id: &quot;&quot;
+    Product: &quot;booster-pack&quot;
+    Message: &quot;&lt;gradient:#f47fff:#ff73a8&gt;¡Gracias por impulsar nuestro Discord!&lt;/gradient&gt;&quot;
+    Dm: &quot;¡Gracias por el boost, {name}! Tu premio te espera en el juego.&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Activa el premio. El bot pide entonces también la lista de miembros a Discord</td>
+</tr>
+<tr>
+<td><code>Required_Boosts</code></td>
+<td><code>1</code></td>
+<td>Cuántos boosts necesita un miembro para cobrar (nunca menos de 1)</td>
+</tr>
+<tr>
+<td><code>Check_Minutes</code></td>
+<td><code>10</code></td>
+<td>Cada cuánto revisa el bot a todos los miembros, para cubrir boosts que no vio y vinculaciones nuevas (nunca menos de 1; la primera revisión es 15 segundos después de conectar)</td>
+</tr>
+<tr>
+<td><code>Group</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Grupo de LuckPerms que se da mientras impulsa y se quita al dejar de hacerlo. Vacío = ninguno. Usa un grupo sin beneficios propios, como un título. Debe existir en LuckPerms (si no, la consola avisa una vez). Un premio solo de grupo, sin <code>Product</code>, es válido</td>
+</tr>
+<tr>
+<td><code>Role_Id</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Rol de Discord que se da mientras impulsa y se quita al dejar de hacerlo. <strong>No</strong> necesita cuenta vinculada. Vacío o inválido = ninguno</td>
+</tr>
+<tr>
+<td><code>Product</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Id de un producto de la <a href="../../ichiba/es/store">tienda de Ichiba</a>, entregado <strong>una vez por boost</strong>. Vacío = sin producto (no se entrega nada ni se avisa: un grupo o un rol solos son un premio válido)</td>
+</tr>
+<tr>
+<td><code>Message</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Texto MiniMessage que ve en el juego el jugador cuando se le paga el producto, si está conectado. Vacío = ninguno. No tiene marcadores</td>
+</tr>
+<tr>
+<td><code>Dm</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Mensaje privado en Discord al pagar el producto. Valen <code>{mention}</code> y <code>{name}</code>. Vacío = ninguno; si el miembro tiene los privados cerrados se omite sin ruido</td>
+</tr>
+</tbody></table></div>
+<p>Cómo se comporta:</p>
+<ul>
+<li><strong>Una vez por boost.</strong> El pago va atado al momento en que empezó el boost, así que un reinicio nunca paga el mismo boost dos veces. Quien deja de impulsar y vuelve más tarde cobra un premio nuevo.</li>
+<li><strong>Cuentas sin vincular.</strong> El bot no sabe quiénes son en el juego, así que el grupo y el producto esperan: se dan en cuanto el jugador vincule. El rol de Discord (<code>Role_Id</code>) se da enseguida.</li>
+<li><strong>Cuando termina el boost</strong> se quitan el grupo y el rol (en el siguiente evento o revisión). El producto no se retira.</li>
+<li><strong>Si el jugador desvincula</strong> su cuenta mientras impulsa, el grupo se retira enseguida: el plugin ya no sabe quién es. Si vincula de nuevo mientras sigue impulsando, lo recupera (el producto no se paga dos veces).</li>
+<li><strong>Si cambias <code>Group</code></strong> mientras hay gente con el antiguo, se quita el antiguo (el plugin recuerda qué grupo dio a cada jugador) y reciben el nuevo.</li>
+<li><strong>Jugador desconectado</strong> al pagarse: el producto se entrega igualmente al entrar, pero no ve el <code>Message</code> del juego.</li>
+<li><strong>Cómo se cuentan los boosts.</strong> Discord no dice cuántos boosts tiene cada miembro, así que la revisión da por hecho que quien Discord lista como impulsor tiene al menos 1 boost, aunque el bot no viera el mensaje (los boosts hechos antes de activar esto, o con el bot apagado, cobran en la siguiente revisión). Para ir más allá, el bot cuenta los mensajes de «ha impulsado el servidor» que ve en el canal del sistema: un <code>Required_Boosts</code> mayor que 1 solo cuenta los boosts que el bot vio.</li>
+</ul>
+<blockquote>
+<p>[!IMPORTANT]
+El bot necesita el <strong>SERVER MEMBERS INTENT</strong> (además del MESSAGE CONTENT INTENT que ya usa) activado en el Discord Developer Portal, y estar conectado. En Discord, el rol del bot debe estar por encima de <code>Role_Id</code> para poder darlo.</p>
+</blockquote>
+<p>Sin Ichiba, o con <code>Store.Enabled: false</code>, el producto no se puede entregar. La consola dice (en inglés): <code>Boost: Ichiba&#39;s store is off or not installed (Store.Enabled in plugins/Ichiba/config.yml); boost rewards are not paid and will be offered again (this is logged once).</code> El grupo y el rol se dan igualmente, y el producto se vuelve a ofrecer en la siguiente revisión cuando la tienda esté de vuelta, así que no se pierde nada. Un <code>Product</code> que no existe da <code>Boost: Discord.Boost.Product &#39;&lt;id&gt;&#39; is not a product of Ichiba&#39;s store (plugins/Ichiba/store.yml).</code> Corrige el ajuste y ejecuta <code>/hashi reload</code>.</p>
+<h3 id="vinculacion-obligatoria"><a class="anchor" href="#vinculacion-obligatoria" aria-hidden="true">#</a>Vinculación obligatoria</h3>
+<p><code>Linking.Required</code> convierte la vinculación en condición para jugar. Un jugador sin vincular queda retenido al entrar: recibe su código automáticamente y no puede chatear ni usar comandos hasta que vincule.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">    Required:
+      Enabled: false
+      Only_Buyers: true
+      Bypass_Permission: &quot;hashi.discord.exempt&quot;
+      After_Auth_Login: true
+      Auth_Fallback_Seconds: 20
+      Auth_Login_Event: &quot;&quot;
+      Announce_Delay_Ticks: 20
+      Reminder_Seconds: 45
+      Kick_After_Seconds: 0
+      Auto_Code: true
+      Sound: &quot;minecraft:entity.experience_orb.pickup&quot;
+      Restrict:
+        Chat: true
+        Commands: true
+        Movement: false
+        Interaction: true
+        Damage: false
+      Allowed_Commands:
+        - &quot;/discord&quot;
+        - &quot;/login&quot;
+        - &quot;/register&quot;
+        - &quot;/l&quot;
+        - &quot;/reg&quot;
+        - &quot;/premium&quot;
+        - &quot;/help&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Only_Buyers</code></td>
+<td><code>true</code></td>
+<td>Solo retiene a quien compró un rango cuyo rol de Discord no se le puede entregar hasta que vincule. También necesita <code>Rank_Sync.Enabled: true</code>; si no, no se retiene a nadie. <code>false</code> retiene a todos</td>
+</tr>
+<tr>
+<td><code>Bypass_Permission</code></td>
+<td><code>hashi.discord.exempt</code></td>
+<td>Quien tenga este permiso nunca queda retenido (op por defecto). El antiguo <code>chatalyst.discord.exempt</code> sigue valiendo</td>
+</tr>
+<tr>
+<td><code>After_Auth_Login</code></td>
+<td><code>true</code></td>
+<td>Con AuthMe, nLogin o parecidos, espera a que el jugador inicie sesión</td>
+</tr>
+<tr>
+<td><code>Auth_Fallback_Seconds</code></td>
+<td><code>20</code></td>
+<td>Si no se detecta el evento del plugin de login, muestra el aviso estos segundos después de entrar</td>
+</tr>
+<tr>
+<td><code>Auth_Login_Event</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Clase del evento de un plugin de login que no esté en la lista</td>
+</tr>
+<tr>
+<td><code>Announce_Delay_Ticks</code></td>
+<td><code>20</code></td>
+<td>Ticks que se espera tras entrar o iniciar sesión antes de enseñar el aviso, para que se asienten los mensajes de entrada (de 1 a 1200)</td>
+</tr>
+<tr>
+<td><code>Sound</code></td>
+<td><code>minecraft:entity.experience_orb.pickup</code></td>
+<td>Sonido que suena con el aviso</td>
+</tr>
+<tr>
+<td><code>Reminder_Seconds</code></td>
+<td><code>45</code></td>
+<td>Cada cuánto se repite el recordatorio</td>
+</tr>
+<tr>
+<td><code>Kick_After_Seconds</code></td>
+<td><code>0</code></td>
+<td>Desconecta a quien siga sin vincular tras este tiempo. <code>0</code> nunca expulsa</td>
+</tr>
+<tr>
+<td><code>Auto_Code</code></td>
+<td><code>true</code></td>
+<td>Genera el código automáticamente</td>
+</tr>
+<tr>
+<td><code>Restrict.*</code></td>
+<td>ver arriba</td>
+<td>Lo que no puede hacer un jugador retenido. <code>Damage</code> viene apagado. Con <code>true</code> se bloquea tanto el daño que recibe como el que causa (flechas y demás proyectiles incluidos), esté o no activado <code>Movement</code>. El vacío y <code>/kill</code> sí le afectan. Ten en cuenta que con <code>Damage: true</code> y <code>Movement: false</code> puede pasear sin que nada le haga daño</td>
+</tr>
+<tr>
+<td><code>Allowed_Commands</code></td>
+<td>ver arriba</td>
+<td>Comandos que puede usar un jugador retenido. <code>/discord</code> siempre funciona; añade los de tu plugin de login</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>La puerta es de Hashi, pero <code>Only_Buyers</code> le pregunta a la tienda (ahora de Ichiba) si el jugador tiene un rango pagado esperando a Discord. Sin Ichiba no hay tienda a la que preguntar, así que nadie cuenta como comprador y, con <code>Only_Buyers: true</code>, no se retiene a nadie.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>La vinculación obligatoria <strong>falla en abierto</strong>. Solo retiene a los jugadores mientras toda la cadena funciona de verdad: el bot activo, un token válido, la conexión con Discord lista y tu servidor accesible. Si Discord cae o el bot ha sido expulsado, nadie queda retenido y quien estaba esperando se libera. Nunca se deja fuera a un jugador por algo que no depende de él.</p>
+</div>
+<h2 id="sincronia-de-rangos"><a class="anchor" href="#sincronia-de-rangos" aria-hidden="true">#</a>Sincronía de rangos</h2>
+<p>Mantiene iguales los grupos de LuckPerms y los roles de Discord. Los rangos se declaran una sola vez en el <code>Rank_Catalog</code> central de <code>plugins/Kaku/ranks.yml</code> (no en <code>integrations.yml</code>), que se comparte con Tebex y la tienda de <a href="../../ichiba/es/ichiba">Ichiba</a> (ver <a href="../../ichiba/es/store#el-catalogo-de-rangos">tienda</a>) y no necesita Chatalyst. El rol de Discord de cada rango es su <code>Discord_Role_Id</code>. Después de editar el catálogo, ejecuta <code>/kaku reload</code>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Rank_Sync:
+    Enabled: false
+    Direction: BOTH
+    Initial_Source: MINECRAFT
+    Exclusive_Discord_Roles: true
+    Remove_On_Discord_Role_Loss: true
+    Fallback_Group: &quot;default&quot;
+    Sync_On_Ready: true
+    Ready_Sync_Limit: 500
+    Debounce_Milliseconds: 350
+    Reconcile_Minutes: 5</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Direction</code></td>
+<td><code>BOTH</code></td>
+<td><code>BOTH</code>, <code>MINECRAFT_TO_DISCORD</code> o <code>DISCORD_TO_MINECRAFT</code></td>
+</tr>
+<tr>
+<td><code>Initial_Source</code></td>
+<td><code>MINECRAFT</code></td>
+<td>Qué lado manda justo después de vincular una cuenta</td>
+</tr>
+<tr>
+<td><code>Exclusive_Discord_Roles</code></td>
+<td><code>true</code></td>
+<td>Un miembro lleva un solo rol de rango: al darle el de su rango se le quitan los demás roles gestionados. <code>Discord_Priority</code> decide cuál gana si tiene varios</td>
+</tr>
+<tr>
+<td><code>Remove_On_Discord_Role_Loss</code></td>
+<td><code>true</code></td>
+<td>Cuando se sincroniza la lista completa de roles desde Discord (<code>Initial_Source: DISCORD</code>), un rol que falta quita el grupo en el juego</td>
+</tr>
+<tr>
+<td><code>Fallback_Group</code></td>
+<td><code>default</code></td>
+<td>Grupo que se da en esa sincronización completa cuando el jugador se queda sin rango sincronizado</td>
+</tr>
+<tr>
+<td><code>Sync_On_Ready</code></td>
+<td><code>true</code></td>
+<td>Revisa a los miembros vinculados cuando el bot se conecta</td>
+</tr>
+<tr>
+<td><code>Ready_Sync_Limit</code></td>
+<td><code>500</code></td>
+<td>Máximo de miembros revisados en ese momento</td>
+</tr>
+<tr>
+<td><code>Debounce_Milliseconds</code></td>
+<td><code>350</code></td>
+<td>Agrupa cambios rápidos en una sola actualización</td>
+</tr>
+<tr>
+<td><code>Reconcile_Minutes</code></td>
+<td><code>5</code></td>
+<td>Cada cuánto se revisan y corrigen todas las cuentas vinculadas, por ejemplo al caducar un rango temporal. <code>0</code> = apagado</td>
+</tr>
+</tbody></table></div>
+<p>Cuando un miembro del staff añade o quita a mano un rol de rango en Discord, lo que pasa en el juego depende del <code>Discord_Control</code> de ese rango en <code>plugins/Kaku/ranks.yml</code>: <code>FULL</code> (por defecto) refleja tanto dar como quitar, <code>REMOVE</code> solo refleja quitar y <code>NONE</code> ignora a Discord. Discord nunca puede dar un grupo de LuckPerms que no esté en el catálogo, y nunca puede quitar un rango pagado con Tebex.</p>
+<h2 id="sincronia-de-baneos"><a class="anchor" href="#sincronia-de-baneos" aria-hidden="true">#</a>Sincronía de baneos</h2>
+<p>Un ban, en los dos lados. Un jugador baneado en Minecraft pierde su sitio en Discord, y alguien baneado en Discord deja de poder jugar.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Ban_Sync:
+    Enabled: false
+    Direction: BOTH
+    Minecraft_Reason: &quot;Banned on our Discord server&quot;</code></pre></div>
+<p><code>Direction</code> es <code>BOTH</code>, <code>TO_DISCORD</code> o <code>TO_MINECRAFT</code>. Las cuentas se emparejan solo por la vinculación, nunca por el nombre, así que un jugador sin vincular simplemente no se refleja. El bot necesita el permiso <strong>Ban Members</strong>.</p>
+<p>Solo un ban <strong>permanente</strong> de Minecraft se convierte en ban de Discord, porque un ban de Discord no caduca y duraría más que uno temporal. Un ban temporal se muestra con un rol de castigo (ver abajo), si esa función está activa. Con los <a href="#roles-de-castigo">roles de castigo</a> activos, el bot manda al jugador el mensaje privado <code>Ban.Dm</code> antes de sacarlo, porque después Discord puede no dejarle escribirle.</p>
+<h2 id="roles-de-castigo"><a class="anchor" href="#roles-de-castigo" aria-hidden="true">#</a>Roles de castigo</h2>
+<p>El bot puede crear y mantener roles que muestran un castigo en la lista de miembros: baneado, congelado o muteado, con una idea aproximada del tiempo que queda. Los roles los crea él mismo.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Punishment_Roles:
+    Enabled: false
+    Refresh_Seconds: 300
+    Server_Name: &quot;our server&quot;
+    Ban:
+      Remove_On_Permanent: true
+      Dm: &quot;You were permanently banned from **{server}**.\nReason: {reason}&quot;
+      Appeal: &quot;If you believe this is a mistake, you can appeal by replying to this message.&quot;
+      Tiers:
+        month:
+          Name: &quot;Banned · 1+ month&quot;
+          Color: &quot;#8B0000&quot;
+          Min_Remaining_Seconds: 2592000
+        week:
+          Name: &quot;Banned · 1+ week&quot;
+          Color: &quot;#FF4D6D&quot;
+          Min_Remaining_Seconds: 604800
+        days:
+          Name: &quot;Banned · days&quot;
+          Color: &quot;#FF7A9E&quot;
+          Min_Remaining_Seconds: 86400
+        hours:
+          Name: &quot;Banned · hours&quot;
+          Color: &quot;#FF4D6D&quot;
+          Min_Remaining_Seconds: 0</code></pre></div>
+<p>La misma estructura existe para <code>Freeze</code> (un nivel, &quot;Frozen · under review&quot;) y <code>Mute</code> (&quot;Muted · 1+ day&quot; y &quot;Muted&quot;). Los nombres y colores son tuyos: edítalos, por ejemplo para traducirlos. Los niveles se comparan del más largo al más corto, así que deja el último en <code>0</code>. <code>Refresh_Seconds</code> baja a los miembros de nivel según se les acaba el tiempo y quita el rol cuando termina el castigo. Con <code>Remove_On_Permanent: true</code> un ban permanente saca al miembro de Discord (tras el mensaje <code>Dm</code>); con <code>false</code> se queda y lleva el rol de baneado. Sacar al miembro necesita la <a href="#sincronia-de-baneos">sincronía de baneos</a> activada hacia Discord (<code>Direction: BOTH</code> o <code>TO_DISCORD</code>); sin ella, <code>Remove_On_Permanent</code> no hace nada. Renombrar un nivel deja el rol viejo a propósito: bórralo a mano en Discord.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Existen niveles porque el nombre de un rol de Discord es el mismo para todos los que lo llevan, así que no puede mostrar el tiempo exacto de cada uno. El bot no manda ningún mensaje privado con el tiempo restante: el único mensaje privado es el de <code>Ban.Dm</code>, antes de que un ban permanente saque al miembro.</p>
+</div>
+<h2 id="canal-de-staff"><a class="anchor" href="#canal-de-staff" aria-hidden="true">#</a>Canal de staff</h2>
+<p>Los reportes, el chat de staff y las alertas de seguridad pueden ir a un canal privado de Discord a través del mismo bot.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Discord:
+  Staff:
+    Enabled: false
+    Channel_Id: &quot;&quot;
+    Priority_Channel_Id: &quot;&quot;
+    Reports: true
+    Staff_Chat: true
+    Alerts: true
+    Handle_From_Discord: false
+    Commands_From_Discord: false
+    Command_Prefix: &quot;!&quot;
+    Allowed_Channel_Ids: []
+    Allowed_User_Ids: []
+    Allowed_Role_Ids: []
+    DM_Reporter: false
+    Priority_From_Discord: false</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Channel_Id</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>El canal privado del staff</td>
+</tr>
+<tr>
+<td><code>Priority_Channel_Id</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Canal aparte para reportes prioritarios. Vacío usa <code>Channel_Id</code></td>
+</tr>
+<tr>
+<td><code>Reports</code> / <code>Staff_Chat</code> / <code>Alerts</code></td>
+<td><code>true</code></td>
+<td>Qué se publica ahí</td>
+</tr>
+<tr>
+<td><code>Command_Prefix</code></td>
+<td><code>!</code></td>
+<td>Con lo que debe empezar un mensaje para contar como comando</td>
+</tr>
+<tr>
+<td><code>Handle_From_Discord</code></td>
+<td><code>false</code></td>
+<td>Permite gestionar reportes desde Discord. Es también el interruptor general de los comandos de staff: <code>Commands_From_Discord</code> no hace nada mientras esté en <code>false</code></td>
+</tr>
+<tr>
+<td><code>Commands_From_Discord</code></td>
+<td><code>false</code></td>
+<td>Permite ejecutar comandos de moderación desde Discord. Necesita también <code>Handle_From_Discord: true</code></td>
+</tr>
+<tr>
+<td><code>Allowed_Channel_Ids</code></td>
+<td><code>[]</code></td>
+<td>Canales donde se aceptan comandos</td>
+</tr>
+<tr>
+<td><code>Allowed_User_Ids</code> / <code>Allowed_Role_Ids</code></td>
+<td><code>[]</code></td>
+<td>Quién puede usarlos (IDs de usuario o de rol)</td>
+</tr>
+<tr>
+<td><code>DM_Reporter</code></td>
+<td><code>false</code></td>
+<td>Avisa por privado a quien reportó, si tiene la cuenta vinculada</td>
+</tr>
+<tr>
+<td><code>Priority_From_Discord</code></td>
+<td><code>false</code></td>
+<td>Permite ver y gestionar reportes prioritarios desde Discord</td>
+</tr>
+</tbody></table></div>
+<p>Un comando solo se acepta si viene de un canal permitido <strong>y</strong> de un usuario o rol permitido. Un canal privado por sí solo nunca cuenta como permiso.</p>
+<p><strong>Comandos de reportes</strong> (con <code>Handle_From_Discord</code>): <code>!reports</code>, <code>!info &lt;id&gt;</code>, <code>!claim &lt;id&gt;</code>, <code>!release &lt;id&gt;</code>, <code>!reply &lt;id&gt; &lt;mensaje&gt;</code>, <code>!resolve &lt;id&gt; [nota]</code>, <code>!pending &lt;id&gt; [nota]</code>, <code>!reject &lt;id&gt; [nota]</code>, <code>!reopen &lt;id&gt;</code>. Las tarjetas de reporte también traen botones. Aquí vale la regla de <a href="../../mamori/es/reports#para-el-staff">una persona por ticket</a>: un ticket que está atendiendo otra persona no se puede tomar desde Discord. <a href="../../mamori/es/reports#escalar-un-ticket">Escalar</a> un ticket se hace dentro del juego.</p>
+<p><strong>Comandos de moderación</strong> (con <code>Commands_From_Discord</code>): las herramientas de la <a href="../../mamori/es/staff-suite">suite de staff</a> que tienen sentido desde fuera del juego, como <code>!ban</code>, <code>!kick</code>, <code>!freeze</code>, <code>!mute</code>, <code>!check</code> y <code>!seen</code>. Se ejecutan como la consola y su respuesta vuelve al canal. Las que necesitan que estés en el juego (<code>/invsee</code>, <code>/tpto</code>, <code>/vanish</code>…) se rechazan explicando el motivo. <code>/clearinventory</code>, <code>/prunehistory</code> y <code>/staffrollback</code> se rechazan porque no se pueden deshacer.</p>
+<h2 id="limites"><a class="anchor" href="#limites" aria-hidden="true">#</a>Límites</h2>
+<ul>
+<li>La vinculación, los reportes y la moderación usan comandos de texto (<code>!link</code>, <code>!reports</code>, <code>!ban</code>). Hashi no añade comandos de barra a tu servidor de Discord.</li>
+<li>Para vincular, el jugador tiene que estar conectado al juego para recibir el código.</li>
+<li>Los canales de chat necesitan Chatalyst (<code>Channels.Enabled</code>, activado de fábrica). Los reportes (<code>Reports.Enabled</code> en <code>plugins/Mamori/reports.yml</code>, apagado de fábrica) y los comandos de moderación desde Discord (la <a href="../../mamori/es/staff-suite">suite de staff</a>, <code>Staff_Moderation.Enabled</code> en <code>plugins/Mamori/staff.yml</code>, apagada de fábrica) necesitan <a href="../../mamori/es/mamori">Mamori</a>, el plugin de moderación del staff. Sin ellos el bot sigue haciendo chat, vinculación, rangos y premios, y esas partes no hacen nada.</li>
+<li>Si usas otro puente de Discord a la vez (como DiscordSRV), seguirá publicando por su cuenta, incluidos los nombres reales de los jugadores en <a href="../../chatalyst/es/anonymous">modo anónimo</a>. Quítalo cuando actives el bot integrado.</li>
+</ul>
+</article>
+      
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"hashi","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,364 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="matsuri">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Matsuri (eventos) · Docs de Matsuri</title>
+  <meta name="description" content="Matsuri es el plugin de eventos de la familia. Lleva las preguntas del chat, los sorteos, los eventos programados y los eventos en vivo, solo necesita Kaku y tiene su propia carpeta.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/matsuri/es/matsuri">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/matsuri/en/matsuri">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/matsuri/es/matsuri">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/matsuri/en/matsuri">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Matsuri">
+  <meta property="og:title" content="Matsuri (eventos)">
+  <meta property="og:description" content="Matsuri es el plugin de eventos de la familia. Lleva las preguntas del chat, los sorteos, los eventos programados y los eventos en vivo, solo necesita Kaku y tiene su propia carpeta.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/matsuri/es/matsuri.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/matsuri/MATSURI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#C3D825;--brand-deep:#52600F;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../matsuri/es/" aria-label="Docs de Matsuri">
+        <img class="brand-lockup" src="../../theme/brands/matsuri/MATSURI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/matsuri" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Matsuri</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../matsuri/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Matsuri</p><a class="nav-link is-active" aria-current="page" href="matsuri">Matsuri (eventos)</a><a class="nav-link" href="events">Eventos programados</a><a class="nav-link" href="live-events">Eventos en vivo</a><a class="nav-link" href="giveaways">Sorteos</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#que-necesita">Qué necesita</a></li><li class="toc-h2"><a href="#instalacion">Instalación</a></li><li class="toc-h2"><a href="#licencia">Licencia</a></li><li class="toc-h2"><a href="#sus-archivos">Sus archivos</a></li><li class="toc-h2"><a href="#preguntas-del-chat">Preguntas del chat</a></li><li class="toc-h3"><a href="#premios-categorias-y-preguntas">Premios, categorías y preguntas</a></li><li class="toc-h3"><a href="#comandos">Comandos</a></li><li class="toc-h2"><a href="#eventos-programados">Eventos programados</a></li><li class="toc-h2"><a href="#sorteos">Sorteos</a></li><li class="toc-h2"><a href="#eventos-en-vivo">Eventos en vivo</a></li><li class="toc-h2"><a href="#comandos-y-permisos">Comandos y permisos</a></li><li class="toc-h2"><a href="#si-vienes-de-un-chatalyst-antiguo">Si vienes de un Chatalyst antiguo</a></li><li class="toc-h2"><a href="#limites">Límites</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Matsuri</p><h1>Matsuri (eventos)</h1><p class="lead">Matsuri es el plugin de eventos de la familia. Lleva las preguntas del chat, los sorteos, los eventos programados y los eventos en vivo, solo necesita Kaku y tiene su propia carpeta.</p></header>
+<article class="prose">
+<p>Matsuri (祭り, «festival») es el plugin de eventos de la familia. Hoy lleva cuatro cosas: las <strong>preguntas del chat</strong>, donde sale una pregunta en el chat y el primero que acierta se lleva un premio, los <strong><a href="giveaways">sorteos</a></strong>, sorteos en directo con una ruleta de cabezas y un premio para todos los conectados, los <strong><a href="events">eventos programados</a></strong>, el calendario que cuenta a los jugadores lo que se viene, y los <strong><a href="live-events">eventos en vivo</a></strong>, minijuegos que se juegan en una arena en el cielo.</p>
+<p>Matsuri es su propio jar (<code>Matsuri-&lt;versión&gt;.jar</code>) con su propia carpeta, <code>plugins/Matsuri/</code>. Necesita <strong>Kaku</strong>, el core gratuito, y <strong>no</strong> necesita Chatalyst: funciona igual con él o sin él.</p>
+<h2 id="que-necesita"><a class="anchor" href="#que-necesita" aria-hidden="true">#</a>Qué necesita</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Requisito</th>
+<th>Detalle</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>Obligatorio y gratuito. Descárgalo de la <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">última versión publicada</a>. El mismo Kaku sirve a todos los plugins de la familia.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>No hace falta. Si está instalado, su <code>config.yml</code> decide el idioma de toda la familia, y su panel de administración enseña <code>/events</code>.</td>
+</tr>
+<tr>
+<td>Ichiba</td>
+<td>No hace falta. Solo para los premios de tipo tienda o rango que pasan por la tienda (Tebex). Sin él, Matsuri lee <code>plugins/Kaku/ranks.yml</code> y da los premios de rango directamente en LuckPerms.</td>
+</tr>
+<tr>
+<td>Hashi</td>
+<td>No hace falta. Si está instalado, los sorteos pueden avisar a tu canal de staff en Discord.</td>
+</tr>
+<tr>
+<td>Vault y un plugin de economía</td>
+<td>Solo para los premios en dinero de las preguntas y de los sorteos. Sin economía, los premios por comando siguen funcionando y los de dinero se saltan con un aviso en la consola.</td>
+</tr>
+<tr>
+<td>LuckPerms</td>
+<td>Solo para los premios de rango y de permisos de los sorteos.</td>
+</tr>
+</tbody></table></div>
+<p>Si falta Kaku, el servidor carga Matsuri igualmente, y Matsuri escribe en la consola un aviso con el enlace de descarga y se desactiva. Sus comandos no quedan registrados. Mira <a href="../../kaku/es/troubleshooting#chatalyst-no-arranca-y-la-consola-nombra-a-kaku">Problemas comunes</a>.</p>
+<h2 id="instalacion"><a class="anchor" href="#instalacion" aria-hidden="true">#</a>Instalación</h2>
+<ol>
+<li>Para el servidor.</li>
+<li>Pon <code>Kaku-&lt;versión&gt;.jar</code> en <code>plugins/</code> si todavía no está.</li>
+<li>Pon <code>Matsuri-&lt;versión&gt;.jar</code> en <code>plugins/</code>.</li>
+<li>Arranca el servidor. La consola enseña el banner de Matsuri después del de Kaku, y Matsuri crea <code>plugins/Matsuri/</code>.</li>
+</ol>
+<h2 id="licencia"><a class="anchor" href="#licencia" aria-hidden="true">#</a>Licencia</h2>
+<p>Matsuri es un plugin de pago con <strong>su propia licencia</strong>: comprarlo desbloquea solo Matsuri, y una licencia o clave de Chatalyst, Ichiba o Mamori no lo desbloquea.</p>
+<ul>
+<li><strong>Comprado en BuiltByBit</strong>: tu compra es la licencia. Deja <code>License.Key</code> vacío en <code>plugins/Matsuri/config.yml</code>. Se comprueba una vez, al arrancar el servidor; si BuiltByBit no responde, Matsuri sigue arrancando hasta 14 días con la última respuesta firmada. El primer arranque necesita internet.</li>
+<li><strong>Clave que da el autor</strong>: ponla en <code>plugins/Matsuri/config.yml</code> y reinicia. Tiene que ser una clave de Matsuri.</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">License:
+  Key: &quot;&quot;</code></pre></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Con clave, Matsuri avisa al autor de que la licencia está en uso, al arrancar y una vez al día, y cada 6 horas comprueba si la clave ha sido revocada. Si no hay ninguna comprobación válida en 7 días, o la clave ha sido revocada, Matsuri se apaga. Qué contiene ese aviso, y todo lo demás sobre licencias, está en <a href="../../chatalyst/es/license#claves-que-da-el-autor">Licencia y activación</a>.</p>
+</div>
+<h2 id="sus-archivos"><a class="anchor" href="#sus-archivos" aria-hidden="true">#</a>Sus archivos</h2>
+<p>Todo lo que lee Matsuri vive en <code>plugins/Matsuri/</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Archivo</th>
+<th>Qué guarda</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yml</code></td>
+<td><code>Locale</code> y <code>Auto_Detect_Language</code>, que solo se usan cuando Chatalyst no está instalado, y <code>License.Key</code> (vacío si compraste en BuiltByBit; mira <a href="#licencia">Licencia</a>).</td>
+</tr>
+<tr>
+<td><code>chatgames.yml</code></td>
+<td>Las preguntas del chat: interruptor, tiempos, premios, categorías y preguntas, y sus textos.</td>
+</tr>
+<tr>
+<td><code>giveaway.yml</code></td>
+<td>Los sorteos: la ruleta, <code>/giveall</code>, el sorteo de streamer, premios, menús y horarios. Ver <a href="giveaways">Sorteos</a>.</td>
+</tr>
+<tr>
+<td><code>events.yml</code></td>
+<td>El calendario de eventos programados. Normalmente lo rellenas en el juego con <code>/events admin</code>; Matsuri escribe en él.</td>
+</tr>
+<tr>
+<td><code>live-events.yml</code></td>
+<td>Los <a href="live-events">eventos en vivo</a> (<code>/live</code>): interruptor, límites, mundos y los ajustes de cada juego. Apagados de fábrica.</td>
+</tr>
+<tr>
+<td><code>lang/</code></td>
+<td>Los textos de Matsuri, un archivo por idioma (<code>en_US.yml</code>, <code>es_ES.yml</code>).</td>
+</tr>
+</tbody></table></div>
+<p>Después de editar cualquiera, ejecuta <code>/matsuri reload</code> (o <code>/kaku reload</code>, que recarga todos los plugins de la familia). <code>/chatalyst reload</code> no recarga Matsuri.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Locale: en_US
+Auto_Detect_Language: true</code></pre></div>
+<h2 id="preguntas-del-chat"><a class="anchor" href="#preguntas-del-chat" aria-hidden="true">#</a>Preguntas del chat</h2>
+<p>Cada pocos minutos sale una pregunta en el chat. El primer jugador que escribe la respuesta correcta gana el premio de la dificultad de esa pregunta. Cada jugador la lee en el idioma de su cliente (español o inglés) y las respuestas valen en cualquiera de los dos. Las respuestas se comparan sin tildes, mayúsculas, puntuación ni artículo inicial, y los números como números (<code>12</code> = <code>12.0</code> = <code>12,0</code>).</p>
+<p>Las preguntas vienen <strong>apagadas</strong>, con quince categorías listas para usar. Pon <code>Enabled: true</code> en <code>plugins/Matsuri/chatgames.yml</code> y ejecuta <code>/matsuri reload</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Chat_Games:
+  Enabled: false
+  # Mundos donde las preguntas están apagadas: allí los jugadores ni las ven ni pueden ganar.
+  Disabled_Worlds: []
+  Command: trivia
+  Command_Aliases: [pregunta, preguntas]
+  # Minutos entre una pregunta y la siguiente (al azar dentro del rango).
+  Interval_Minutes: &quot;8-15&quot;
+  # Jugadores conectados que hacen falta para que las preguntas salgan solas (/trivia iniciar lo ignora).
+  Min_Players: 2
+  # Segundos para responder; después se enseña la respuesta.
+  Answer_Seconds: 60
+  Question_Sound: BLOCK_NOTE_BLOCK_PLING
+  Win_Sound: ENTITY_PLAYER_LEVELUP</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Enciende las preguntas.</td>
+</tr>
+<tr>
+<td><code>Disabled_Worlds</code></td>
+<td><code>[]</code></td>
+<td>Mundos donde los jugadores ni ven preguntas ni pueden ganar.</td>
+</tr>
+<tr>
+<td><code>Command</code></td>
+<td><code>trivia</code></td>
+<td>El nombre del comando de las preguntas. Cámbialo por la palabra que quieras.</td>
+</tr>
+<tr>
+<td><code>Command_Aliases</code></td>
+<td><code>[pregunta, preguntas]</code></td>
+<td>Otros nombres del mismo comando.</td>
+</tr>
+<tr>
+<td><code>Interval_Minutes</code></td>
+<td><code>&quot;8-15&quot;</code></td>
+<td>Minutos entre preguntas, al azar dentro del rango.</td>
+</tr>
+<tr>
+<td><code>Min_Players</code></td>
+<td><code>2</code></td>
+<td>Jugadores conectados que hacen falta para que las preguntas salgan solas.</td>
+</tr>
+<tr>
+<td><code>Answer_Seconds</code></td>
+<td><code>60</code></td>
+<td>Tiempo para responder. Después se enseña la respuesta.</td>
+</tr>
+<tr>
+<td><code>Question_Sound</code></td>
+<td><code>BLOCK_NOTE_BLOCK_PLING</code></td>
+<td>Sonido que oyen los jugadores cuando sale una pregunta.</td>
+</tr>
+<tr>
+<td><code>Win_Sound</code></td>
+<td><code>ENTITY_PLAYER_LEVELUP</code></td>
+<td>Sonido que oye el ganador.</td>
+</tr>
+</tbody></table></div>
+<h3 id="premios-categorias-y-preguntas"><a class="anchor" href="#premios-categorias-y-preguntas" aria-hidden="true">#</a>Premios, categorías y preguntas</h3>
+<ul>
+<li>Las <strong>dificultades</strong> (<code>Chat_Games.Difficulties</code>, niveles <code>1</code>, <code>2</code> y <code>3</code>) fijan el premio: <code>Money</code> (se paga por Vault), <code>Commands</code> (los ejecuta la consola, con <code>{player}</code> y <code>{uuid}</code>) y el <code>Reward_Text</code> que sale en el chat.</li>
+<li>Las <strong>categorías</strong> (<code>Chat_Games.Categories</code>) tienen un <code>Weight</code> (lo a menudo que salen, <code>0</code> = apagada) y una <code>Difficulty</code> por defecto. <code>Generator: math_simple</code> o <code>math_complex</code> inventa cuentas al momento; sin generador, las preguntas salen de <code>Chat_Game_Questions.&lt;id de la categoría&gt;</code>. <code>Strict_Language: true</code> solo acepta la respuesta en el idioma del jugador.</li>
+<li>Las <strong>preguntas</strong> (<code>Chat_Game_Questions</code>) tienen <code>Q</code> / <code>Q_en</code> (la pregunta), <code>A</code> / <code>A_en</code> (respuestas aceptadas; la primera es la que se enseña si nadie acierta) y un <code>D</code> opcional (dificultad).</li>
+<li>Los <strong>textos</strong> de las preguntas viven en <code>Chat_Games.Messages</code> del mismo archivo, cada uno con su versión <code>_en</code>.</li>
+</ul>
+<h3 id="comandos"><a class="anchor" href="#comandos" aria-hidden="true">#</a>Comandos</h3>
+<p>El comando se llama <code>/trivia</code> de fábrica; si cambias <code>Command</code>, usa tu nombre en su lugar.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Permiso (por defecto)</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/trivia</code></td>
+<td><code>matsuri.command.trivia</code> (true)</td>
+<td>Enseña la pregunta en juego, o cuándo sale la siguiente.</td>
+</tr>
+<tr>
+<td><code>/trivia iniciar [categoría]</code> (o <code>/trivia start</code>)</td>
+<td><code>matsuri.command.trivia.admin</code> (op)</td>
+<td>Lanza una pregunta ya, aunque haya menos de <code>Min_Players</code> conectados.</td>
+</tr>
+<tr>
+<td><code>/trivia saltar</code> (o <code>/trivia skip</code>)</td>
+<td><code>matsuri.command.trivia.admin</code> (op)</td>
+<td>Cancela la pregunta en juego, sin premio.</td>
+</tr>
+</tbody></table></div>
+<h2 id="eventos-programados"><a class="anchor" href="#eventos-programados" aria-hidden="true">#</a>Eventos programados</h2>
+<p><code>/events</code> lista los próximos eventos y <code>/events admin</code> abre el menú para crearlos. La guía completa está en <a href="events">Eventos programados</a>. El calendario vive en <code>plugins/Matsuri/events.yml</code>.</p>
+<h2 id="sorteos"><a class="anchor" href="#sorteos" aria-hidden="true">#</a>Sorteos</h2>
+<p><code>/giveaway</code> lanza un sorteo en directo con una ruleta de cabezas, <code>/giveall</code> da un premio a todos los conectados y <code>/streamgiveaway</code> deja a un streamer sortear sus propios objetos. Vienen apagados. La guía completa, con todas las opciones, está en <a href="giveaways">Sorteos</a>. Su configuración vive en <code>plugins/Matsuri/giveaway.yml</code>.</p>
+<p>Los premios de rango o de tienda pasan por la <a href="../../ichiba/es/store">tienda</a> de Ichiba (Tebex) cuando Ichiba está instalado. Sin él, un premio de rango se da directamente en LuckPerms: Matsuri busca primero el rango en <code>plugins/Kaku/ranks.yml</code> y, si no está, usa el nombre del grupo escrito en el premio. Lo guardado (premios en juego, historial, depósitos del sorteo de streamer) sigue en el almacenamiento común de Kaku.</p>
+<h2 id="eventos-en-vivo"><a class="anchor" href="#eventos-en-vivo" aria-hidden="true">#</a>Eventos en vivo</h2>
+<p><code>/live</code> lanza minijuegos (parkour, escondite con bloques, el suelo desaparece, luz roja luz verde, carrera de anillos y sendero oculto) en una arena que se construye sola en el cielo. Vienen apagados: pon <code>Live_Events.Enabled: true</code> en <code>plugins/Matsuri/live-events.yml</code> y ejecuta <code>/matsuri reload</code>. La guía completa está en <a href="live-events">Eventos en vivo</a>.</p>
+<h2 id="comandos-y-permisos"><a class="anchor" href="#comandos-y-permisos" aria-hidden="true">#</a>Comandos y permisos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Permiso (por defecto)</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/matsuri reload</code></td>
+<td><code>matsuri.admin</code> (op)</td>
+<td>Recarga los archivos, el calendario, los textos y los módulos de Matsuri.</td>
+</tr>
+<tr>
+<td><code>/events</code> (<code>/event</code>, <code>/eventos</code>)</td>
+<td><code>matsuri.command.events</code> (true)</td>
+<td>Lista los próximos eventos.</td>
+</tr>
+<tr>
+<td><code>/events admin</code></td>
+<td><code>matsuri.command.events.admin</code> (op)</td>
+<td>Abre el gestor de eventos.</td>
+</tr>
+<tr>
+<td><code>/trivia</code> (<code>/pregunta</code>, <code>/preguntas</code>)</td>
+<td><code>matsuri.command.trivia</code> (true)</td>
+<td>Enseña la pregunta en juego.</td>
+</tr>
+<tr>
+<td><code>/trivia iniciar</code>, <code>/trivia saltar</code> (también <code>start</code>, <code>skip</code>)</td>
+<td><code>matsuri.command.trivia.admin</code> (op)</td>
+<td>Lanza o cancela una pregunta.</td>
+</tr>
+<tr>
+<td><code>/giveaway</code>, <code>/giveall</code>, <code>/streamgiveaway</code></td>
+<td><code>matsuri.command.giveaway</code> (true), <code>matsuri.command.giveaway.admin</code> (op), <code>matsuri.command.giveall</code> (op), <code>matsuri.giveaway.streamer</code> (false)</td>
+<td>Sorteos. Todos los comandos y permisos están en <a href="giveaways#comandos-y-permisos">Sorteos</a>.</td>
+</tr>
+<tr>
+<td><code>/live</code> (<code>/liveevent</code>, <code>/envivo</code>)</td>
+<td><code>matsuri.live.join</code> (true), <code>matsuri.live.host</code> (false), <code>matsuri.live.admin</code> (op)</td>
+<td>Eventos en vivo. Ver <a href="live-events">Eventos en vivo</a>.</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Los nombres antiguos <code>chatalyst.*</code> de estos permisos (como <code>chatalyst.command.events</code> o <code>chatalyst.command.trivia</code>) siguen funcionando, así que los servidores que ya los dan en LuckPerms no tienen que cambiar nada.</p>
+</div>
+<h2 id="si-vienes-de-un-chatalyst-antiguo"><a class="anchor" href="#si-vienes-de-un-chatalyst-antiguo" aria-hidden="true">#</a>Si vienes de un Chatalyst antiguo</h2>
+<p>Las versiones antiguas de Chatalyst traían las preguntas del chat, los sorteos y los eventos programados. La primera vez que Matsuri arranca junto a una carpeta <code>plugins/Chatalyst/</code>, copia a <code>plugins/Matsuri/</code> lo que tenías allí:</p>
+<ul>
+<li><code>chatgames.yml</code>, tal cual, con tus comentarios. De un <code>config.yml</code> único muy antiguo toma en su lugar las secciones <code>Chat_Games</code> y <code>Chat_Game_Questions</code>, también de <code>moved-out.yml</code> (mira <a href="../../kaku/es/upgrading#funciones-que-pasan-a-otro-plugin-de-la-familia">Actualizar</a>).</li>
+<li><code>events.yml</code>, tal cual, con los eventos que tu staff ya había programado.</li>
+<li><code>giveaway.yml</code>, tal cual, con tus premios, categorías y horarios. Si en <code>plugins/Matsuri/</code> ya hay uno que editaste, no se toca.</li>
+<li><code>Locale</code> y <code>Auto_Detect_Language</code> del <code>config.yml</code> de Chatalyst.</li>
+<li>Tus textos <code>events</code> y <code>events-gui</code> de <code>plugins/Chatalyst/lang/</code>, y los textos de sorteos que cambiaste allí (solo las líneas que difieren de las de fábrica).</li>
+</ul>
+<p>De <code>plugins/Chatalyst/</code> no se borra nada. A partir de ahí Matsuri solo lee su propia carpeta, así que haz tus cambios en <code>plugins/Matsuri/</code>. Chatalyst ya no lee su antiguo <code>chatgames.yml</code>, <code>events.yml</code> ni <code>giveaway.yml</code>; puedes borrarlos cuando Matsuri los haya importado.</p>
+<p>Los textos de Matsuri se leen solo de <code>plugins/Matsuri/lang/</code>: una sección <code>events</code> o <code>events-gui</code> que quede en <code>plugins/Chatalyst/lang/</code> se ignora, así que edita los textos en la carpeta de Matsuri.</p>
+<p>Matsuri deja pequeños archivos de marca en <code>plugins/Matsuri/</code> para recordar cómo fue cada importación: uno para la importación general y otro para los sorteos. Nunca tienes que crearlos, editarlos ni borrarlos. Si una parte falla, por ejemplo porque tu antiguo <code>chatgames.yml</code> tiene un error de YAML, la consola dice qué archivo es y Matsuri arranca de momento con su copia de fábrica. Arregla el archivo en <code>plugins/Chatalyst/</code> y reinicia para que vuelva a intentarlo. Las marcas se explican en <a href="../../kaku/es/upgrading#las-marcas-de-la-importacion">Actualizar</a>.</p>
+<h2 id="limites"><a class="anchor" href="#limites" aria-hidden="true">#</a>Límites</h2>
+<ul>
+<li>Las preguntas y los sorteos solo pagan dinero con Vault y un plugin de economía.</li>
+<li>Los premios de rango de los sorteos necesitan LuckPerms.</li>
+<li><code>/chatalyst reload</code> no toca Matsuri, y <code>/matsuri reload</code> no toca Chatalyst.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-next" href="events"><span>Siguiente</span><strong>Eventos programados</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"matsuri","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

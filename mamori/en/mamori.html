@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="mamori">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Mamori (staff moderation) · Mamori Docs</title>
+  <meta name="description" content="Mamori is the staff moderation plugin of the family. Bans, mutes, warnings, the /staff panel, reports and detection, with its own folder; it needs only Kaku.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/mamori/en/mamori">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/mamori/en/mamori">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/mamori/es/mamori">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/mamori/en/mamori">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mamori Docs">
+  <meta property="og:title" content="Mamori (staff moderation)">
+  <meta property="og:description" content="Mamori is the staff moderation plugin of the family. Bans, mutes, warnings, the /staff panel, reports and detection, with its own folder; it needs only Kaku.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/mamori/en/mamori.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/mamori/MAMORI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#EB6101;--brand-deep:#A3420B;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../mamori/en/" aria-label="Mamori Docs">
+        <img class="brand-lockup" src="../../theme/brands/mamori/MAMORI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/mamori" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Getting started</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../mamori/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link is-active" aria-current="page" href="mamori">Mamori (staff moderation)</a></div><div class="nav-group"><p class="nav-group-title">Moderation</p><a class="nav-link" href="punishments">Mutes, bans &amp; warnings</a><a class="nav-link" href="staff-suite">Staff suite</a><a class="nav-link" href="reports">Reports &amp; support</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#what-it-needs">What it needs</a></li><li class="toc-h2"><a href="#install">Install</a></li><li class="toc-h2"><a href="#its-files">Its files</a></li><li class="toc-h2"><a href="#license">License</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#records-and-detection">Records and detection</a></li><li class="toc-h2"><a href="#without-chatalyst">Without Chatalyst</a></li><li class="toc-h2"><a href="#coming-from-an-older-chatalyst">Coming from an older Chatalyst</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Getting started</p><h1>Mamori (staff moderation)</h1><p class="lead">Mamori is the staff moderation plugin of the family. Bans, mutes, warnings, the /staff panel, reports and detection, with its own folder; it needs only Kaku.</p></header>
+<article class="prose">
+<p>Mamori (守り, &quot;protection&quot;) is the moderation plugin for your staff. It has everything the team uses to handle a problem player: mutes and warning points, bans, kicks and freezes, vanish and staff mode, the <code>/staff</code> panel, inventory checks, alts, history, reports and tickets, and the detection of x-ray, autoclick, dupes and exploits.</p>
+<p>Mamori is its own jar (<code>Mamori-&lt;version&gt;.jar</code>) with its own folder, <code>plugins/Mamori/</code>. It needs <strong>Kaku</strong>, the free core, and does <strong>not</strong> need Chatalyst. Chatalyst is the chat plugin: it filters and formats the chat, but it has no bans, no mutes and no <code>/staff</code>. If you want those, you need Mamori.</p>
+<p>Mamori is a <strong>paid</strong> plugin with its own license. See <a href="#license">License</a>.</p>
+<h2 id="what-it-needs"><a class="anchor" href="#what-it-needs" aria-hidden="true">#</a>What it needs</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>Required and free. Download it from the <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">latest release</a>. The same Kaku serves every plugin of the family.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>Not required. With it, the chat filter and the chat rules add <a href="punishments#warning-points">warning points</a>, the anti-spam mutes spammers through Mamori, and the container and PvP records have the chat log to be written to. See <a href="#without-chatalyst">Without Chatalyst</a>.</td>
+</tr>
+<tr>
+<td>LuckPerms</td>
+<td>Recommended. Mamori reads the <code>weight</code> of your groups for the <a href="staff-suite#rank-hierarchy">rank hierarchy</a>.</td>
+</tr>
+<tr>
+<td>packetevents</td>
+<td>Optional. The autoclick detector and the anti-exploit read the packets with it.</td>
+</tr>
+<tr>
+<td>dynmap</td>
+<td>Optional. Open reports show as markers on the map.</td>
+</tr>
+</tbody></table></div>
+<p>If Kaku is missing, the server still loads Mamori, which writes a notice to the console with the download link and turns itself off. Its commands are not registered.</p>
+<h2 id="install"><a class="anchor" href="#install" aria-hidden="true">#</a>Install</h2>
+<ol>
+<li>Stop the server.</li>
+<li>Put <code>Kaku-&lt;version&gt;.jar</code> in <code>plugins/</code> if it is not there yet.</li>
+<li>Put <code>Mamori-&lt;version&gt;.jar</code> in <code>plugins/</code>.</li>
+<li>Start the server. The console shows the Mamori banner after the Kaku one, and Mamori creates <code>plugins/Mamori/</code>.</li>
+<li>Bought on BuiltByBit? There is nothing to paste: leave <code>License.Key</code> empty. If you have a key issued by the author, put it in <code>plugins/Mamori/config.yml</code> under <code>License.Key</code> (the file appears on the first start) and restart. See <a href="#license">License</a>.</li>
+<li>Mutes and warning points work straight away. The <a href="staff-suite">staff suite</a> (<code>/staff</code>, <code>/ban</code>, <code>/freeze</code>...), the <a href="reports">reports</a> and each detector ship <strong>off</strong>: turn on the ones you want in their file and run <code>/mamori reload</code>.</li>
+</ol>
+<p>Check everything with <code>/kaku</code> or <code>/mamori status</code>: it lists which parts are running, which are off and which failed to start.</p>
+<h2 id="its-files"><a class="anchor" href="#its-files" aria-hidden="true">#</a>Its files</h2>
+<p>Everything Mamori reads lives in <code>plugins/Mamori/</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yml</code></td>
+<td>The index: which file holds what, and the license (<code>License.Key</code>).</td>
+</tr>
+<tr>
+<td><code>staff.yml</code></td>
+<td><code>Mute</code>, <code>Warning_Points</code>, <code>Staff_Moderation</code> (the staff suite), <code>Staff_Activity</code> (service hours), <code>Staff_Security</code>, the live alerts of the container and PvP records (<code>Spy.Containers</code>, <code>Spy.Combat</code>) and the support desk (<code>Staff_Mentions.Priority</code> and <code>Staff_Mentions.Private_Chat</code>).</td>
+</tr>
+<tr>
+<td><code>detection.yml</code></td>
+<td><code>Staff_Item_Audit</code>, <code>Item_Watch</code>, <code>Autoclick</code>, <code>Xray</code> and <code>Anti_Exploit</code>.</td>
+</tr>
+<tr>
+<td><code>reports.yml</code></td>
+<td><code>Reports</code> (reports and tickets) and <code>Dynmap</code>.</td>
+</tr>
+<tr>
+<td><code>lang/</code></td>
+<td>Mamori&#39;s texts, one file per language (<code>en_US.yml</code>, <code>es_ES.yml</code>).</td>
+</tr>
+<tr>
+<td><code>logs/</code></td>
+<td>The staff item audit, one file per day.</td>
+</tr>
+</tbody></table></div>
+<p>After editing a file, run <code>/mamori reload</code> (or <code>/kaku reload mamori</code>). <code>/chatalyst reload</code> does not reload Mamori.</p>
+<p>The data (bans, mutes, warnings, history, notes, reports, alts) is kept in the storage of Kaku, the same database or files for the whole family.</p>
+<h2 id="license"><a class="anchor" href="#license" aria-hidden="true">#</a>License</h2>
+<p>Mamori is paid and has <strong>its own license</strong>, separate from Chatalyst, Ichiba and Matsuri: buying one does not unlock the others. Kaku, the core it needs, is free.</p>
+<ul>
+<li><strong>Bought on BuiltByBit</strong>: your purchase is the license. Leave <code>License.Key</code> empty in <code>plugins/Mamori/config.yml</code>. Mamori checks it with BuiltByBit once at startup; if BuiltByBit cannot be reached it keeps starting for up to 14 days with the last signed answer.</li>
+<li><strong>Key issued by the author</strong>: put it in <code>plugins/Mamori/config.yml</code> under <code>License.Key</code> and restart. It must be a Mamori key: a key for another plugin of the family does not open this one. With a key, Mamori tells the author that the license is in use, on startup and once a day (key, install id, server IP and port, versions, players online and MOTD; the full list is in <a href="../../chatalyst/en/license#keys-issued-by-the-author">License &amp; activation</a>).</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">License:
+  Key: &quot;&quot;</code></pre></div>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Without a valid license Mamori turns off entirely: it checks the license before registering anything, so none of its commands, mutes, warning points or detectors run, and the console says why. With an author key, if there is no valid check for 7 days or the key is revoked, Mamori turns itself off too.</p>
+</div>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/mamori status</code></td>
+<td><code>mamori.admin</code> (op)</td>
+<td>Shows which parts of Mamori are running.</td>
+</tr>
+<tr>
+<td><code>/mamori reload</code></td>
+<td><code>mamori.admin</code> (op)</td>
+<td>Reloads Mamori&#39;s files, texts and commands.</td>
+</tr>
+<tr>
+<td><code>/mute</code>, <code>/unmute</code>, <code>/warnings</code></td>
+<td><code>mamori.command.mute</code>, <code>mamori.command.warnings</code> (op)</td>
+<td><a href="punishments">Mutes and warning points</a>.</td>
+</tr>
+<tr>
+<td><code>/staff</code>, <code>/ban</code>, <code>/kick</code>, <code>/freeze</code>, <code>/vanish</code>...</td>
+<td><code>mamori.command.*</code> (op)</td>
+<td>The <a href="staff-suite">staff suite</a>, once it is on.</td>
+</tr>
+<tr>
+<td><code>/report</code>, <code>/ticket</code></td>
+<td><code>mamori.command.report</code>, <code>mamori.command.ticket</code> (everyone)</td>
+<td>Players <a href="reports">report</a> and follow up.</td>
+</tr>
+<tr>
+<td><code>/reports</code></td>
+<td><code>mamori.report.manage</code> (op)</td>
+<td>Staff handle the reports.</td>
+</tr>
+<tr>
+<td><code>/support</code></td>
+<td><code>mamori.support.staff</code> (op)</td>
+<td>Staff answer and close a private <a href="reports#support-requests">support request</a>.</td>
+</tr>
+</tbody></table></div>
+<p><code>mamori.staff.*</code> gives the everyday staff tools in one node. The full list, with every alias and permission, is in <a href="../../kaku/en/commands">Commands</a> and <a href="../../kaku/en/permissions">Permissions</a>.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>These permissions were born inside Chatalyst. Their old names (<code>chatalyst.command.ban</code>, <code>chatalyst.staff.*</code>, <code>chatalyst.report.manage</code>...) still work: each grants its <code>mamori.*</code> node, and so do the old wildcards (<code>chatalyst.*</code>, <code>chatalyst.command.*</code>, <code>chatalyst.bypass.*</code>...). You do not have to change anything in LuckPerms. The old names are never given by default, so a plugin or a check that asks for them by name should ask for the <code>mamori.*</code> node instead.</p>
+</div>
+<h2 id="records-and-detection"><a class="anchor" href="#records-and-detection" aria-hidden="true">#</a>Records and detection</h2>
+<p>Each of these ships off and has its own <code>Enabled</code> switch. They work with or without the staff suite.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Feature</th>
+<th>Where</th>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Container log</td>
+<td><code>Spy.Containers</code> in <code>staff.yml</code></td>
+<td><code>/containerlog [player] [count|date]</code></td>
+<td>Chests and mechanisms used, with coordinates and a button to teleport there.</td>
+</tr>
+<tr>
+<td>Combat log</td>
+<td><code>Spy.Combat</code> in <code>staff.yml</code></td>
+<td><code>/combatlog [player...] [count|date]</code></td>
+<td>Who started each fight and who killed whom.</td>
+</tr>
+<tr>
+<td>Staff security</td>
+<td><code>Staff_Security</code> in <code>staff.yml</code></td>
+<td>(none)</td>
+<td>Copies the sensitive commands of the staff to the console and, with <a href="../../hashi/en/discord-bot">Hashi</a>, to the private staff channel.</td>
+</tr>
+<tr>
+<td>Staff item audit</td>
+<td><code>Staff_Item_Audit</code> in <code>detection.yml</code></td>
+<td><code>/itemaudit</code></td>
+<td>Items staff take from creative or give by command, who ends up with them, and gamemode changes.</td>
+</tr>
+<tr>
+<td>Item watch</td>
+<td><code>Item_Watch</code> in <code>detection.yml</code></td>
+<td><code>/itemwatch</code></td>
+<td>Absurd amounts, fast gains and impossible stacks: possible dupes.</td>
+</tr>
+<tr>
+<td>Autoclick</td>
+<td><code>Autoclick</code> in <code>detection.yml</code></td>
+<td><code>/autoclick</code></td>
+<td>Live clicks per second and how regular they are.</td>
+</tr>
+<tr>
+<td>X-ray</td>
+<td><code>Xray</code> in <code>detection.yml</code></td>
+<td><code>/xray</code></td>
+<td>See ores through stone, and a detector of suspicious mining. See <a href="staff-suite#x-ray">Staff suite</a>.</td>
+</tr>
+<tr>
+<td>Anti-exploit</td>
+<td><code>Anti_Exploit</code> in <code>detection.yml</code></td>
+<td><code>/antiexploit</code></td>
+<td>Known exploits and malformed packets.</td>
+</tr>
+</tbody></table></div>
+<p>The container and combat logs are written to Chatalyst&#39;s chat log, and staff see them live with Chatalyst&#39;s <code>/spy</code> (types <code>container</code> and <code>combat</code>). Without Chatalyst there is nowhere to write them.</p>
+<h2 id="without-chatalyst"><a class="anchor" href="#without-chatalyst" aria-hidden="true">#</a>Without Chatalyst</h2>
+<p>Mamori only needs Kaku. On its own it has everything that is moderation: mutes (a muted player cannot chat), warning points from <code>/warn</code>, the staff suite, the reports, the detection and the staff security trail.</p>
+<p>What comes from Chatalyst, the chat plugin, when it is installed next to it:</p>
+<ul>
+<li>warning points from the chat rules and the swear filter, and automatic mutes from the anti-spam;</li>
+<li>the container and combat logs (they need Chatalyst&#39;s chat log) and Chatalyst&#39;s <code>/spy</code>;</li>
+<li>the question in the main chat that opens a <a href="reports#support-requests">support request</a> (&quot;any admin?&quot;); <code>/support</code> itself is Mamori&#39;s;</li>
+<li>on a network, Chatalyst&#39;s proxy link, which carries <code>/support</code> between servers, the staff and player directories of every server and the punishment announcements;</li>
+<li>the staff channel (<code>/staffchat</code>) and the chat commands <code>/chatlock</code>, <code>/slowmode</code> and <code>/clearchat</code>.</li>
+</ul>
+<h2 id="coming-from-an-older-chatalyst"><a class="anchor" href="#coming-from-an-older-chatalyst" aria-hidden="true">#</a>Coming from an older Chatalyst</h2>
+<p>Older versions of Chatalyst had the staff moderation inside. The first time Mamori starts next to a <code>plugins/Chatalyst/</code> folder, it copies what you had there into <code>plugins/Mamori/</code>, in four parts:</p>
+<ul>
+<li><strong>detection</strong>: <code>Staff_Item_Audit</code>, <code>Item_Watch</code>, <code>Autoclick</code>, <code>Xray</code> and <code>Anti_Exploit</code> to <code>detection.yml</code>, and <code>Staff_Security</code> with <code>Spy.Containers</code> and <code>Spy.Combat</code> to <code>staff.yml</code>, plus the old item audit logs;</li>
+<li><strong>reports</strong>: <code>Reports</code> and <code>Dynmap</code> to <code>reports.yml</code>;</li>
+<li><strong>staff</strong>: <code>Mute</code>, <code>Warning_Points</code>, <code>Staff_Moderation</code> and <code>Staff_Activity</code> to <code>staff.yml</code>, with the service hours (<code>staff-activity.json</code>);</li>
+<li><strong>network</strong>: the support desk, <code>Staff_Mentions.Priority</code> and <code>Staff_Mentions.Private_Chat</code>, from <code>network.yml</code> to <code>staff.yml</code>. The rest of <code>Staff_Mentions</code> (whether the question is detected, which words) stays in Chatalyst&#39;s <code>network.yml</code>.</li>
+</ul>
+<p>With each part come the texts you had changed in <code>plugins/Chatalyst/lang/</code> (only the lines that differ from the factory ones, including the help line of each command and the description of each permission), and the permissions written in those settings are renamed to their <code>mamori.*</code> node. Commands written as <code>chatalyst:ban</code> become <code>mamori:ban</code>; Chatalyst does the same in its own aliases, rules and welcome commands when it updates. Your data does not move: bans, mutes, warnings and history are the same records, read by Mamori now.</p>
+<p>Nothing is removed from <code>plugins/Chatalyst/</code>. From then on Mamori only reads its own folder, so make your changes in <code>plugins/Mamori/</code>.</p>
+<p>Mamori leaves one small marker file per part in <code>plugins/Mamori/</code> (<code>.imported-detection-from-chatalyst</code>, <code>.imported-reports-from-chatalyst</code>, <code>.imported-staff-from-chatalyst</code>, <code>.imported-network-from-chatalyst</code>; or <code>.chatalyst-&lt;part&gt;-import-pending</code> while a part is still to be retried). You never have to create, edit or delete them. If a part fails, for example because your old <code>moderation.yml</code> has a YAML error, the console says which file and Mamori starts with its factory copy for now. Fix the file in <code>plugins/Chatalyst/</code> and restart to try again. If Chatalyst already set the broken file aside (<code>moderation.yml.broken-&lt;date&gt;.bak</code>) and wrote a fresh one, Mamori waits for that copy: fix it, or delete it to start with Mamori&#39;s defaults. See <a href="../../kaku/en/upgrading#the-import-marks">Updating</a>.</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Update Chatalyst too. If an old Chatalyst that still has the staff moderation is running next to Mamori, Mamori does not start its own copy of the same parts (two of them would fight over the same bans), and <code>/mamori status</code> says so. Those parts are not imported yet either: the old Chatalyst is still using them, so Mamori copies them on the first start with the new Chatalyst, with whatever you changed in the meantime.</p>
+</div>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>Mamori moderates the server where it is installed. On a network, install it on every server; punishments are announced across the network through Chatalyst&#39;s proxy link.</li>
+<li><code>/mamori reload</code> does not touch Chatalyst, and <code>/chatalyst reload</code> does not touch Mamori. <code>/kaku reload all</code> reloads both.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-next" href="punishments"><span>Next</span><strong>Mutes, bans &amp; warnings</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"mamori","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

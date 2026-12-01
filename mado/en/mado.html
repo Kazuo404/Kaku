@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="mado">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Mado (web panel) · Mado Docs</title>
+  <meta name="description" content="Mado is the web panel plugin of the family. Staff run the server from a browser, it needs only Kaku, and it has its own folder and its own config.yml.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/mado/en/mado">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/mado/en/mado">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/mado/es/mado">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/mado/en/mado">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Mado Docs">
+  <meta property="og:title" content="Mado (web panel)">
+  <meta property="og:description" content="Mado is the web panel plugin of the family. Staff run the server from a browser, it needs only Kaku, and it has its own folder and its own config.yml.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/mado/en/mado.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/mado/MADO_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#A0D8EF;--brand-deep:#35677D;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../mado/en/" aria-label="Mado Docs">
+        <img class="brand-lockup" src="../../theme/brands/mado/MADO_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/mado" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Mado</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../mado/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Mado</p><a class="nav-link is-active" aria-current="page" href="mado">Mado (web panel)</a><a class="nav-link" href="web-panel">Web panel</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#what-it-needs">What it needs</a></li><li class="toc-h2"><a href="#install">Install</a></li><li class="toc-h2"><a href="#its-files">Its files</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#without-chatalyst">Without Chatalyst</a></li><li class="toc-h2"><a href="#coming-from-an-older-chatalyst">Coming from an older Chatalyst</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Mado</p><h1>Mado (web panel)</h1><p class="lead">Mado is the web panel plugin of the family. Staff run the server from a browser, it needs only Kaku, and it has its own folder and its own config.yml.</p></header>
+<article class="prose">
+<p>Mado (窓, &quot;window&quot;) is the web panel of the family: a window onto your server that staff open from a browser or a phone, without joining the game. They see who is online, read the chat live, check a player&#39;s history, mute, kick, ban and, if you allow it, turn features on and off. The full guide, with sign-in, permissions and how to open it to your staff, is on <a href="web-panel">Web panel</a>.</p>
+<p>Mado is its own jar (<code>Mado-&lt;version&gt;.jar</code>) with its own folder, <code>plugins/Mado/</code>. It needs <strong>Kaku</strong>, the free core, and does <strong>not</strong> need Chatalyst. It ships with the panel <strong>off</strong>.</p>
+<h2 id="what-it-needs"><a class="anchor" href="#what-it-needs" aria-hidden="true">#</a>What it needs</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Requirement</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Kaku</td>
+<td>Required and free. Download it from the <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">latest release</a>. The same Kaku serves every plugin of the family.</td>
+</tr>
+<tr>
+<td>Mamori</td>
+<td>Not required. With it, the moderation plugin of the family, the panel also mutes, warns and freezes, and shows history, notes and reports. See <a href="#without-chatalyst">Without Chatalyst</a>.</td>
+</tr>
+<tr>
+<td>Chatalyst</td>
+<td>Not required. With it the panel follows the chat and the staff chat of the chat plugin. When it is installed, its <code>config.yml</code> decides the language for the whole family.</td>
+</tr>
+<tr>
+<td>LuckPerms</td>
+<td>Recommended. It lets the panel check the rank of a staff member who is not in game. See <a href="web-panel#losing-a-rank">Losing a rank</a>.</td>
+</tr>
+<tr>
+<td>Hashi (the Discord bot)</td>
+<td>Only for signing in with Discord. See <a href="web-panel#without-joining-the-game">Without joining the game</a>.</td>
+</tr>
+</tbody></table></div>
+<p>If Kaku is missing, the server still loads Mado, which writes a notice to the console with the download link and turns itself off. Its command is not registered. See <a href="../../kaku/en/troubleshooting#chatalyst-does-not-start-and-the-console-names-kaku">Common problems</a>.</p>
+<h2 id="install"><a class="anchor" href="#install" aria-hidden="true">#</a>Install</h2>
+<ol>
+<li>Stop the server.</li>
+<li>Put <code>Kaku-&lt;version&gt;.jar</code> in <code>plugins/</code> if it is not there yet.</li>
+<li>Put <code>Mado-&lt;version&gt;.jar</code> in <code>plugins/</code>. If you use Chatalyst, it goes there too.</li>
+<li>Start the server. The console shows the Mado banner after the Kaku one, and Mado creates <code>plugins/Mado/</code>.</li>
+<li>Open <code>plugins/Mado/config.yml</code>, set <code>Panel.Enabled: true</code> and run <code>/mado reload</code>. A <code>[Panel]</code> line in the console tells you the address it listens on (the banner shows it too, from the next start).</li>
+</ol>
+<h2 id="its-files"><a class="anchor" href="#its-files" aria-hidden="true">#</a>Its files</h2>
+<p>Everything Mado reads lives in <code>plugins/Mado/</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it holds</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yml</code></td>
+<td><code>Locale</code> and <code>Auto_Detect_Language</code> (only used when Chatalyst is not installed) and the whole <code>Panel</code> section: switch, address and port, sessions, Discord sign-in, the service token and the textures. Every option is explained on <a href="web-panel#turning-it-on">Web panel</a>.</td>
+</tr>
+<tr>
+<td><code>lang/</code></td>
+<td>Mado&#39;s texts, one file per language (<code>en_US.yml</code>, <code>es_ES.yml</code>).</td>
+</tr>
+<tr>
+<td><code>panel-audit.log</code></td>
+<td>The activity log: who signed in, from where and what they did. It is written by the panel; <code>panel-audit.old.log</code> is the previous one after it rotates.</td>
+</tr>
+<tr>
+<td><code>panel-textures/</code></td>
+<td>The Mojang textures, if you turned on <code>Panel.Textures.Download</code>. See <a href="web-panel#real-textures">Real textures</a>.</td>
+</tr>
+</tbody></table></div>
+<p>After editing <code>config.yml</code> or <code>lang/</code>, run <code>/mado reload</code> (or <code>/kaku reload mado</code>). <code>/chatalyst reload</code> does not reload Mado.</p>
+<p>The <strong>&quot;Reload configuration&quot; button</strong> of the panel reloads the whole family, like <code>/kaku reload all</code>: Kaku, then each installed plugin and Mado last, with or without Chatalyst. It answers with one line per plugin (reloaded, failed with the reason, nothing to reload, not running). It needs <code>mado.admin</code> or <code>kaku.admin</code>. See <a href="../../kaku/en/family#reloading">Manage the family</a>.</p>
+<p><code>/mado reload</code> also starts or stops the panel to match <code>Panel.Enabled</code>, and restarts it if you changed <code>Bind</code> or <code>Port</code> (sessions that were open are closed in that case). Most of the rest, such as <code>Allowed_IPs</code>, <code>Allow_Console</code> or <code>Service_Token</code>, applies without closing anyone&#39;s session. The exceptions are <code>Panel.Trust_Forwarded_For</code> and <code>Panel.Textures.Download</code>: they are read only when the panel starts, so restart the server (or set <code>Panel.Enabled: false</code>, run <code>/mado reload</code>, set it back to <code>true</code> and reload again).</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Locale: en_US
+Auto_Detect_Language: true
+
+Panel:
+  Enabled: false
+  Bind: &quot;127.0.0.1&quot;
+  Port: 8765</code></pre></div>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/mado reload</code></td>
+<td><code>mado.admin</code> (op)</td>
+<td>Reloads Mado&#39;s <code>config.yml</code>, texts and web panel.</td>
+</tr>
+<tr>
+<td><code>/mado panel</code></td>
+<td><code>mado.panel</code> (op)</td>
+<td>Gives a staff member a one-time code to sign in. It works with only Kaku and Mado installed.</td>
+</tr>
+<tr>
+<td><code>/mado panel logout</code> (also <code>salir</code>)</td>
+<td><code>mado.panel</code> (op)</td>
+<td>Closes that staff member&#39;s panel sessions.</td>
+</tr>
+<tr>
+<td><code>/chatalyst panel</code> (<code>/chatalyst web</code>, <code>/chatalyst webpanel</code>), <code>/chatalyst panel logout</code></td>
+<td><code>mado.panel</code> (op)</td>
+<td>The same two things, for servers that have Chatalyst: it hands the request to Mado.</td>
+</tr>
+</tbody></table></div>
+<p>The panel&#39;s permissions are Mado&#39;s own: <code>mado.panel</code> and <code>mado.panel.&lt;x&gt;</code> (kick, ban, mute, warn, freeze, history, notes, staffchat, broadcast, invsee, reports, live, alerts, audit, features, offline, console). The full table, with what each one shows, is on <a href="web-panel#who-sees-what">Web panel</a>.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The panel was born inside Chatalyst. Its old node names (<code>chatalyst.panel</code>, <code>chatalyst.panel.live</code>...) still work, and so do the nodes of <a href="../../mamori/en/mamori">Mamori</a>, the moderation plugin, that a rank may already have (<code>mamori.command.kick</code>, or its old name <code>chatalyst.command.kick</code>, lets you kick from the panel). You do not have to change anything in LuckPerms.</p>
+</div>
+<h2 id="without-chatalyst"><a class="anchor" href="#without-chatalyst" aria-hidden="true">#</a>Without Chatalyst</h2>
+<p>Mado only needs Kaku. On its own it shows the players, the live chat, the live view and the console (if you allow it), and staff can:</p>
+<ul>
+<li>kick, ban and unban (Mado uses Paper&#39;s own ban list);</li>
+<li>write in staff chat (it reaches whoever has <code>mado.panel.staffchat</code>) and send announcements;</li>
+<li>sign in with <code>/mado panel</code> in game.</li>
+</ul>
+<p>Mutes, warnings, freeze, history, notes and reports need <a href="../../mamori/en/mamori">Mamori</a>, the moderation plugin of the family. Until there is one, those buttons and cards are not shown. Signing in with Discord needs the family&#39;s Discord bot (Hashi) and linked accounts. <code>Locale</code> and <code>Auto_Detect_Language</code> in Mado&#39;s <code>config.yml</code> decide the language.</p>
+<p>When Chatalyst and Mamori are installed next to it, they load first, Mado picks up what they publish and the panel&#39;s moderation goes through Mamori&#39;s commands, with nothing to set.</p>
+<h2 id="coming-from-an-older-chatalyst"><a class="anchor" href="#coming-from-an-older-chatalyst" aria-hidden="true">#</a>Coming from an older Chatalyst</h2>
+<p>Older versions of Chatalyst had the web panel inside. The first time Mado starts next to a <code>plugins/Chatalyst/</code> folder, it copies what you had there into <code>plugins/Mado/</code>, and the console says so:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Imported what you had set up for the web panel in plugins/Chatalyst into plugins/Mado: Panel (config.yml), language (config.yml), panel-audit.log, panel-textures, texts in 1 language file(s). Nothing was removed from plugins/Chatalyst; from now on Mado only reads its own folder.</code></pre></div>
+<p>What the line can list:</p>
+<ul>
+<li><strong>Panel</strong> and <strong>language</strong>: the <code>Panel</code> section of Chatalyst&#39;s <code>config.yml</code> (or of <code>moved-out.yml</code> on a server from a very old version), with <code>Locale</code> and <code>Auto_Detect_Language</code>, on top of Mado&#39;s <code>config.yml</code>, which keeps its comments. The service token and the Discord secret travel as they are and are never shown in the log.</li>
+<li><strong>panel-audit.log</strong> and <strong>panel-textures</strong>: the activity log (and its rotated copy) and the textures you already downloaded, so Mado does not ask Mojang for them again. Only what is missing is copied.</li>
+<li><strong>texts in N language file(s)</strong>: the <code>panel</code> texts you had changed in <code>plugins/Chatalyst/lang/</code>, only the lines that differ from the factory ones.</li>
+</ul>
+<p>Nothing is removed from <code>plugins/Chatalyst/</code>. From then on Mado only reads its own folder, so make your changes in <code>plugins/Mado/config.yml</code>. Chatalyst no longer reads its old <code>Panel</code> section and its <code>panel-audit.log</code>; you can delete them once Mado has imported them.</p>
+<p>Mado leaves a small marker file in <code>plugins/Mado/</code> to remember how the import went (<code>.imported-from-chatalyst</code> when it finished, <code>.chatalyst-import-pending</code> while a part is still to be retried). You never have to create, edit or delete it. If a part fails, for example because your old <code>config.yml</code> has a YAML error, the console says which file and Mado starts with its factory copy for now. Fix the file in <code>plugins/Chatalyst/</code> and restart to try again. The marks are explained in <a href="../../kaku/en/upgrading#the-import-marks">Updating</a>.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>The panel runs on the server where Mado is installed. It does not join several servers into one view.</li>
+<li>Staff sign in with <code>/mado panel</code> (or <code>/chatalyst panel</code> if you have Chatalyst).</li>
+<li><code>/chatalyst reload</code> does not touch Mado, and <code>/mado reload</code> does not touch Chatalyst. <code>/kaku reload all</code> (and the panel&#39;s button) reloads both.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-next" href="web-panel"><span>Next</span><strong>Web panel</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"mado","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

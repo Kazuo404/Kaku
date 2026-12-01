@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>FAQ · Kaku Docs</title>
+  <meta name="description" content="Short answers to the questions server owners ask before and after installing Chatalyst.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/faq">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/faq">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/faq">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/faq">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="FAQ">
+  <meta property="og:description" content="Short answers to the questions server owners ask before and after installing Chatalyst.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/faq.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/faq" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Getting started</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link" href="family">Manage the family</a><a class="nav-link" href="upgrading">Updating</a><a class="nav-link" href="privacy">Privacy</a><a class="nav-link is-active" aria-current="page" href="faq">FAQ</a><a class="nav-link" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#does-it-work-on-spigot">Does it work on Spigot?</a></li><li class="toc-h2"><a href="#which-minecraft-and-java-versions">Which Minecraft and Java versions?</a></li><li class="toc-h2"><a href="#do-i-need-the-other-plugins-of-the-family">Do I need the other plugins of the family?</a></li><li class="toc-h2"><a href="#do-i-need-placeholderapi-or-luckperms">Do I need PlaceholderAPI or LuckPerms?</a></li><li class="toc-h2"><a href="#can-i-keep-my-current-chat-plugin">Can I keep my current chat plugin?</a></li><li class="toc-h2"><a href="#does-it-replace-essentialsx">Does it replace EssentialsX?</a></li><li class="toc-h2"><a href="#why-are-so-many-features-off">Why are so many features off?</a></li><li class="toc-h2"><a href="#can-i-use-my-own-colors">Can I use my own colors?</a></li><li class="toc-h2"><a href="#can-i-moderate-from-a-browser">Can I moderate from a browser?</a></li><li class="toc-h2"><a href="#is-it-in-my-language">Is it in my language?</a></li><li class="toc-h2"><a href="#do-bedrock-players-geyser-see-it-correctly">Do Bedrock players (Geyser) see it correctly?</a></li><li class="toc-h2"><a href="#does-it-work-on-a-network">Does it work on a network?</a></li><li class="toc-h2"><a href="#will-it-slow-my-server-down">Will it slow my server down?</a></li><li class="toc-h2"><a href="#does-it-send-data-anywhere">Does it send data anywhere?</a></li><li class="toc-h2"><a href="#is-kagi-the-same-as-the-discord-bot-in-chatalyst">Is Kagi the same as the Discord bot in Chatalyst?</a></li><li class="toc-h2"><a href="#where-do-i-get-help">Where do I get help?</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Getting started</p><h1>FAQ</h1><p class="lead">Short answers to the questions server owners ask before and after installing Chatalyst.</p></header>
+<article class="prose">
+<p>Quick answers to common questions. For problems with a clear symptom, see <a href="troubleshooting">Common problems</a>.</p>
+<h2 id="does-it-work-on-spigot"><a class="anchor" href="#does-it-work-on-spigot" aria-hidden="true">#</a>Does it work on Spigot?</h2>
+<p>No. Chatalyst uses Paper features, so it needs Paper, Purpur or Folia. See <a href="compatibility">Compatibility &amp; conflicts</a>.</p>
+<h2 id="which-minecraft-and-java-versions"><a class="anchor" href="#which-minecraft-and-java-versions" aria-hidden="true">#</a>Which Minecraft and Java versions?</h2>
+<p>Minecraft 1.21.1 to 26.3. Use Java 21 for 1.21.1 to 1.21.11, and Java 25 for 26.1 and newer.</p>
+<h2 id="do-i-need-the-other-plugins-of-the-family"><a class="anchor" href="#do-i-need-the-other-plugins-of-the-family" aria-hidden="true">#</a>Do I need the other plugins of the family?</h2>
+<p>Only Kaku, the free core that every plugin of the family runs on. Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi and Kazari are separate jars: add only the ones you want, in any combination. See <a href="install">Install in 5 minutes</a> and <a href="family">Manage the family</a>.</p>
+<h2 id="do-i-need-placeholderapi-or-luckperms"><a class="anchor" href="#do-i-need-placeholderapi-or-luckperms" aria-hidden="true">#</a>Do I need PlaceholderAPI or LuckPerms?</h2>
+<p>No, both are optional. With LuckPerms, ranks and their colors appear in chat automatically. PlaceholderAPI adds <code>%placeholders%</code> from other plugins. The default format uses <code>%luckperms_prefix%</code>; without PlaceholderAPI, swap it for <code>{player_prefix}</code>.</p>
+<h2 id="can-i-keep-my-current-chat-plugin"><a class="anchor" href="#can-i-keep-my-current-chat-plugin" aria-hidden="true">#</a>Can I keep my current chat plugin?</h2>
+<p>Use only one plugin that formats chat, or they will fight over each message. Moderation and other plugins are fine. See <a href="compatibility">Compatibility &amp; conflicts</a>.</p>
+<h2 id="does-it-replace-essentialsx"><a class="anchor" href="#does-it-replace-essentialsx" aria-hidden="true">#</a>Does it replace EssentialsX?</h2>
+<p>No. It works next to EssentialsX. Chatalyst loads first and takes the chat commands it provides (<code>/msg</code>, <code>/nick</code>, <code>/me</code>...); EssentialsX keeps everything else. Mail lives at <code>/inbox</code> so it never clashes with Essentials&#39; <code>/mail</code>.</p>
+<h2 id="why-are-so-many-features-off"><a class="anchor" href="#why-are-so-many-features-off" aria-hidden="true">#</a>Why are so many features off?</h2>
+<p>On purpose. A new install only turns on the chat and its protections, so your server runs only what you use. <code>/cht features</code> lists the extras and how to turn each one on. See <a href="../../chatalyst/en/features">Turn on extras</a>.</p>
+<h2 id="can-i-use-my-own-colors"><a class="anchor" href="#can-i-use-my-own-colors" aria-hidden="true">#</a>Can I use my own colors?</h2>
+<p>Yes. The shipped messages use the normal Minecraft colors so they fit any server. Change them in the files, with color names, hex colors or gradients. Start with <a href="../../chatalyst/en/first-chat">Your first chat</a>.</p>
+<h2 id="can-i-moderate-from-a-browser"><a class="anchor" href="#can-i-moderate-from-a-browser" aria-hidden="true">#</a>Can I moderate from a browser?</h2>
+<p>Yes, with the <a href="../../mado/en/web-panel">web panel</a>, which is the <a href="../../mado/en/mado">Mado</a> plugin. It ships off.</p>
+<h2 id="is-it-in-my-language"><a class="anchor" href="#is-it-in-my-language" aria-hidden="true">#</a>Is it in my language?</h2>
+<p>Every message is translated to each player&#39;s Minecraft language when a language file exists. English and Spanish are included; you can add more. See <a href="localization">Languages &amp; messages</a>.</p>
+<h2 id="do-bedrock-players-geyser-see-it-correctly"><a class="anchor" href="#do-bedrock-players-geyser-see-it-correctly" aria-hidden="true">#</a>Do Bedrock players (Geyser) see it correctly?</h2>
+<p>Yes. Menus have no filler items, which keeps them clean on touch screens, and animated rank tags (part of <a href="../../kanban/en/kanban">Kanban</a>) fall back to the plain tag for Bedrock players.</p>
+<h2 id="does-it-work-on-a-network"><a class="anchor" href="#does-it-work-on-a-network" aria-hidden="true">#</a>Does it work on a network?</h2>
+<p>Yes. Chat channels, <a href="../../chatalyst/en/private-messages#across-servers">private messages</a>, staff tools, mail and moderation can be shared across servers through Velocity or BungeeCord, Redis and MySQL. See <a href="network">Proxy &amp; Redis networks</a>.</p>
+<h2 id="will-it-slow-my-server-down"><a class="anchor" href="#will-it-slow-my-server-down" aria-hidden="true">#</a>Will it slow my server down?</h2>
+<p>Chatalyst does its work off the main thread wherever it can and only runs the features you turn on. <code>/cht perf</code> shows a live snapshot. See <a href="performance">Performance</a>.</p>
+<h2 id="does-it-send-data-anywhere"><a class="anchor" href="#does-it-send-data-anywhere" aria-hidden="true">#</a>Does it send data anywhere?</h2>
+<p>Bought on BuiltByBit: nothing to the author; the license and update checks go to BuiltByBit, and some optional features contact their own services (see <a href="privacy">Privacy</a>). With a key issued by the author: a license notice with the key id, server address, versions and similar server details, never players, chat or files. See <a href="../../chatalyst/en/license">License &amp; activation</a> and <a href="privacy">Privacy</a>.</p>
+<h2 id="is-kagi-the-same-as-the-discord-bot-in-chatalyst"><a class="anchor" href="#is-kagi-the-same-as-the-discord-bot-in-chatalyst" aria-hidden="true">#</a>Is Kagi the same as the Discord bot in Chatalyst?</h2>
+<p>No. The bot of the family, Hashi, is one you create for your own community. See <a href="../../hashi/en/discord-bot">Discord bot</a>. Kagi is the support bot of the <a href="https://discord.gg/uWTNeBmMT3" rel="noopener">Kazuo Community Discord</a>: it handles tickets and author-issued licenses, is not part of the plugin and never connects to your server.</p>
+<h2 id="where-do-i-get-help"><a class="anchor" href="#where-do-i-get-help" aria-hidden="true">#</a>Where do I get help?</h2>
+<p>On the Discord community: <a href="https://discord.gg/uWTNeBmMT3" rel="noopener">https://discord.gg/uWTNeBmMT3</a>.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="privacy"><span>Previous</span><strong>Privacy</strong></a><a class="pager-next" href="troubleshooting"><span>Next</span><strong>Common problems</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

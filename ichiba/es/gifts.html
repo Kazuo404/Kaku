@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="ichiba">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Regalos · Docs de Ichiba</title>
+  <meta name="description" content="Cajas de regalo que se abren con clic derecho y dan un premio al azar por peso, con las probabilidades reales en el objeto y exportables a kits de otros plugins.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/ichiba/es/gifts">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/ichiba/en/gifts">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/ichiba/es/gifts">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/ichiba/en/gifts">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Ichiba">
+  <meta property="og:title" content="Regalos">
+  <meta property="og:description" content="Cajas de regalo que se abren con clic derecho y dan un premio al azar por peso, con las probabilidades reales en el objeto y exportables a kits de otros plugins.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/ichiba/es/gifts.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/ichiba/ICHIBA_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F8B500;--brand-deep:#795609;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../ichiba/es/" aria-label="Docs de Ichiba">
+        <img class="brand-lockup" src="../../theme/brands/ichiba/ICHIBA_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/gifts" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Ichiba</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../ichiba/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Ichiba</p><a class="nav-link" href="ichiba">Ichiba (mercado y economía)</a><a class="nav-link" href="economy">Ranking de dinero</a><a class="nav-link" href="market">Mercado e intercambios</a><a class="nav-link" href="rentals">Alquileres</a><a class="nav-link is-active" aria-current="page" href="gifts">Regalos</a><a class="nav-link" href="store">Tienda, rangos y Tebex</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#como-se-activa">Cómo se activa</a></li><li class="toc-h2"><a href="#configuracion">Configuración</a></li><li class="toc-h3"><a href="#general">General</a></li><li class="toc-h3"><a href="#tipos-de-caja">Tipos de caja</a></li><li class="toc-h3"><a href="#el-peso-no-es-un-porcentaje">El peso no es un porcentaje</a></li><li class="toc-h3"><a href="#meter-cajas-en-otros-plugins">Meter cajas en otros plugins</a></li><li class="toc-h2"><a href="#comandos-y-permisos">Comandos y permisos</a></li><li class="toc-h2"><a href="#si-lo-usabas-dentro-de-chatalyst">Si lo usabas dentro de Chatalyst</a></li><li class="toc-h2"><a href="#limites">Límites</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Ichiba</p><h1>Regalos</h1><p class="lead">Cajas de regalo que se abren con clic derecho y dan un premio al azar por peso, con las probabilidades reales en el objeto y exportables a kits de otros plugins.</p></header>
+<article class="prose">
+<p>Una caja de regalo es una cabeza decorada que el jugador abre con clic derecho para llevarse un premio al azar. Cada tipo de caja (cobre, hierro, oro, esmeralda, diamante) tiene su propia tabla de premios. Las cajas pueden salir de cualquier sitio: un comando, un kit, un sorteo, una compra en la tienda.</p>
+<p>El objeto dice la verdad: su lore lista todos los premios posibles con su porcentaje real, calculado por el plugin.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Las cajas de regalo son parte de <strong>Ichiba</strong>, otro plugin de la familia con su propio jar. Ichiba necesita <strong>Kaku</strong>, el core gratuito, y no necesita Chatalyst. Su configuración está en <code>plugins/Ichiba/</code> y se recarga con <code>/ichiba reload</code>, no con <code>/chatalyst reload</code>.</p>
+</div>
+<h2 id="como-se-activa"><a class="anchor" href="#como-se-activa" aria-hidden="true">#</a>Cómo se activa</h2>
+<p>Las cajas de regalo son un extra opcional y vienen apagadas, con cinco tipos listos para usar. Pon <code>Enabled: true</code> y ejecuta <code>/ichiba reload</code>. La configuración está en <code>plugins/Ichiba/gifts.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Gifts:
+  Enabled: false
+  Command: &quot;caja&quot;
+  Command_Aliases:
+    - &quot;cajas&quot;
+    - &quot;giftbox&quot;
+
+  # Escribe en el lore lo que puede salir, con su probabilidad real.
+  Show_Contents: true
+
+  Max_Listed: 8
+
+  Announce: true
+
+  # Sonido al abrir. Vacío = en silencio.
+  Sound: ENTITY_PLAYER_LEVELUP</code></pre></div>
+<p>Reparte una caja con <code>/caja dar &lt;jugador&gt; &lt;tipo&gt; [cantidad]</code>.</p>
+<h2 id="configuracion"><a class="anchor" href="#configuracion" aria-hidden="true">#</a>Configuración</h2>
+<h3 id="general"><a class="anchor" href="#general" aria-hidden="true">#</a>General</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Enciende las cajas de regalo.</td>
+</tr>
+<tr>
+<td><code>Command</code></td>
+<td><code>caja</code></td>
+<td>El nombre del comando.</td>
+</tr>
+<tr>
+<td><code>Command_Aliases</code></td>
+<td><code>cajas</code>, <code>giftbox</code></td>
+<td>Nombres extra. Si otro plugin ya tiene un nombre, se salta.</td>
+</tr>
+<tr>
+<td><code>Show_Contents</code></td>
+<td><code>true</code></td>
+<td>Lista en el lore los premios posibles y sus probabilidades. Con <code>false</code> es una sorpresa.</td>
+</tr>
+<tr>
+<td><code>Max_Listed</code></td>
+<td><code>8</code></td>
+<td>Premios listados antes de resumir con «y N cosas más».</td>
+</tr>
+<tr>
+<td><code>Announce</code></td>
+<td><code>true</code></td>
+<td>Le dice al jugador por el chat qué le ha tocado.</td>
+</tr>
+<tr>
+<td><code>Sound</code></td>
+<td><code>ENTITY_PLAYER_LEVELUP</code></td>
+<td>Sonido al abrir una caja. Vacío = en silencio.</td>
+</tr>
+</tbody></table></div>
+<h3 id="tipos-de-caja"><a class="anchor" href="#tipos-de-caja" aria-hidden="true">#</a>Tipos de caja</h3>
+<p>Cada tipo está dentro de <code>Gift_Tiers</code>. Esta es la caja de cobre de fábrica:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Gift_Tiers:
+
+  cobre:
+    Name: &quot;Copper Gift&quot;
+    Name_es: &quot;Regalo de Cobre&quot;
+    Order: 1
+    Color: &quot;#CD7F32&quot;
+    Glow: true
+    Texture: &quot;74300a5f8111753fb9e224d60e46d46fbb03cf3f0974b3dee43887ea5ff01fcb&quot;
+    Description:
+      - &quot;&lt;gray&gt;The first rung. Supplies, not treasure.&quot;
+    Description_es:
+      - &quot;&lt;gray&gt;El primer escalón. Suministros, no tesoro.&quot;
+    Rewards:
+      - { Weight: 25, Material: COOKED_BEEF, Amount: 8-16, Label: &quot;Cooked beef&quot;, Label_es: &quot;Filetes&quot; }
+      - { Weight: 25, Material: COAL, Amount: 8-24, Label: &quot;Coal&quot;, Label_es: &quot;Carbón&quot; }
+      - { Weight: 18, Material: IRON_INGOT, Amount: 2-5, Label: &quot;Iron&quot;, Label_es: &quot;Hierro&quot; }
+      - { Weight: 15, Material: COPPER_INGOT, Amount: 8-16, Label: &quot;Copper&quot;, Label_es: &quot;Cobre&quot; }
+      - { Weight: 10, Material: EXPERIENCE_BOTTLE, Amount: 4-8, Label: &quot;Bottles o' Enchanting&quot;, Label_es: &quot;Botellas de experiencia&quot; }
+      - { Weight: 7, Material: GOLD_INGOT, Amount: 1-3, Label: &quot;Gold&quot;, Label_es: &quot;Oro&quot; }</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Name</code> / <code>Name_es</code></td>
+<td>Nombre de la caja por idioma.</td>
+</tr>
+<tr>
+<td><code>Order</code></td>
+<td>Posición en la lista.</td>
+</tr>
+<tr>
+<td><code>Color</code></td>
+<td>Color del nombre y de los títulos del lore.</td>
+</tr>
+<tr>
+<td><code>Glow</code></td>
+<td>Brillo de encantamiento.</td>
+</tr>
+<tr>
+<td><code>Texture</code></td>
+<td>Textura de la cabeza: el valor base64 completo o solo el hash de <code>textures.minecraft.net</code>.</td>
+</tr>
+<tr>
+<td><code>Description</code> / <code>Description_es</code></td>
+<td>Líneas del lore.</td>
+</tr>
+<tr>
+<td><code>Rewards</code></td>
+<td>La tabla de premios.</td>
+</tr>
+</tbody></table></div>
+<p>Cada premio puede llevar <code>Weight</code>, <code>Material</code>, <code>Amount</code> (un número o un rango como <code>8-16</code>), <code>Label</code> / <code>Label_es</code> (cómo se nombra en el lore) y, si quieres un objeto especial, <code>Name</code>, <code>Lore</code>, <code>Enchantments</code> y <code>Glow</code>.</p>
+<h3 id="el-peso-no-es-un-porcentaje"><a class="anchor" href="#el-peso-no-es-un-porcentaje" aria-hidden="true">#</a>El peso no es un porcentaje</h3>
+<p><code>Weight: 25</code> no significa 25 %. Cada premio se sortea contra la suma de los pesos de su caja, así que puedes añadir uno sin recalcular los demás. El porcentaje real lo calcula el plugin y lo escribe en el objeto. <code>Weight: 0</code> deja un premio escrito pero que nunca sale, útil para un premio de temporada.</p>
+<p>El premio se sortea al abrir la caja, no al fabricarla. Por eso, si retocas una tabla, también cambia lo que darán las cajas que ya están en los cofres de los jugadores.</p>
+<h3 id="meter-cajas-en-otros-plugins"><a class="anchor" href="#meter-cajas-en-otros-plugins" aria-hidden="true">#</a>Meter cajas en otros plugins</h3>
+<p>Una caja es una cabeza con perfil y una marca interna, y eso no se puede escribir a mano en la configuración de otro plugin. <code>/caja exportar &lt;tipo&gt; [cantidad]</code> la guarda, serializada por Bukkit, en <code>plugins/Ichiba/exports/gift-&lt;tipo&gt;.yml</code>, lista para pegarla en un kit (por ejemplo de AdvancedKits) y que además se vea en su vista previa.</p>
+<h2 id="comandos-y-permisos"><a class="anchor" href="#comandos-y-permisos" aria-hidden="true">#</a>Comandos y permisos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Permiso (por defecto)</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/caja</code> (<code>/cajas</code>, <code>/giftbox</code>)</td>
+<td><code>ichiba.command.gift</code> (true)</td>
+<td>Lista los tipos de caja y cuántos premios tiene cada uno. <code>/caja lista</code> (o <code>/caja list</code>) hace lo mismo.</td>
+</tr>
+<tr>
+<td><code>/caja dar &lt;jugador&gt; &lt;tipo&gt; [cantidad]</code></td>
+<td><code>ichiba.command.gift.admin</code> (op)</td>
+<td>Da cajas a un jugador conectado (de 1 a 64).</td>
+</tr>
+<tr>
+<td><code>/caja exportar &lt;tipo&gt; [cantidad]</code></td>
+<td><code>ichiba.command.gift.admin</code> (op)</td>
+<td>Exporta una caja a un archivo.</td>
+</tr>
+<tr>
+<td><code>/ichiba reload</code></td>
+<td><code>ichiba.admin</code> (op)</td>
+<td>Recarga la configuración y los textos de Ichiba.</td>
+</tr>
+</tbody></table></div>
+<p>También funcionan los subcomandos en inglés <code>give</code> y <code>export</code>. <code>/caja dar</code> y <code>/caja exportar</code> se pueden ejecutar también desde la consola, lo que viene bien para un paquete de Tebex, un sorteo o para montar un kit.</p>
+<p>Los nombres antiguos, con <code>chatalyst.</code> en vez de <code>ichiba.</code>, siguen valiendo, así que lo que ya concediste en LuckPerms sigue funcionando.</p>
+<h2 id="si-lo-usabas-dentro-de-chatalyst"><a class="anchor" href="#si-lo-usabas-dentro-de-chatalyst" aria-hidden="true">#</a>Si lo usabas dentro de Chatalyst</h2>
+<p>Las versiones anteriores de Chatalyst incluían las cajas de regalo. La primera vez que arranca, Ichiba copia tu <code>plugins/Chatalyst/gifts.yml</code> a <code>plugins/Ichiba/gifts.yml</code> tal cual, con tus comentarios, y tus textos <code>gift</code> de <code>plugins/Chatalyst/lang/</code> a <code>plugins/Ichiba/lang/</code>. No se borra nada de <code>plugins/Chatalyst/</code>. Desde entonces Ichiba solo lee su propia carpeta, así que haz tus cambios en <code>plugins/Ichiba/</code>.</p>
+<p>Las cajas que ya tienen los jugadores se siguen abriendo. Los archivos que exportaste antes se quedan en <code>plugins/Chatalyst/exports/</code>; los nuevos van a <code>plugins/Ichiba/exports/</code>.</p>
+<p>Los textos de las cajas se leen solo de <code>plugins/Ichiba/lang/</code>: una sección <code>gift</code> que se quede en <code>plugins/Chatalyst/lang/</code> se ignora, así que edita los textos en la carpeta de Ichiba. Si una parte de la importación falla, por ejemplo por un error de YAML en el archivo antiguo, Ichiba la reintenta en el siguiente arranque. Mira <a href="../../kaku/es/upgrading#las-marcas-de-la-importacion">Actualizar</a>.</p>
+<h2 id="limites"><a class="anchor" href="#limites" aria-hidden="true">#</a>Límites</h2>
+<ul>
+<li>Los premios son solo objetos. Para comandos, rangos o dinero, usa los <a href="../../matsuri/es/giveaways">Sorteos</a> o tu tienda.</li>
+<li>La caja se fabrica en el idioma de quien la recibe, porque el texto viaja dentro del objeto.</li>
+<li>Si el inventario del jugador está lleno, la caja cae a sus pies.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="rentals"><span>Anterior</span><strong>Alquileres</strong></a><a class="pager-next" href="store"><span>Siguiente</span><strong>Tienda, rangos y Tebex</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"ichiba","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

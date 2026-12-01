@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="chatalyst">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Private messages · Chatalyst Docs</title>
+  <meta name="description" content="Instant /msg and /reply between online players, even across a network, with ignore lists, a personal off switch, staff spy and a mail fallback.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/chatalyst/en/private-messages">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/chatalyst/en/private-messages">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/chatalyst/es/private-messages">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/chatalyst/en/private-messages">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chatalyst Docs">
+  <meta property="og:title" content="Private messages">
+  <meta property="og:description" content="Instant /msg and /reply between online players, even across a network, with ignore lists, a personal off switch, staff spy and a mail fallback.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/chatalyst/en/private-messages.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/chatalyst/CHATALYST_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#2CA9E1;--brand-deep:#005882;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../chatalyst/en/" aria-label="Chatalyst Docs">
+        <img class="brand-lockup" src="../../theme/brands/chatalyst/CHATALYST_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a>
+        <a class="language-switch" href="../es/private-messages" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Chat</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../chatalyst/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="overview">What is Chatalyst</a><a class="nav-link" href="first-chat">Your first chat</a><a class="nav-link" href="features">Turn on extras</a><a class="nav-link" href="license">License &amp; activation</a></div><div class="nav-group"><p class="nav-group-title">Chat</p><a class="nav-link" href="formats">Chat formats</a><a class="nav-link" href="channels">Channels</a><a class="nav-link" href="mentions">Mentions</a><a class="nav-link is-active" aria-current="page" href="private-messages">Private messages</a><a class="nav-link" href="nicknames">Colors &amp; nicknames</a><a class="nav-link" href="join-messages">Join, quit &amp; death messages</a><a class="nav-link" href="chat-filter">Filter, anti-spam &amp; anti-bot</a><a class="nav-link" href="rules-engine">Rules engine</a></div><div class="nav-group"><p class="nav-group-title">Chat oversight</p><a class="nav-link" href="spying">Spy &amp; logs</a><a class="nav-link" href="anonymous">Anonymous mode</a><a class="nav-link" href="newcomers">Newcomers</a></div><div class="nav-group"><p class="nav-group-title">Optional extras</p><a class="nav-link" href="announcements">Announcements</a><a class="nav-link" href="mail">Mail</a><a class="nav-link" href="player-tools">Player tools</a><a class="nav-link" href="auto-responses">Auto responses</a><a class="nav-link" href="custom-commands">Custom commands</a><a class="nav-link" href="marriage">Marriage</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="placeholders">Placeholders</a><a class="nav-link" href="variables">Variables</a><a class="nav-link" href="integrations">Integrations</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"><a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#how-to-turn-it-on">How to turn it on</a></li><li class="toc-h2"><a href="#configuration">Configuration</a></li><li class="toc-h3"><a href="#formats">Formats</a></li><li class="toc-h3"><a href="#finding-the-player">Finding the player</a></li><li class="toc-h3"><a href="#across-servers">Across servers</a></li><li class="toc-h3"><a href="#delivery-rules">Delivery rules</a></li><li class="toc-h3"><a href="#mail-fallback">Mail fallback</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Chat</p><h1>Private messages</h1><p class="lead">Instant /msg and /reply between online players, even across a network, with ignore lists, a personal off switch, staff spy and a mail fallback.</p></header>
+<article class="prose">
+<p>Private messages are instant, one-to-one conversations between online players. On a network they also reach players on your other servers. They come with a saved ignore list, a personal switch to stop receiving them, their own formats and optional visibility for staff through spy.</p>
+<p>Private messages are part of chat and ship <strong>enabled</strong>. <a href="mail">Mail</a>, which also reaches offline players, is an optional extra. Mail keeps working whether private messages are on or off.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/msg Alex see you at spawn
+/r on my way</code></pre></div>
+<p>Alex reads <code>Sam » see you at spawn</code>, and Sam reads <code>To Alex » see you at spawn</code>.</p>
+<h2 id="how-to-turn-it-on"><a class="anchor" href="#how-to-turn-it-on" aria-hidden="true">#</a>How to turn it on</h2>
+<p>They are already on. The switch is in <code>plugins/Chatalyst/players.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Private_Messages:
+  Enabled: true
+  # Sound played to whoever RECEIVES a private message (never when it was not delivered:
+  # /ignore and /toggle pm stay silent). Key = namespaced sound key.
+  Sound:
+    Enabled: true
+    Key: &quot;minecraft:entity.experience_orb.pickup&quot;
+    Volume: 0.8
+    Pitch: 1.2</code></pre></div>
+<p>To turn them off, set <code>Enabled: false</code> and run <code>/cht reload</code>. While it is <code>false</code>, Chatalyst does not register <code>/msg</code>, <code>/reply</code> or <code>/ignore</code> at all: they do not appear when typing <code>/</code> or with TAB, and another plugin that offers the same commands (EssentialsX, for example) can answer them instead.</p>
+<h2 id="configuration"><a class="anchor" href="#configuration" aria-hidden="true">#</a>Configuration</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>File</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Private_Messages.Enabled</code></td>
+<td><code>players.yml</code></td>
+<td><code>true</code></td>
+<td>Master switch for <code>/msg</code>, <code>/reply</code> and <code>/ignore</code>.</td>
+</tr>
+<tr>
+<td><code>Private_Messages.Sound.Enabled</code></td>
+<td><code>players.yml</code></td>
+<td><code>true</code></td>
+<td>Plays a sound to whoever receives a private message.</td>
+</tr>
+<tr>
+<td><code>Mail.Msg_Fallback</code></td>
+<td><code>players.yml</code></td>
+<td><code>false</code></td>
+<td>Sends a <code>/msg</code> to the recipient&#39;s mailbox when they turned private messages off.</td>
+</tr>
+<tr>
+<td><code>Chat.Name_Click_Prefer</code></td>
+<td><code>chat.yml</code></td>
+<td><code>mail</code></td>
+<td>Only matters when <a href="mail">mail</a> is on: <code>msg</code> makes clicking a name in chat suggest <code>/msg &lt;player&gt;</code>.</td>
+</tr>
+<tr>
+<td><code>Chat.Ignore.Hide_In_Chat</code></td>
+<td><code>chat.yml</code></td>
+<td><code>true</code></td>
+<td><code>/ignore</code> also hides that player&#39;s public chat behind a &quot;[show]&quot; marker.</td>
+</tr>
+</tbody></table></div>
+<h3 id="formats"><a class="anchor" href="#formats" aria-hidden="true">#</a>Formats</h3>
+<p>The sender and the receiver see different formats. This is the shipped <code>formats/pm-receiver.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Parts:
+
+  from:
+    Message: &quot;&lt;white&gt;{sender_name} &lt;dark_gray&gt;» &lt;reset&gt;&quot;
+    Hover:
+      - &quot;&lt;gray&gt;{$pm-reply} {sender_name}&quot;
+    Suggest_Command: &quot;/r &quot;
+
+  message:
+    Message: &quot;&lt;gray&gt;{message}&quot;</code></pre></div>
+<p>And <code>formats/pm-sender.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Parts:
+
+  to:
+    Message: &quot;&lt;gray&gt;{$pm-to} &lt;white&gt;{receiver_name} &lt;dark_gray&gt;» &lt;reset&gt;&quot;
+
+  message:
+    Message: &quot;&lt;gray&gt;{message}&quot;</code></pre></div>
+<p>Placeholders: <code>{sender_name}</code>, <code>{receiver_name}</code> and <code>{message}</code>. Staff spy uses <code>formats/spy.yml</code>. See <a href="formats">Chat formats</a> for every part field.</p>
+<h3 id="finding-the-player"><a class="anchor" href="#finding-the-player" aria-hidden="true">#</a>Finding the player</h3>
+<ul>
+<li>Nicknames work anywhere a player name is expected.</li>
+<li>The start of a name is enough when only one online player matches it (at least two letters): <code>/msg bell</code> reaches <code>Bellnox</code>. If several match, nothing is sent.</li>
+<li>A player in <a href="anonymous">anonymous mode</a> is reached by their alias, never by their real name (except for staff who may use <code>/realname</code>, or have <code>chatalyst.bypass.reach</code> on a network).</li>
+</ul>
+<h3 id="across-servers"><a class="anchor" href="#across-servers" aria-hidden="true">#</a>Across servers</h3>
+<p>On a network with <code>Proxy.Enabled: true</code> in <code>network.yml</code>, <code>/msg</code> and <code>/r</code> also reach players on your other servers. There is nothing else to turn on: see <a href="../../kaku/en/network">Proxy &amp; Redis networks</a> to set up the network itself.</p>
+<ul>
+<li>When the player is not on your server, Chatalyst asks the others. If nobody answers within about two seconds, you are told the player is not online.</li>
+<li>The rules of the recipient&#39;s server apply: their ignore list, <code>/toggle pm</code>, vanish and mail fallback. With the mail fallback, the sender sees the usual line and is not told it went to the mailbox.</li>
+<li>A partial name is only matched on your own server, after no other server answers for what you typed.</li>
+<li>A private message that crosses servers is shown with a fixed line, not with the <code>pm-receiver</code> format:</li>
+</ul>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">[Sam → You] see you at spawn</code></pre></div>
+<ul>
+<li>Staff with spy see cross-server messages too.</li>
+</ul>
+<h3 id="delivery-rules"><a class="anchor" href="#delivery-rules" aria-hidden="true">#</a>Delivery rules</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The owner disabled private messages</td>
+<td><code>/msg</code>, <code>/reply</code> and <code>/ignore</code> are unavailable.</td>
+</tr>
+<tr>
+<td>The recipient turned private messages off (<code>/toggle pm</code>)</td>
+<td>The message is not delivered. With <code>Mail.Msg_Fallback: true</code> it goes to their mailbox instead.</td>
+</tr>
+<tr>
+<td>The recipient ignores the sender</td>
+<td>The message is silently dropped. It never falls back to mail.</td>
+</tr>
+<tr>
+<td>The sender is muted</td>
+<td>Private messages are blocked for the duration of the mute. A shadow mute does not block them.</td>
+</tr>
+<tr>
+<td>The recipient is vanished</td>
+<td>Only operators and staff with <code>chatalyst.bypass.reach</code> can reach them.</td>
+</tr>
+</tbody></table></div>
+<p>Staff with <code>chatalyst.bypass.reach</code> reach players who ignore them or turned private messages off.</p>
+<h3 id="mail-fallback"><a class="anchor" href="#mail-fallback" aria-hidden="true">#</a>Mail fallback</h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Msg_Fallback: false</code></pre></div>
+<p>When on, a <code>/msg</code> to a player who disabled private messages lands in their mailbox. It needs <a href="mail">mail</a> turned on. All mailbox rules still apply: their receive-mail setting, blocked senders, the spam folder and the send cooldown.</p>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/msg &lt;player&gt; &lt;message&gt;</code> (<code>/m</code>, <code>/w</code>, <code>/tell</code>, <code>/whisper</code>)</td>
+<td><code>chatalyst.command.msg</code> (true)</td>
+<td>Sends a private message.</td>
+</tr>
+<tr>
+<td><code>/reply &lt;message&gt;</code> (<code>/r</code>)</td>
+<td><code>chatalyst.command.msg</code> (true)</td>
+<td>Replies to your last conversation.</td>
+</tr>
+<tr>
+<td><code>/ignore &lt;player&gt;</code></td>
+<td><code>chatalyst.command.ignore</code> (true)</td>
+<td>Ignores or unignores a player. The list is saved.</td>
+</tr>
+<tr>
+<td><code>/toggle pm</code></td>
+<td><code>chatalyst.command.toggle</code> (true)</td>
+<td>Stops or resumes receiving private messages.</td>
+</tr>
+<tr>
+<td><code>/spy</code> (<code>/socialspy</code>)</td>
+<td><code>chatalyst.spy</code> or <code>chatalyst.spy.pm</code> (op / false)</td>
+<td>Staff: see other players&#39; private messages. See <a href="spying">Spy, logs &amp; combat log</a>.</td>
+</tr>
+</tbody></table></div>
+<p><code>chatalyst.bypass.reach</code> (op) lets staff message players who ignore them, have private messages off or are vanished.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>Private messages only reach online players. For offline players, use <a href="mail">Mail</a>.</li>
+<li>A private message is not stored. If you need a record, enable private-message logging, see <a href="spying">Spy, logs &amp; combat log</a>.</li>
+<li>A player in <a href="anonymous">anonymous mode</a> is shown by their alias to the other side. Staff spy still shows the real name.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="mentions"><span>Previous</span><strong>Mentions</strong></a><a class="pager-next" href="nicknames"><span>Next</span><strong>Colors &amp; nicknames</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"chatalyst","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

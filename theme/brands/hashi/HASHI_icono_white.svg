@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="HASHI — Bridge">
+<title>HASHI — Bridge</title>
+<desc>Two long brush movements span a gap and land in a hooked foot. Single-ink symbol.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(384 384) scale(3.1000) translate(-100 -84)">
+<path fill-rule="evenodd" d="M2 131 C18 122 25 100 41 78 C57 55 80 37 108 30 C130 25 149 30 161 40 C136 37 119 44 98 55 C69 70 56 93 41 110 C29 124 15 131 2 131 Z"/>
+<path fill-rule="evenodd" d="M56 111 C77 77 112 51 147 47 C167 45 183 49 197 40 C189 58 172 66 153 67 C116 71 87 92 63 116 Z"/>
+<path fill-rule="evenodd" d="M126 79 C135 74 144 72 153 72 C147 88 146 102 151 110 C156 118 170 118 187 111 C179 126 165 135 148 136 C132 137 119 130 114 119 C121 111 129 93 126 79 Z"/>
+</g>
+</g>
+</svg>

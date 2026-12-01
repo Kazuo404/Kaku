@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="chatalyst">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Anonymous mode · Chatalyst Docs</title>
+  <meta name="description" content="An incognito mode for streamers and staff - a believable fake name and skin, with the real rank, tags and party hidden everywhere.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/chatalyst/en/anonymous">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/chatalyst/en/anonymous">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/chatalyst/es/anonymous">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/chatalyst/en/anonymous">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Chatalyst Docs">
+  <meta property="og:title" content="Anonymous mode">
+  <meta property="og:description" content="An incognito mode for streamers and staff - a believable fake name and skin, with the real rank, tags and party hidden everywhere.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/chatalyst/en/anonymous.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/chatalyst/CHATALYST_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#2CA9E1;--brand-deep:#005882;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../chatalyst/en/" aria-label="Chatalyst Docs">
+        <img class="brand-lockup" src="../../theme/brands/chatalyst/CHATALYST_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a>
+        <a class="language-switch" href="../es/anonymous" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Chat oversight</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../chatalyst/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="overview">What is Chatalyst</a><a class="nav-link" href="first-chat">Your first chat</a><a class="nav-link" href="features">Turn on extras</a><a class="nav-link" href="license">License &amp; activation</a></div><div class="nav-group"><p class="nav-group-title">Chat</p><a class="nav-link" href="formats">Chat formats</a><a class="nav-link" href="channels">Channels</a><a class="nav-link" href="mentions">Mentions</a><a class="nav-link" href="private-messages">Private messages</a><a class="nav-link" href="nicknames">Colors &amp; nicknames</a><a class="nav-link" href="join-messages">Join, quit &amp; death messages</a><a class="nav-link" href="chat-filter">Filter, anti-spam &amp; anti-bot</a><a class="nav-link" href="rules-engine">Rules engine</a></div><div class="nav-group"><p class="nav-group-title">Chat oversight</p><a class="nav-link" href="spying">Spy &amp; logs</a><a class="nav-link is-active" aria-current="page" href="anonymous">Anonymous mode</a><a class="nav-link" href="newcomers">Newcomers</a></div><div class="nav-group"><p class="nav-group-title">Optional extras</p><a class="nav-link" href="announcements">Announcements</a><a class="nav-link" href="mail">Mail</a><a class="nav-link" href="player-tools">Player tools</a><a class="nav-link" href="auto-responses">Auto responses</a><a class="nav-link" href="custom-commands">Custom commands</a><a class="nav-link" href="marriage">Marriage</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="placeholders">Placeholders</a><a class="nav-link" href="variables">Variables</a><a class="nav-link" href="integrations">Integrations</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"><a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#turn-it-on">Turn it on</a></li><li class="toc-h2"><a href="#how-the-disguise-looks">How the disguise looks</a></li><li class="toc-h2"><a href="#the-fake-reconnection">The fake reconnection</a></li><li class="toc-h2"><a href="#what-gets-hidden">What gets hidden</a></li><li class="toc-h2"><a href="#saved-disguises">Saved disguises</a></li><li class="toc-h2"><a href="#records-for-staff">Records for staff</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Chat oversight</p><h1>Anonymous mode</h1><p class="lead">An incognito mode for streamers and staff - a believable fake name and skin, with the real rank, tags and party hidden everywhere.</p></header>
+<article class="prose">
+<p>Anonymous mode lets a player play without being recognized. It is made for streamers and for staff who want to watch the server as an ordinary player. With <code>/anonymous</code>, the player gets a believable fake name and skin, and their rank, tags and party disappear from chat, the tab list, nametags and hovers.</p>
+<p>Staff can always find out who is behind an alias with <code>/realname &lt;alias&gt;</code> (permission <code>chatalyst.command.realname</code>, operators by default).</p>
+<h2 id="turn-it-on"><a class="anchor" href="#turn-it-on" aria-hidden="true">#</a>Turn it on</h2>
+<p>Anonymous mode ships off. In <code>players.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Anonymous:
+  Enabled: true</code></pre></div>
+<p>Run <code>/cht reload</code>. Players need <code>chatalyst.command.anonymous</code> (operators have it).</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/anonymous</code></td>
+<td>Switches it on or off. Aliases: <code>/anon</code>, <code>/anonimo</code>.</td>
+</tr>
+<tr>
+<td><code>/anonymous on</code> / <code>off</code></td>
+<td>Switches it on or off.</td>
+</tr>
+</tbody></table></div>
+<h2 id="how-the-disguise-looks"><a class="anchor" href="#how-the-disguise-looks" aria-hidden="true">#</a>How the disguise looks</h2>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Name_Style: &quot;accounts&quot;
+  Rotate_Name_On_Join: true
+  Disguise_Group: &quot;default&quot;
+  Tag: &quot;&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Name_Style</code></td>
+<td><code>accounts</code></td>
+<td><code>accounts</code> uses the real name and skin of an account from the <code>Skins</code> list, so name and face match. <code>realistic</code> makes up names like <code>ShadowWolf42</code>. <code>confusing</code> makes unreadable names like <code>illiliolil</code>.</td>
+</tr>
+<tr>
+<td><code>Rotate_Name_On_Join</code></td>
+<td><code>true</code></td>
+<td>A new alias and skin on every connection, so nobody can follow the player across days.</td>
+</tr>
+<tr>
+<td><code>Disguise_Group</code></td>
+<td><code>default</code></td>
+<td>The disguise wears the tag of this LuckPerms group, so the player looks like everyone else. <code>&quot;&quot;</code> = no tag.</td>
+</tr>
+<tr>
+<td><code>Tag</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>A fixed tag instead of the group one, for example <code>&quot;&lt;gray&gt;[Member] &quot;</code>.</td>
+</tr>
+<tr>
+<td><code>Skins</code></td>
+<td>A list of names</td>
+<td>The real accounts used for names and skins. Add more to allow more anonymous players at once.</td>
+</tr>
+</tbody></table></div>
+<p>An alias never matches anyone who has played on your server.</p>
+<h2 id="the-fake-reconnection"><a class="anchor" href="#the-fake-reconnection" aria-hidden="true">#</a>The fake reconnection</h2>
+<p>When a player switches on while online, others see them &quot;leave&quot; and a new player &quot;join&quot; later, instead of a name changing in place. Switching off does the same in reverse.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Simulate_Reconnect: true
+  Realistic_Transition:
+    Enabled: true
+    Wait_Until_Unobserved: true
+    Observer_Radius: 64
+    Max_Wait_Seconds: 120
+    Rejoin_Min_Seconds: 5
+    Rejoin_Max_Seconds: 20
+    Min_Seconds: 60
+    Max_Seconds: 300
+    Hide_During_Transition: true</code></pre></div>
+<ul>
+<li>The plugin first waits until nobody is within 64 blocks. After 120 seconds it goes ahead anyway.</li>
+<li>The player is back after 5 to 20 seconds if nobody saw the change, or 60 to 300 seconds if someone could.</li>
+<li>Meanwhile the player keeps playing out of sight. Their chat is held back and a death message is not shown, so nothing links the two names.</li>
+</ul>
+<p>Set <code>Simulate_Reconnect: false</code> to change the name with no fake messages.</p>
+<h2 id="what-gets-hidden"><a class="anchor" href="#what-gets-hidden" aria-hidden="true">#</a>What gets hidden</h2>
+<ul>
+<li>The real rank, <code>/tag</code> (from <a href="../../kanban/en/kanban">Kanban</a>) and party, in every chat format, the tab list, nametags, hovers and clicks.</li>
+<li>Money and time played in the chat hover.</li>
+<li>Their real name as a way to find them: a player who types it in <code>/msg</code>, <code>/report</code> or <code>/trade</code> (from <a href="../../ichiba/en/ichiba">Ichiba</a>) is answered as if that player were not online. Staff with <code>/realname</code> permission are not affected.</li>
+<li>The real name in texts from other plugins (<code>Guard_Other_Plugins</code>, on by default). Floating names on entities, such as graves, work on their own. Chat, titles, action bars, boss bars and menu titles also need PacketEvents installed and <code>PacketEvents.Enabled: true</code> in <code>integrations.yml</code>.</li>
+</ul>
+<p>It does not reach other plugins&#39; scoreboards, holograms drawn with packets, files or websites.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The name above the head is hidden by the <a href="../../kanban/en/nametags">fancy nametag</a> of <a href="../../kanban/en/kanban">Kanban</a> or by TAB. Keep one of them on for full anonymity.</p>
+</div>
+<h2 id="saved-disguises"><a class="anchor" href="#saved-disguises" aria-hidden="true">#</a>Saved disguises</h2>
+<p>Players can keep a face they like and come back to it. They need <code>chatalyst.anonymous.save</code> and a slot permission: <code>chatalyst.anonymous.slots.1</code>, <code>.2</code>, <code>.3</code> or <code>.5</code>. Operators get the maximum.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/anonymous save [slot]</code></td>
+<td>Saves the disguise you are wearing.</td>
+</tr>
+<tr>
+<td><code>/anonymous set &lt;slot&gt;</code></td>
+<td>Puts on a saved disguise. It stays after reconnecting.</td>
+</tr>
+<tr>
+<td><code>/anonymous list</code></td>
+<td>Lists your saved disguises.</td>
+</tr>
+<tr>
+<td><code>/anonymous delete &lt;slot&gt;</code></td>
+<td>Deletes one.</td>
+</tr>
+</tbody></table></div>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Max_Saved_Slots: 5
+  Switch_Cooldown_Seconds: 0</code></pre></div>
+<p><code>Max_Saved_Slots</code> is the highest number of slots anyone can have. <code>Switch_Cooldown_Seconds</code> makes players wait between disguise changes (<code>0</code> = no wait). Switching off is never delayed by it, and players with <code>chatalyst.anonymous.cooldown.bypass</code> (operators by default) skip the wait.</p>
+<h2 id="records-for-staff"><a class="anchor" href="#records-for-staff" aria-hidden="true">#</a>Records for staff</h2>
+<p>When a player enters anonymous mode, the chat log keeps the real name and the alias (<code>Log.Anonymous</code> in <code>moderation.yml</code>). It is the only record of who is behind a disguise, so staff can investigate later without unmasking anyone live. Set it to <code>false</code> to leave no trace.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="spying"><span>Previous</span><strong>Spy &amp; logs</strong></a><a class="pager-next" href="newcomers"><span>Next</span><strong>Newcomers</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"chatalyst","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

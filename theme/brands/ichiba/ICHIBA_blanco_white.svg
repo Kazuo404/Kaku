@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="ICHIBA — Market">
+<title>ICHIBA — Market</title>
+<desc>Three hanging brushstrokes open beneath a swept market curtain. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(384 307) scale(2.2849) translate(-100 -89)">
+<path fill-rule="evenodd" d="M92 39 C95 26 91 15 86 7 C102 9 119 21 118 32 C117 39 105 44 96 48 Z"/>
+<path fill-rule="evenodd" d="M7 82 C21 59 47 50 81 52 C116 54 157 47 191 28 C181 51 167 63 146 69 C115 78 91 65 62 68 C39 70 21 77 7 82 Z"/>
+<path fill-rule="evenodd" d="M47 81 C58 74 70 74 81 76 C72 82 70 95 66 107 C62 120 51 129 35 135 C42 126 39 116 39 106 C39 96 42 88 47 81 Z"/>
+<path fill-rule="evenodd" d="M92 83 C108 86 121 84 135 80 C122 92 116 109 110 128 C104 147 93 157 81 169 C88 148 83 137 82 124 C80 108 84 93 92 83 Z"/>
+<path fill-rule="evenodd" d="M145 78 C158 75 169 67 178 60 C178 77 173 89 169 102 C165 115 166 120 170 125 C156 122 143 113 143 101 C144 91 150 86 145 78 Z"/>
+</g>
+<g transform="translate(94.620 502.120) scale(1.59000)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 6 6 0H17V58L11 64H0Z"/>
+<path transform="translate(24 0)" fill-rule="evenodd" d="M70 0 64 14H37C23 14 16 20 16 32C16 44 23 50 37 50H73L67 64H35C13 64 0 53 0 32C0 12 13 0 35 0Z"/>
+<path transform="translate(103 0)" fill-rule="evenodd" d="M0 0H16V25H57V0H73V64H57V39H16V64H0Z"/>
+<path transform="translate(182 0)" fill-rule="evenodd" d="M0 6 6 0H17V58L11 64H0Z"/>
+<path transform="translate(205 0)" fill-rule="evenodd" d="M0 0H47C62 0 70 6 70 17C70 24 67 28 61 31C69 34 73 39 73 47C73 58 65 64 50 64H0Z M15 13V26H45C52 26 55 24 55 19C55 15 52 13 45 13Z M15 38V51H48C54 51 58 49 58 44C58 40 54 38 48 38Z"/>
+<path transform="translate(280 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="MADO — Window">
+<title>MADO — Window</title>
+<desc>Daylight opens between two broad brushstrokes. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(384 307) scale(2.3506) translate(-96 -90)">
+<path fill-rule="evenodd" d="M20 133 C33 106 26 76 39 56 C49 41 68 37 95 35 C117 33 141 23 155 12 C153 35 141 48 119 54 C99 59 81 54 69 65 C56 78 58 99 46 114 C40 122 30 130 20 133 Z"/>
+<path fill-rule="evenodd" d="M56 145 C67 136 80 126 87 116 C92 120 100 124 110 122 C127 117 136 103 143 85 C149 67 152 53 171 40 C170 62 181 80 172 105 C165 126 151 140 126 145 C105 149 83 145 61 155 C54 158 48 164 44 167 Z"/>
+</g>
+<g transform="translate(104.955 502.120) scale(1.59000)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 64V0H16L47 35 78 0H94V64H78V23L49 55H44L16 23V64Z"/>
+<path transform="translate(97 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(183 0)" fill-rule="evenodd" d="M0 0H40C65 0 79 11 79 32C79 53 65 64 40 64H0Z M16 14V50H39C55 50 63 45 63 32C63 20 55 14 39 14Z"/>
+<path transform="translate(268 0)" fill-rule="evenodd" d="M36 0H47C69 0 83 11 83 32C83 53 69 64 47 64H36C14 64 0 53 0 32C0 11 14 0 36 0Z M36 14C22 14 16 20 16 32C16 45 23 50 36 50H47C60 50 67 45 67 32C67 20 60 14 47 14Z"/>
+</g>
+</g>
+</svg>

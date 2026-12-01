@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="chatalyst">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Integraciones · Docs de Chatalyst</title>
+  <meta name="description" content="Los plugins con los que trabaja Chatalyst, qué aporta cada conexión y los ajustes de chat de voz, dynmap, PacketEvents, variables propias y comandos propios.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/chatalyst/es/integrations">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/chatalyst/en/integrations">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/chatalyst/es/integrations">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/chatalyst/en/integrations">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Chatalyst">
+  <meta property="og:title" content="Integraciones">
+  <meta property="og:description" content="Los plugins con los que trabaja Chatalyst, qué aporta cada conexión y los ajustes de chat de voz, dynmap, PacketEvents, variables propias y comandos propios.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/chatalyst/es/integrations.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/chatalyst/CHATALYST_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#2CA9E1;--brand-deep:#005882;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../chatalyst/es/" aria-label="Docs de Chatalyst">
+        <img class="brand-lockup" src="../../theme/brands/chatalyst/CHATALYST_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        <a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a>
+        <a class="language-switch" href="../en/integrations" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Referencia</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../chatalyst/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Empezar</p><a class="nav-link" href="overview">Qué es Chatalyst</a><a class="nav-link" href="first-chat">Tu primer chat</a><a class="nav-link" href="features">Activar extras</a><a class="nav-link" href="license">Licencia y activación</a></div><div class="nav-group"><p class="nav-group-title">Chat</p><a class="nav-link" href="formats">Formatos de chat</a><a class="nav-link" href="channels">Canales</a><a class="nav-link" href="mentions">Menciones</a><a class="nav-link" href="private-messages">Mensajes privados</a><a class="nav-link" href="nicknames">Colores y apodos</a><a class="nav-link" href="join-messages">Mensajes de entrada, salida y muerte</a><a class="nav-link" href="chat-filter">Filtro, antispam y antibot</a><a class="nav-link" href="rules-engine">Motor de reglas</a></div><div class="nav-group"><p class="nav-group-title">Vigilancia del chat</p><a class="nav-link" href="spying">Espía y registros</a><a class="nav-link" href="anonymous">Modo anónimo</a><a class="nav-link" href="newcomers">Recién llegados</a></div><div class="nav-group"><p class="nav-group-title">Extras opcionales</p><a class="nav-link" href="announcements">Anuncios</a><a class="nav-link" href="mail">Correo</a><a class="nav-link" href="player-tools">Herramientas del jugador</a><a class="nav-link" href="auto-responses">Respuestas automáticas</a><a class="nav-link" href="custom-commands">Comandos personalizados</a><a class="nav-link" href="marriage">Matrimonios</a></div><div class="nav-group"><p class="nav-group-title">Referencia</p><a class="nav-link" href="placeholders">Placeholders</a><a class="nav-link" href="variables">Variables</a><a class="nav-link is-active" aria-current="page" href="integrations">Integraciones</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"><a class="button button-primary store-link" href="https://builtbybit.com/resources/chatalyst-chat-moderation-suite.135516/" target="_blank" rel="noopener"><span class="en">Get Chatalyst</span><span class="es">Conseguir Chatalyst</span><span aria-hidden="true">↗</span></a></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#se-detectan-solos">Se detectan solos</a></li><li class="toc-h2"><a href="#clanes-ciudades-y-otros-grupos">Clanes, ciudades y otros grupos</a></li><li class="toc-h2"><a href="#muteos-de-otros-plugins">Muteos de otros plugins</a></li><li class="toc-h2"><a href="#otros-plugins">Otros plugins</a></li><li class="toc-h2"><a href="#chat-de-voz">Chat de voz</a></li><li class="toc-h2"><a href="#dynmap">dynmap</a></li><li class="toc-h2"><a href="#packetevents">PacketEvents</a></li><li class="toc-h2"><a href="#variables-propias">Variables propias</a></li><li class="toc-h2"><a href="#comandos-propios">Comandos propios</a></li><li class="toc-h2"><a href="#limites">Límites</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Referencia</p><h1>Integraciones</h1><p class="lead">Los plugins con los que trabaja Chatalyst, qué aporta cada conexión y los ajustes de chat de voz, dynmap, PacketEvents, variables propias y comandos propios.</p></header>
+<article class="prose">
+<p>Chatalyst funciona por sí solo, pero mejora junto a los plugins que seguramente ya tienes. Todas las integraciones son opcionales: se detectan al arrancar el servidor y se omiten sin ruido si el otro plugin no está. Nunca tienes que instalar nada solo para que Chatalyst arranque.</p>
+<p>Esta página resume qué aporta cada conexión. Las más grandes tienen su propia página: el <a href="../../hashi/es/discord-bot">bot de Discord</a>, <a href="../../ichiba/es/store">Tebex y la tienda</a>, el <a href="../../kaku/es/network">proxy y Redis</a> y el <a href="../../mado/es/web-panel">panel web</a> (<a href="../../mado/es/mado">Mado</a>).</p>
+<h2 id="se-detectan-solos"><a class="anchor" href="#se-detectan-solos" aria-hidden="true">#</a>Se detectan solos</h2>
+<p>No necesitan configuración. Instala el otro plugin y Chatalyst lo usa.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plugin</th>
+<th>Qué hace Chatalyst con él</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>LuckPerms</td>
+<td>Lee rangos, prefijos y sufijos para los formatos del chat; ajustes por grupo. La sincronía de rangos con Discord y Tebex la hacen <a href="../../hashi/es/discord-bot">Hashi</a> e <a href="../../ichiba/es/store">Ichiba</a></td>
+</tr>
+<tr>
+<td>Vault</td>
+<td>Alternativa para rangos y prefijos si no hay LuckPerms, y el dinero que enseña <code>{balance}</code>. <a href="../../ichiba/es/ichiba">Ichiba</a> usa su economía para el mercado, la tienda, <code>/baltop</code> y los alquileres</td>
+</tr>
+<tr>
+<td>PlaceholderAPI</td>
+<td>Cualquier <code>%placeholder%</code> funciona en formatos y mensajes, y Chatalyst añade los suyos <code>%chatalyst_...%</code> (ver <a href="placeholders">placeholders</a>)</td>
+</tr>
+<tr>
+<td>ItemsAdder</td>
+<td>Imágenes de fuente y emojis en el chat, iconos propios en menús y en las tarjetas de la tienda de <a href="../../ichiba/es/ichiba">Ichiba</a>, ids de objetos propios en <code>[item]</code></td>
+</tr>
+<tr>
+<td>Nexo</td>
+<td>Imágenes de fuente en el chat e ids de objetos propios en <code>[item]</code></td>
+</tr>
+<tr>
+<td>WorldGuard</td>
+<td>Canales de chat por región (ver <a href="channels">canales</a>)</td>
+</tr>
+<tr>
+<td>Parties</td>
+<td>Canal de chat del grupo y el placeholder <code>{party_tag}</code></td>
+</tr>
+<tr>
+<td>TAB</td>
+<td>Placeholders que respetan el anonimato y sincronía de apodos, para que TAB y <a href="../../kanban/es/kanban">Kanban</a> (que dibuja la lista de jugadores) no se peleen por ella</td>
+</tr>
+<tr>
+<td>EssentialsX</td>
+<td>Los apodos se copian a Essentials (<code>/tpa &lt;apodo&gt;</code> funciona); Chatalyst carga antes y se queda con nombres como <code>/msg</code>, <code>/nick</code>, <code>/afk</code> y <code>/me</code></td>
+</tr>
+<tr>
+<td>Lib&#39;s Disguises / Morphy</td>
+<td>El rango de un jugador disfrazado se oculta, y <a href="../../kanban/es/kanban">Kanban</a> esconde el nombre sobre la cabeza, para no delatar el disfraz; el staff en vanish puede conservar un cuerpo disfrazado (ver <a href="../../mamori/es/staff-suite#que-incluye">suite de staff</a>)</td>
+</tr>
+<tr>
+<td>MythicMobs</td>
+<td>Los nombres de los mobs propios salen bien en los mensajes de muerte</td>
+</tr>
+<tr>
+<td>AuthMe, nLogin y parecidos</td>
+<td>La vinculación obligatoria con Discord de <a href="../../hashi/es/discord-bot">Hashi</a> espera a que el jugador haya iniciado sesión</td>
+</tr>
+<tr>
+<td>AdvancedKits, PlayerKits2, PlayerKits</td>
+<td>La tienda de <a href="../../ichiba/es/ichiba">Ichiba</a> puede mostrar el contenido real de un kit (ver <a href="../../ichiba/es/store">tienda</a>)</td>
+</tr>
+<tr>
+<td>PlayerVaultsX</td>
+<td>El staff con <code>mamori.command.vaultsee</code> revisa las mochilas de cualquiera, conectado o no, con <code>/vaultsee &lt;jugador&gt; [número]</code> o el botón del menú del jugador: una copia de solo lectura que nunca abre la mochila. Con <code>mamori.command.vaultsee.edit</code>, el clic derecho abre la mochila real a través del propio PlayerVaultsX (ver <a href="../../mamori/es/staff-suite">suite de staff</a>)</td>
+</tr>
+<tr>
+<td>Plugins de mercado y subastas</td>
+<td>Sus publicaciones se pueden anunciar en el canal de comercio (ver <a href="../../ichiba/es/market">mercado</a>)</td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Chatalyst y los demás plugins de la familia nunca se quedan con un comando que ya tiene otro plugin, salvo que la función lo diga (por ejemplo, <code>/ranks</code> o <code>/store</code>, ahora de Ichiba, se omiten con un aviso en consola si están ocupados). La única excepción es la <a href="../../mamori/es/staff-suite">suite de staff</a>, que activas a propósito.</p>
+</div>
+<h2 id="clanes-ciudades-y-otros-grupos"><a class="anchor" href="#clanes-ciudades-y-otros-grupos" aria-hidden="true">#</a>Clanes, ciudades y otros grupos</h2>
+<p>Un canal <code>Type: PARTY</code> usa el plugin Parties por defecto. Añade <code>Party:</code> para usar otro plugin, y así solo verán los mensajes los miembros del mismo clan, ciudad o isla:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Channels:
+  List:
+    clan:
+      Type: PARTY
+      Party: simpleclans-clan
+      Format: chat</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Valor de <code>Party:</code></th>
+<th>Plugin</th>
+<th>Quién comparte el canal</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>simpleclans-clan</code></td>
+<td>SimpleClans</td>
+<td>Miembros del mismo clan</td>
+</tr>
+<tr>
+<td><code>simpleclans-ally</code></td>
+<td>SimpleClans</td>
+<td>Miembros del mismo clan y sus aliados</td>
+</tr>
+<tr>
+<td><code>towny-town</code></td>
+<td>Towny</td>
+<td>Residentes de la misma ciudad</td>
+</tr>
+<tr>
+<td><code>towny-nation</code></td>
+<td>Towny</td>
+<td>Residentes de la misma nación</td>
+</tr>
+<tr>
+<td><code>factions</code></td>
+<td>FactionsUUID</td>
+<td>Miembros de la misma facción</td>
+</tr>
+<tr>
+<td><code>lands</code></td>
+<td>Lands</td>
+<td>Miembros de la misma tierra</td>
+</tr>
+<tr>
+<td><code>plotsquared-plot</code></td>
+<td>PlotSquared</td>
+<td>Jugadores en la misma parcela</td>
+</tr>
+<tr>
+<td><code>bentobox-island</code></td>
+<td>BentoBox</td>
+<td>Miembros de la misma isla</td>
+</tr>
+<tr>
+<td><code>mcmmo</code></td>
+<td>mcMMO</td>
+<td>Miembros de la misma party</td>
+</tr>
+<tr>
+<td><code>party-and-friends</code></td>
+<td>Party and Friends</td>
+<td>Miembros de la misma party; necesita Spigot-Party-API-PAF</td>
+</tr>
+<tr>
+<td><code>zelteams</code></td>
+<td>ZelTeams</td>
+<td>Miembros del mismo equipo</td>
+</tr>
+</tbody></table></div>
+<p>Si el plugin no está instalado, el canal se omite y la consola explica por qué. Cualquier otro plugin puede añadir su propio valor con la <a href="../../kaku/es/api">API para desarrolladores</a>. Para un plugin que solo ofrece un placeholder, usa <code>Type: GROUP</code> (ver <a href="channels">canales</a>).</p>
+<h2 id="muteos-de-otros-plugins"><a class="anchor" href="#muteos-de-otros-plugins" aria-hidden="true">#</a>Muteos de otros plugins</h2>
+<p>Con LiteBans, AdvancedBan, BanManager, CMI o EssentialsX en el mismo servidor, un jugador muteado allí también queda muteado en Chatalyst: sin mensajes privados, correo, <code>/channel send</code> ni chat del staff, y nada de lo que se publica por el texto público de la familia (el mercado de Ichiba, por ejemplo). Con <a href="../../mamori/es/mamori">Mamori</a> instalado ese mismo muteo también corta el chat, los carteles, los libros y el renombrado en yunque. Chatalyst lo comprueba cada pocos segundos, así que un muteo nuevo puede tardar hasta 3 segundos en aplicarse.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">External_Mutes:
+  Enabled: true</code></pre></div>
+<p>Ponlo en <code>false</code> para ignorar esos plugins. Si el plugin de muteos solo corre en el proxy, instálalo también en cada servidor, porque Chatalyst solo ve lo que corre en su propio servidor.</p>
+<h2 id="otros-plugins"><a class="anchor" href="#otros-plugins" aria-hidden="true">#</a>Otros plugins</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Plugin</th>
+<th>Qué hace Chatalyst con él</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Multiverse-Core</td>
+<td><code>{world}</code> muestra el alias del mundo en vez del nombre de la carpeta</td>
+</tr>
+<tr>
+<td>DiscordSRV</td>
+<td>Los mensajes de los canales llegan a DiscordSRV con el nombre del canal. Se apaga con <code>DiscordSRV_Bridge.Enabled: false</code>. La familia también tiene su propio <a href="../../hashi/es/discord-bot">bot de Discord</a> (Hashi); usa uno de los dos</td>
+</tr>
+<tr>
+<td>AuthMe, nLogin</td>
+<td>Sin mensaje de salida para quien no llegó a iniciar sesión. nLogin solo cuenta si corre en el mismo servidor</td>
+</tr>
+<tr>
+<td>CMI, EssentialsX</td>
+<td>Su estado AFK cuenta como AFK en Chatalyst</td>
+</tr>
+</tbody></table></div>
+<p>InteractiveChat puede chocar con los colores hex. Si se rompen, quita el patrón <code>#RRGGBB</code> de <code>Settings.FormattingTags.AdditionalRGBFormats</code> en su <code>config.yml</code>.</p>
+<h2 id="chat-de-voz"><a class="anchor" href="#chat-de-voz" aria-hidden="true">#</a>Chat de voz</h2>
+<p>Mantiene callados en el chat de voz a los jugadores muteados, venga el muteo de Chatalyst o de otro plugin. Con Simple Voice Chat el micrófono se corta en el servidor y no hace falta ningún comando. Plasmo Voice usa los comandos de abajo.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Voice:
+  Enabled: false
+  Provider: auto
+  Mute_Command: &quot;vmute {player} {duration} {reason}&quot;
+  Unmute_Command: &quot;vunmute {player}&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Activa el puente</td>
+</tr>
+<tr>
+<td><code>Provider</code></td>
+<td><code>auto</code></td>
+<td><code>auto</code> prueba primero Plasmo Voice y luego los comandos de abajo; <code>plasmo</code> prefiere los nombres de Plasmo Voice; <code>custom</code> solo usa los comandos de abajo</td>
+</tr>
+<tr>
+<td><code>Mute_Command</code></td>
+<td><code>vmute {player} {duration} {reason}</code></td>
+<td>Comando de consola que se ejecuta al mutear</td>
+</tr>
+<tr>
+<td><code>Unmute_Command</code></td>
+<td><code>vunmute {player}</code></td>
+<td>Comando de consola que se ejecuta al terminar el muteo</td>
+</tr>
+</tbody></table></div>
+<h2 id="dynmap"><a class="anchor" href="#dynmap" aria-hidden="true">#</a>dynmap</h2>
+<p>Pone un marcador en el mapa web por cada <a href="../../mamori/es/reports">reporte</a> abierto, en el sitio donde se hizo, para que el staff vea dónde están pasando los problemas.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Dynmap:
+  Reports:
+    Enabled: false
+    Set_Id: &quot;chatalyst.reports&quot;
+    Set_Label: &quot;Chatalyst Reports&quot;
+    Icon: &quot;exclamation&quot;
+    Persistent: false
+    Hide_By_Default: false
+    Show_Labels: false
+    Layer_Priority: 10</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Activa los marcadores de reportes</td>
+</tr>
+<tr>
+<td><code>Set_Id</code> / <code>Set_Label</code></td>
+<td><code>chatalyst.reports</code> / <code>Chatalyst Reports</code></td>
+<td>El id de la capa y el nombre que se ve en el mapa</td>
+</tr>
+<tr>
+<td><code>Icon</code></td>
+<td><code>exclamation</code></td>
+<td>Icono de dynmap para cada marcador</td>
+</tr>
+<tr>
+<td><code>Persistent</code></td>
+<td><code>false</code></td>
+<td>Si dynmap conserva los marcadores tras reiniciar</td>
+</tr>
+<tr>
+<td><code>Hide_By_Default</code></td>
+<td><code>false</code></td>
+<td>La capa empieza oculta</td>
+</tr>
+<tr>
+<td><code>Show_Labels</code></td>
+<td><code>false</code></td>
+<td>Muestra la etiqueta junto a cada marcador</td>
+</tr>
+<tr>
+<td><code>Layer_Priority</code></td>
+<td><code>10</code></td>
+<td>Posición de la capa en la lista de capas del mapa</td>
+</tr>
+</tbody></table></div>
+<h2 id="packetevents"><a class="anchor" href="#packetevents" aria-hidden="true">#</a>PacketEvents</h2>
+<p>PacketEvents permite a Chatalyst trabajar a nivel de red. Es opcional, pero algunas funciones lo necesitan.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">PacketEvents:
+  Enabled: false</code></pre></div>
+<p>Con PacketEvents instalado y <code>Enabled: true</code>:</p>
+<ul>
+<li>Los comandos bloqueados se paran antes de que el servidor llegue a procesarlos.</li>
+<li>Las respuestas propias de Minecraft (<code>/tp</code>, <code>/give</code>…) se muestran con estilo en el idioma de cada jugador (ver <a href="../../kaku/es/localization#los-mensajes-propios-de-minecraft">idiomas</a>).</li>
+<li>El <a href="anonymous">modo anónimo</a> también puede ocultar el nombre real en títulos, barras de acción, barras de jefe y títulos de menú que escriben otros plugins.</li>
+<li><code>Message_Replacements</code> (cambiar u ocultar mensajes de otros plugins) y <code>Server_Brand</code> (el nombre del servidor en la pantalla F3), los dos en <code>chat.yml</code>, solo funcionan con él.</li>
+</ul>
+<p>Sin él todo lo demás sigue funcionando, y la consola te dice al arrancar qué extras quedan apagados.</p>
+<h2 id="variables-propias"><a class="anchor" href="#variables-propias" aria-hidden="true">#</a>Variables propias</h2>
+<p>Textos reutilizables que puedes poner en cualquier formato o mensaje como <code>{nombre}</code>. Los cambias una vez aquí y se actualizan en todos los sitios donde se usan.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Variables:
+  server_name: &quot;&lt;white&gt;YourServer&lt;/white&gt;&quot;
+  discord_link: &quot;discord.gg/example&quot;
+  vip_tag: &quot;js: player.hasPermission('chatalyst.vip') ? '&lt;white&gt;[VIP] ' : ''&quot;
+  name_len: &quot;js: player.getName().length()&quot;</code></pre></div>
+<p>Puedes usar tus propios colores, por ejemplo un degradado: <code>server_name: &quot;&lt;gradient:#FF512F:#F09819&gt;YourServer&lt;/gradient&gt;&quot;</code>.</p>
+<p>Un valor que empieza por <code>js:</code> es una pequeña expresión JavaScript que se evalúa para cada jugador. Solo recibe <code>player</code> y <code>playerName</code>, se ejecuta en un motor filtrado que bloquea las clases peligrosas y se compila una vez y queda en caché.</p>
+<p>Las variables <code>js:</code> vienen apagadas. Se encienden aquí:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Scripting:
+  Enabled: true</code></pre></div>
+<p>Paper descarga el motor de JavaScript al arrancar; no va dentro del jar del plugin.</p>
+<h2 id="comandos-propios"><a class="anchor" href="#comandos-propios" aria-hidden="true">#</a>Comandos propios</h2>
+<p>Comandos sencillos que envían unas líneas y/o ejecutan comandos de consola, como el <code>/web</code> que viene de fábrica. Tu invitación de Discord no va aquí: <code>/discord</code> es de <a href="../../hashi/es/discord-bot">Hashi</a>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Command_Aliases:
+  web:
+    Aliases: [website, pagina]
+    Permission: &quot;&quot;
+    # Messages = default (English). Messages_es = Spanish clients (optional).
+    Messages:
+      - &quot;&lt;green&gt;Our website: &lt;white&gt;&lt;underlined&gt;https://example.com&quot;
+    Messages_es:
+      - &quot;&lt;green&gt;Nuestra web: &lt;white&gt;&lt;underlined&gt;https://example.com&quot;</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Aliases</code></td>
+<td>Otros nombres para el mismo comando</td>
+</tr>
+<tr>
+<td><code>Permission</code></td>
+<td>Permiso necesario para usarlo (vacío = todos)</td>
+</tr>
+<tr>
+<td><code>Messages</code> / <code>Messages_es</code></td>
+<td>Líneas que recibe el jugador (clientes en inglés / en español). Sin <code>Messages_es</code>, todos reciben <code>Messages</code></td>
+</tr>
+<tr>
+<td><code>Commands</code></td>
+<td>Comandos de consola que se ejecutan (opcional), por ejemplo <code>- &quot;give {player_name} minecraft:bread 16&quot;</code></td>
+</tr>
+</tbody></table></div>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p><code>/chatalyst reload</code> aplica todos los cambios: comandos editados, nuevos y borrados, sin reiniciar.</p>
+</div>
+<h2 id="limites"><a class="anchor" href="#limites" aria-hidden="true">#</a>Límites</h2>
+<ul>
+<li>Chatalyst habla con otros plugins mediante su API pública o detectándolos. Si alguno cambia su API en una actualización grande, la integración se apaga sola en lugar de romper tu servidor, y la consola lo avisa.</li>
+<li>El puente de voz solo ejecuta los comandos que configures. No puede mutear la voz en un plugin que no tenga comando de muteo.</li>
+<li>Las alertas de seguridad y la auditoría de comandos del staff están en <a href="spying#seguridad-del-staff">espía y registros</a>.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="variables"><span>Anterior</span><strong>Variables</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"chatalyst","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

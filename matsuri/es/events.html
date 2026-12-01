@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es" data-theme="dark" data-site="matsuri">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Eventos programados · Docs de Matsuri</title>
+  <meta name="description" content="Anuncia los próximos eventos del servidor, lístalos con /events, recuérdalos antes de que empiecen y avisa a quien entra, todo desde un menú.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/matsuri/es/events">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/matsuri/en/events">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/matsuri/es/events">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/matsuri/en/events">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Docs de Matsuri">
+  <meta property="og:title" content="Eventos programados">
+  <meta property="og:description" content="Anuncia los próximos eventos del servidor, lístalos con /events, recuérdalos antes de que empiecen y avisa a quien entra, todo desde un menú.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/matsuri/es/events.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/matsuri/MATSURI_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#C3D825;--brand-deep:#52600F;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../matsuri/es/" aria-label="Docs de Matsuri">
+        <img class="brand-lockup" src="../../theme/brands/matsuri/MATSURI_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/es/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/es/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/es/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/es/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/es/" aria-current="true"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/es/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/es/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/es/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/es/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../en/events" hreflang="en" lang="en"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Matsuri</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../matsuri/es/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentación"><div class="nav-group"><p class="nav-group-title">Matsuri</p><a class="nav-link" href="matsuri">Matsuri (eventos)</a><a class="nav-link is-active" aria-current="page" href="events">Eventos programados</a><a class="nav-link" href="live-events">Eventos en vivo</a><a class="nav-link" href="giveaways">Sorteos</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../es/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#como-activarlo">Cómo activarlo</a></li><li class="toc-h2"><a href="#configuracion">Configuración</a></li><li class="toc-h3"><a href="#settings">Settings</a></li><li class="toc-h3"><a href="#events">Events</a></li><li class="toc-h2"><a href="#comandos-y-permisos">Comandos y permisos</a></li><li class="toc-h2"><a href="#si-lo-usabas-dentro-de-chatalyst">Si lo usabas dentro de Chatalyst</a></li><li class="toc-h2"><a href="#limites">Límites</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Matsuri</p><h1>Eventos programados</h1><p class="lead">Anuncia los próximos eventos del servidor, lístalos con /events, recuérdalos antes de que empiecen y avisa a quien entra, todo desde un menú.</p></header>
+<article class="prose">
+<p>Los eventos programados cuentan a tus jugadores lo que se viene: un jefe el sábado a las 20:00, un concurso de construcción, un drop party. Los jugadores ven los próximos eventos con <code>/events</code>, reciben un aviso de «empieza pronto» antes de cada uno y se enteran de los eventos cercanos al entrar.</p>
+<p>El staff crea y edita los eventos desde un menú, así que nadie tiene que escribir fechas a mano.</p>
+<div class="callout callout-note"><p class="callout-title">Nota</p><p>Los eventos programados son parte de <strong><a href="matsuri">Matsuri</a></strong>, el plugin de eventos de la familia, con su propio jar. Matsuri necesita <strong>Kaku</strong>, el core gratuito, y no necesita Chatalyst. Sus archivos viven en <code>plugins/Matsuri/</code> y se recargan con <code>/matsuri reload</code>, no con <code>/chatalyst reload</code>.</p>
+</div>
+<h2 id="como-activarlo"><a class="anchor" href="#como-activarlo" aria-hidden="true">#</a>Cómo activarlo</h2>
+<p>Los eventos están siempre disponibles en cuanto Matsuri está instalado, y la lista empieza vacía. El staff con <code>matsuri.command.events.admin</code> abre <code>/events admin</code> y crea el primer evento desde el menú: nombre, día, hora, minuto, descripción y recordatorio, todo con clics.</p>
+<p>Los ajustes viven en <code>plugins/Matsuri/events.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copiar</button></div><pre><code class="language-yaml">Settings:
+  Reminder_Enabled: true   # anuncia «empieza pronto» una vez, Remind_Minutes antes de cada evento
+  Join_Notice_Hours: 24    # avisa a quien entra de los eventos dentro de estas horas (0 = apagado)
+  Announce_To: everyone    # everyone = anuncia el recordatorio a todo el servidor · none = apagado
+
+Events: {}</code></pre></div>
+<h2 id="configuracion"><a class="anchor" href="#configuracion" aria-hidden="true">#</a>Configuración</h2>
+<h3 id="settings"><a class="anchor" href="#settings" aria-hidden="true">#</a>Settings</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Opción</th>
+<th>Por defecto</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Reminder_Enabled</code></td>
+<td><code>true</code></td>
+<td>Anuncia una vez «empieza pronto», <code>Remind_Minutes</code> antes de cada evento.</td>
+</tr>
+<tr>
+<td><code>Join_Notice_Hours</code></td>
+<td><code>24</code></td>
+<td>A quien entra se le avisa de los eventos dentro de estas horas. <code>0</code> = apagado. El máximo es <code>8760</code> (un año).</td>
+</tr>
+<tr>
+<td><code>Announce_To</code></td>
+<td><code>everyone</code></td>
+<td><code>everyone</code> anuncia los recordatorios a todo el servidor. <code>none</code> los apaga.</td>
+</tr>
+</tbody></table></div>
+<h3 id="events"><a class="anchor" href="#events" aria-hidden="true">#</a>Events</h3>
+<p>Cada evento vive en <code>Events.&lt;id&gt;</code>. El menú los escribe por ti, pero también puedes editarlos a mano y después ejecutar <code>/matsuri reload</code>:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Campo</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Name</code></td>
+<td>Nombre del evento (también el que ven los clientes en inglés).</td>
+</tr>
+<tr>
+<td><code>Name_es</code></td>
+<td>Nombre opcional en español.</td>
+</tr>
+<tr>
+<td><code>Description</code></td>
+<td>Descripción opcional de una línea.</td>
+</tr>
+<tr>
+<td><code>When</code></td>
+<td>Fecha y hora en milisegundos epoch. Lo pone el menú por ti.</td>
+</tr>
+<tr>
+<td><code>Remind_Minutes</code></td>
+<td>Minutos antes del evento para enviar el recordatorio. Por defecto <code>30</code>. <code>0</code> = sin recordatorio.</td>
+</tr>
+<tr>
+<td><code>Reminded</code></td>
+<td>Automático: <code>true</code> cuando ya se envió el recordatorio.</td>
+</tr>
+</tbody></table></div>
+<p>Los jugadores con el cliente en español ven <code>Name_es</code> si existe; el resto ve <code>Name</code>. Los nombres admiten hasta 128 caracteres y las descripciones hasta 512.</p>
+<p>En el menú, el nombre y la descripción se escriben en el chat. Para poner los dos nombres a la vez, escríbelos como <code>English name | Nombre en español</code>: la primera parte va a <code>Name</code> y la segunda a <code>Name_es</code>. Escribe <code>cancel</code> (o <code>cancelar</code>) para dejar el texto como estaba. Si no escribes nada en 60 segundos, la petición caduca y tu siguiente mensaje sale al chat como siempre.</p>
+<h2 id="comandos-y-permisos"><a class="anchor" href="#comandos-y-permisos" aria-hidden="true">#</a>Comandos y permisos</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Comando</th>
+<th>Permiso (por defecto)</th>
+<th>Qué hace</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/events</code> (<code>/event</code>, <code>/eventos</code>)</td>
+<td><code>matsuri.command.events</code> (true)</td>
+<td>Lista los próximos eventos con su fecha y el tiempo restante.</td>
+</tr>
+<tr>
+<td><code>/events admin</code> (también <code>gui</code>, <code>manage</code>)</td>
+<td><code>matsuri.command.events.admin</code> (op)</td>
+<td>Abre el gestor de eventos.</td>
+</tr>
+<tr>
+<td><code>/matsuri reload</code></td>
+<td><code>matsuri.admin</code> (op)</td>
+<td>Recarga <code>events.yml</code> y el resto de archivos y textos de Matsuri.</td>
+</tr>
+</tbody></table></div>
+<p>Los nombres antiguos <code>chatalyst.command.events</code> y <code>chatalyst.command.events.admin</code> siguen funcionando.</p>
+<h2 id="si-lo-usabas-dentro-de-chatalyst"><a class="anchor" href="#si-lo-usabas-dentro-de-chatalyst" aria-hidden="true">#</a>Si lo usabas dentro de Chatalyst</h2>
+<p>Las versiones antiguas de Chatalyst traían los eventos programados. La primera vez que Matsuri arranca, copia tu <code>plugins/Chatalyst/events.yml</code> a <code>plugins/Matsuri/events.yml</code> tal cual, con todos los eventos ya programados, y tus textos <code>events</code> y <code>events-gui</code> de <code>plugins/Chatalyst/lang/</code>. De <code>plugins/Chatalyst/</code> no se borra nada, y Chatalyst ya no lee ese archivo. Los detalles están en <a href="matsuri#si-vienes-de-un-chatalyst-antiguo">Matsuri</a>.</p>
+<h2 id="limites"><a class="anchor" href="#limites" aria-hidden="true">#</a>Límites</h2>
+<ul>
+<li>Un evento ocurre una sola vez. No hay eventos repetidos: crea uno nuevo para la siguiente fecha.</li>
+<li>Los eventos son solo recordatorios y anuncios. No ejecutan comandos ni inician nada por sí mismos.</li>
+<li>Las fechas se enseñan en la zona horaria del servidor.</li>
+<li>Los eventos pasados se borran solos de <code>events.yml</code> una hora después de su hora de inicio.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="matsuri"><span>Anterior</span><strong>Matsuri (eventos)</strong></a><a class="pager-next" href="live-events"><span>Siguiente</span><strong>Eventos en vivo</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../es/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"es","root":"../../","site":"matsuri","strings":{"siteName":"Docs de Chatalyst","search":"Buscar","searchPlaceholder":"Buscar en la documentación…","noResults":"Sin resultados para","copy":"Copiar","copied":"Copiado","onThisPage":"En esta página","previous":"Anterior","next":"Siguiente","menu":"Menú","close":"Cerrar","themeLight":"Cambiar a tema claro","themeDark":"Cambiar a tema oscuro","note":"Nota","tip":"Consejo","warning":"Aviso","danger":"Peligro","filter":"Filtrar…","home":"Inicio"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

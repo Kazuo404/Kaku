@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 334" width="1040" height="334" role="img" aria-label="KAZARI — Adornment">
+<title>KAZARI — Adornment</title>
+<desc>A planted diagonal carries short hanging brush flourishes. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(189 167) scale(1.4476) translate(-108 -92)">
+<path fill-rule="evenodd" d="M37 160 C49 141 49 119 59 96 C68 76 85 63 106 49 C128 34 140 21 145 5 C150 27 145 45 129 59 C118 69 104 77 93 86 C75 101 66 122 57 138 C49 150 42 156 37 160 Z"/>
+<path fill-rule="evenodd" d="M68 66 C56 63 49 52 52 40 C55 30 64 21 64 12 C83 26 86 43 79 55 C75 61 72 64 68 66 Z"/>
+<path fill-rule="evenodd" d="M100 89 C115 76 128 73 141 74 C155 75 169 74 180 66 C176 83 161 96 143 98 C127 99 115 94 100 89 Z"/>
+<path fill-rule="evenodd" d="M76 112 C89 102 102 101 115 106 C128 112 143 114 155 110 C148 127 132 134 117 131 C102 128 94 116 76 112 Z"/>
+<path fill-rule="evenodd" d="M65 130 C79 127 91 134 94 147 C97 158 91 169 84 177 C83 165 77 157 70 150 C64 143 63 138 65 130 Z"/>
+</g>
+<g transform="translate(372.000 121.444) scale(1.42361)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 0H16V64H0Z M18 29 57 0H79L40 30 80 64H57L18 33Z"/>
+<path transform="translate(81 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(166 0)" fill-rule="evenodd" d="M4 0H76V11L28 50H76L70 64H0V53L48 14H0Z"/>
+<path transform="translate(243 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(329 0)" fill-rule="evenodd" d="M0 0H49C67 0 76 7 76 21C76 32 70 38 59 41L79 64H59L40 42H26L32 29H48C56 29 60 27 60 21C60 16 56 14 48 14H16V64H0Z"/>
+<path transform="translate(415 0)" fill-rule="evenodd" d="M0 6 6 0H17V58L11 64H0Z"/>
+</g>
+</g>
+</svg>

@@ -1,0 +1,494 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="ichiba">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Market &amp; trading · Ichiba Docs</title>
+  <meta name="description" content="A built-in auction house with escrow, instant buy or barter, face-to-face trades where nothing moves until both accept, and shop plugin announcements.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/ichiba/en/market">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/ichiba/en/market">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/ichiba/es/market">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/ichiba/en/market">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ichiba Docs">
+  <meta property="og:title" content="Market &amp; trading">
+  <meta property="og:description" content="A built-in auction house with escrow, instant buy or barter, face-to-face trades where nothing moves until both accept, and shop plugin announcements.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/ichiba/en/market.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/ichiba/ICHIBA_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F8B500;--brand-deep:#795609;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../ichiba/en/" aria-label="Ichiba Docs">
+        <img class="brand-lockup" src="../../theme/brands/ichiba/ICHIBA_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/market" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Ichiba</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../ichiba/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Ichiba</p><a class="nav-link" href="ichiba">Ichiba (market &amp; economy)</a><a class="nav-link" href="economy">Balance top</a><a class="nav-link is-active" aria-current="page" href="market">Market &amp; trading</a><a class="nav-link" href="rentals">Rentals</a><a class="nav-link" href="gifts">Gifts</a><a class="nav-link" href="store">Store, ranks &amp; Tebex</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#how-to-turn-it-on">How to turn it on</a></li><li class="toc-h2"><a href="#configuration">Configuration</a></li><li class="toc-h3"><a href="#auction-house">Auction house</a></li><li class="toc-h3"><a href="#items-that-cannot-be-sold">Items that cannot be sold</a></li><li class="toc-h3"><a href="#highlighted-names">Highlighted names</a></li><li class="toc-h3"><a href="#how-a-sale-works">How a sale works</a></li><li class="toc-h3"><a href="#direct-trade">Direct trade</a></li><li class="toc-h3"><a href="#external-shop-plugins">External shop plugins</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Ichiba</p><h1>Market &amp; trading</h1><p class="lead">A built-in auction house with escrow, instant buy or barter, face-to-face trades where nothing moves until both accept, and shop plugin announcements.</p></header>
+<article class="prose">
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The market is part of <strong>Ichiba</strong>, a separate plugin of the family with its own jar. Ichiba needs <strong>Kaku</strong>, the free core, and does not need Chatalyst. Its settings live in <code>plugins/Ichiba/market.yml</code> and you reload them with <code>/ichiba reload</code>. <code>/chatalyst reload</code> does not reload the market. See <a href="ichiba">Ichiba</a>.</p>
+</div>
+<p>The market covers trading between players in three ways:</p>
+<ul>
+<li><strong>Auction house</strong> (<code>/ah</code>): players list items for sale or auction. The item goes into escrow at once and the listing is announced in the trade channel with clickable buy and bid buttons.</li>
+<li><strong>Direct trade</strong> (<code>/trade</code>): two players open a shared window, add items and money, and nothing moves until both confirm.</li>
+<li><strong>External shop announcements</strong>: if you use AuctionHouse, QuickShop or a similar plugin, Chatalyst can announce their listings in the trade and auction channels. This one stays in Chatalyst, in <code>plugins/Chatalyst/economy.yml</code> (see <a href="#external-shop-plugins">External shop plugins</a>).</li>
+</ul>
+<p>The auction house and the direct trade ship <strong>disabled</strong>. Money needs <a href="https://www.spigotmc.org/resources/vault.34315/" rel="noopener">Vault</a> and an economy plugin.</p>
+<h2 id="how-to-turn-it-on"><a class="anchor" href="#how-to-turn-it-on" aria-hidden="true">#</a>How to turn it on</h2>
+<p>In <code>plugins/Ichiba/market.yml</code>, set <code>Market.Enabled: true</code> and/or <code>Trade.Enabled: true</code>, then run <code>/ichiba reload</code>. Enable the <code>trade</code> and <code>auction</code> <a href="../../chatalyst/en/channels">channels</a> too if you want the announcements to be visible (they are also turned on automatically when a supported market plugin is detected).</p>
+<p><strong>With and without Chatalyst.</strong> Ichiba works with only Kaku: <code>/ah</code> and <code>/trade</code> run, and the announcements go to every player online, with no Discord cards. When Chatalyst is installed too, the announcements go to its <code>trade</code> and <code>auction</code> channels. The sales cards in Discord come from <a href="../../hashi/en/discord-bot">Hashi</a> (<code>Discord.Market</code> in <code>plugins/Hashi/config.yml</code>), not from Chatalyst.</p>
+<p><strong>Coming from Chatalyst.</strong> The first time Ichiba starts next to a <code>plugins/Chatalyst/</code> folder, it copies your <code>Market</code> and <code>Trade</code> settings and the market texts you changed. Open listings, the stash (<code>/ah claim</code>) and the history stay as they were. See <a href="ichiba#coming-from-an-older-chatalyst">Coming from an older Chatalyst</a>.</p>
+<h2 id="configuration"><a class="anchor" href="#configuration" aria-hidden="true">#</a>Configuration</h2>
+<h3 id="auction-house"><a class="anchor" href="#auction-house" aria-hidden="true">#</a>Auction house</h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Market:
+  Enabled: false
+  Defer_To_Plugins: true
+  # Channels that receive the announcements (local only, never proxied).
+  Sale_Channel: trade
+  Auction_Channel: auction
+  Max_Listings: 10       # active listings per player (ichiba.market.bypasslimit ignores it)
+  Listing_Days: 7        # sales expire after this many days (item returns to the seller)
+  Instant_Buy: true
+  Tax_Percent: 0</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns the built-in auction house on.</td>
+</tr>
+<tr>
+<td><code>Defer_To_Plugins</code></td>
+<td><code>true</code></td>
+<td>Steps aside when a dedicated market plugin is installed.</td>
+</tr>
+<tr>
+<td><code>Sale_Channel</code> / <code>Auction_Channel</code></td>
+<td><code>trade</code> / <code>auction</code></td>
+<td>Channels that receive the announcements.</td>
+</tr>
+<tr>
+<td><code>Max_Listings</code></td>
+<td><code>10</code></td>
+<td>Active listings per player. Give <code>ichiba.market.limit.&lt;number&gt;</code> to allow a rank more; the highest wins.</td>
+</tr>
+<tr>
+<td><code>Listing_Days</code></td>
+<td><code>7</code></td>
+<td>Days before a sale expires and the item returns to the seller.</td>
+</tr>
+<tr>
+<td><code>Max_Stash</code></td>
+<td><code>54</code></td>
+<td>Item stacks that can wait in <code>/ah claim</code>. When full, new purchases and trades are refused until the player claims some.</td>
+</tr>
+<tr>
+<td><code>Instant_Buy</code></td>
+<td><code>true</code></td>
+<td>Buyers pay the listed price. <code>false</code> opens a negotiation with an online seller.</td>
+</tr>
+<tr>
+<td><code>Allow_Item_Offers</code></td>
+<td><code>true</code></td>
+<td>In a negotiation, buyers may offer items instead of, or on top of, money.</td>
+</tr>
+<tr>
+<td><code>Tax_Percent</code></td>
+<td><code>0</code></td>
+<td>The seller receives the price minus this percentage. The rest leaves the economy.</td>
+</tr>
+<tr>
+<td><code>Listing_Fee.Amount</code> / <code>Percent</code></td>
+<td><code>0</code> / <code>false</code></td>
+<td>Fee for listing. With <code>Percent: true</code>, the amount is a percentage of the price.</td>
+</tr>
+<tr>
+<td><code>Prices.Min_Sale</code>, <code>Max_Sale</code>, <code>Min_Start_Bid</code>, <code>Max_Start_Bid</code>, <code>Max_Buy_Now</code></td>
+<td><code>0</code></td>
+<td>Price limits. <code>0</code> means no limit.</td>
+</tr>
+<tr>
+<td><code>Auction.Default_Minutes</code></td>
+<td><code>60</code></td>
+<td>Auction length when the seller does not give one.</td>
+</tr>
+<tr>
+<td><code>Auction.Max_Minutes</code></td>
+<td><code>1440</code></td>
+<td>Maximum auction length.</td>
+</tr>
+<tr>
+<td><code>Auction.Min_Increment_Percent</code></td>
+<td><code>5</code></td>
+<td>Each bid must beat the previous one by at least this percentage.</td>
+</tr>
+<tr>
+<td><code>Auction.Anti_Snipe.Window_Seconds</code> / <code>Extend_Seconds</code></td>
+<td><code>30</code> / <code>30</code></td>
+<td>A bid in the last seconds extends the auction. <code>0</code> turns it off.</td>
+</tr>
+<tr>
+<td><code>Blocked_Worlds</code></td>
+<td><code>[]</code></td>
+<td>Worlds where <code>/ah</code> cannot be used.</td>
+</tr>
+<tr>
+<td><code>Block_Bedrock_Players</code></td>
+<td><code>false</code></td>
+<td>Keeps Bedrock players out.</td>
+</tr>
+<tr>
+<td><code>Watchlist_Max</code></td>
+<td><code>45</code></td>
+<td>Saved listings per player.</td>
+</tr>
+<tr>
+<td><code>Security.Click_Cooldown_Ms</code>, <code>Claim_Cooldown_Ms</code>, <code>Listing_Cooldown_Ms</code></td>
+<td><code>250</code> / <code>1000</code> / <code>3000</code></td>
+<td>Short waits against click spam.</td>
+</tr>
+<tr>
+<td><code>Security.Log_Admin_Actions</code></td>
+<td><code>true</code></td>
+<td>Logs staff actions, shown with <code>/ah log</code>.</td>
+</tr>
+<tr>
+<td><code>Highlight.Enabled</code></td>
+<td><code>false</code></td>
+<td>Colors the product name of listings by sellers with a highlight permission.</td>
+</tr>
+<tr>
+<td><code>Sound.Enabled</code></td>
+<td><code>true</code></td>
+<td>Plays a chime to players who receive market announcements.</td>
+</tr>
+<tr>
+<td><code>Sound.Key</code></td>
+<td><code>minecraft:block.amethyst_block.chime</code></td>
+<td>The sound that plays.</td>
+</tr>
+<tr>
+<td><code>Sound.Volume</code> / <code>Sound.Pitch</code></td>
+<td><code>0.8</code> / <code>1.1</code></td>
+<td>Volume and pitch of that sound.</td>
+</tr>
+</tbody></table></div>
+<h3 id="items-that-cannot-be-sold"><a class="anchor" href="#items-that-cannot-be-sold" aria-hidden="true">#</a>Items that cannot be sold</h3>
+<p><code>Blocked</code> lists what the auction house refuses. By default it blocks admin items:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Blocked:
+    Materials: [bedrock, barrier, command_block, chain_command_block, repeating_command_block,
+      structure_block, structure_void, jigsaw, debug_stick, light, knowledge_book]
+    Name_Contains: []
+    Lore_Contains: []
+    Data_Keys: []
+    As_Whitelist: false
+    Allow_Damaged: true
+    Allow_Repaired: true</code></pre></div>
+<p><code>Name_Contains</code> and <code>Lore_Contains</code> block words in the item name or description. <code>Data_Keys</code> blocks items that carry another plugin&#39;s data (<code>plugin:key</code> or just <code>plugin</code>). With <code>As_Whitelist: true</code>, <strong>only</strong> the listed materials can be sold.</p>
+<h3 id="highlighted-names"><a class="anchor" href="#highlighted-names" aria-hidden="true">#</a>Highlighted names</h3>
+<p><code>Highlight.Ranks</code> pairs a permission with a color. The first permission the seller has wins:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">  Highlight:
+    Enabled: false
+    Ranks:
+      - Permission: ichiba.market.highlight.mvp
+        Color: &quot;&lt;yellow&gt;&quot;
+      - Permission: ichiba.market.highlight.vip
+        Color: &quot;&lt;white&gt;&quot;</code></pre></div>
+<p>You can use your own hex color or gradient. With a gradient, the first color is usually the one used.</p>
+<h3 id="how-a-sale-works"><a class="anchor" href="#how-a-sale-works" aria-hidden="true">#</a>How a sale works</h3>
+<ol>
+<li>The seller holds the item and runs <code>/ah sell &lt;price&gt;</code>, or <code>/ah auction &lt;starting bid&gt; [minutes] [buy now]</code>. <code>/ah publish</code> opens a publishing window instead, with exact price controls, a description and an optional scheduled launch.</li>
+<li>The item leaves the seller&#39;s inventory and waits in escrow. The listing is announced with the item tooltip and buttons.</li>
+<li>With <code>Instant_Buy: true</code>, a buyer pays the listed price. With <code>false</code>, <code>/ah buy &lt;id&gt;</code> opens a negotiation with the online seller: the buyer can offer money, items or both, any change resets both confirmations, and the deal completes only when both accept. If the seller is offline, the sale closes at the listed price.</li>
+<li>Auctions take bids with <code>/ah bid &lt;id&gt; &lt;amount&gt;</code>. At the end the winner is charged and receives the item. If payment fails, the item returns to the seller.</li>
+<li>Anything that does not fit in an inventory, or belongs to an offline player, waits in <code>/ah claim</code>.</li>
+</ol>
+<p><code>/ah sell &lt;buy now&gt; &lt;starting bid&gt;</code> creates an auction that can also be bought right away.</p>
+<p><code>/ah</code> opens a browser with the listings.</p>
+<h3 id="direct-trade"><a class="anchor" href="#direct-trade" aria-hidden="true">#</a>Direct trade</h3>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Trade:
+  Enabled: false
+  Allow_Money: true          # let each side add money (needs Vault); false = items only
+  Request_Timeout_Seconds: 60</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns <code>/trade</code> on.</td>
+</tr>
+<tr>
+<td><code>Allow_Money</code></td>
+<td><code>true</code></td>
+<td>Each side can add money. <code>false</code> = items only (no Vault needed).</td>
+</tr>
+<tr>
+<td><code>Request_Timeout_Seconds</code></td>
+<td><code>60</code></td>
+<td>How long a trade request stays open.</td>
+</tr>
+</tbody></table></div>
+<p>Both players must be online on the same server. Any change clears both confirmations. If someone disconnects or cancels, every item goes back to its owner. Delivery goes through the claim stash, so a full inventory never drops items on the ground.</p>
+<h3 id="external-shop-plugins"><a class="anchor" href="#external-shop-plugins" aria-hidden="true">#</a>External shop plugins</h3>
+<p>This section is not in Ichiba: it is Chatalyst&#39;s, in <code>plugins/Chatalyst/economy.yml</code>, and it is reloaded with <code>/cht reload</code>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Trade_Plugins:
+  Announce:
+    Enabled: false
+    Cooldown_Seconds: 60
+    # &quot;&lt;command without slash&gt;&quot;: &lt;channel that receives the announcement&gt;
+    Commands:
+      ah sell: auction
+      auc sell: auction
+      auction sell: auction
+      auctionhouse sell: auction
+      crazyauctions sell: auction
+      qs create: trade
+      quickshop create: trade</code></pre></div>
+<p>With <code>Enabled: true</code>, when a player runs one of these commands Chatalyst announces it in the given channel, in each reader&#39;s language, with a per-player cooldown. Detected plugins include AuctionHouse, zAuctionHouse, zAuctionHouseV3, CrazyAuctions, PlayerAuctions, AuctionMaster, QuickShop, QuickShop-Hikari, ChestShop, ShopGUI+, EconomyShopGUI, DynamicShop and BossShopPro.</p>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<p><code>/ah</code> also answers to <code>/auctionhouse</code>, <code>/subastas</code> and <code>/subasta</code>, and its subcommands also have Spanish names (<code>/ah vender</code>, <code>/ah comprar</code>, <code>/ah pujar</code>, <code>/ah cancelar</code>, <code>/ah recoger</code>, <code>/ah historial</code>). All player commands below need <code>ichiba.command.market</code> (everyone). The permissions use the <code>ichiba.</code> prefix. The old names with <code>chatalyst.</code> still work as aliases, so your LuckPerms setup does not change.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/ah</code></td>
+<td>Opens the auction house.</td>
+</tr>
+<tr>
+<td><code>/ah publish</code></td>
+<td>Opens the publishing window.</td>
+</tr>
+<tr>
+<td><code>/ah sell &lt;price&gt;</code></td>
+<td>Sells the held item. With no price it opens the publishing window, like <code>/ah publish</code>.</td>
+</tr>
+<tr>
+<td><code>/ah sell &lt;buy now&gt; &lt;starting bid&gt;</code></td>
+<td>An auction that can also be bought now.</td>
+</tr>
+<tr>
+<td><code>/ah auction &lt;starting bid&gt; [minutes] [buy now]</code></td>
+<td>Auctions the held item.</td>
+</tr>
+<tr>
+<td><code>/ah buy &lt;id&gt;</code> / <code>/ah bid &lt;id&gt; &lt;amount&gt;</code></td>
+<td>Buys or bids.</td>
+</tr>
+<tr>
+<td><code>/ah view &lt;id&gt;</code> (<code>/ah ver &lt;id&gt;</code>)</td>
+<td>Shows one listing.</td>
+</tr>
+<tr>
+<td><code>/ah buynow &lt;id&gt;</code></td>
+<td>Buys an auction right away.</td>
+</tr>
+<tr>
+<td><code>/ah search &lt;text&gt;</code></td>
+<td>Searches the listings.</td>
+</tr>
+<tr>
+<td><code>/ah watch &lt;id&gt;</code> / <code>/ah watchlist</code></td>
+<td>Saves a listing / shows your saved ones.</td>
+</tr>
+<tr>
+<td><code>/ah bids</code> / <code>/ah active</code></td>
+<td>Your bids / your listings.</td>
+</tr>
+<tr>
+<td><code>/ah cancel &lt;id&gt;</code></td>
+<td>Cancels your listing.</td>
+</tr>
+<tr>
+<td><code>/ah claim</code> (<code>/ah expired</code>, <code>/ah collection</code>)</td>
+<td>Collects items waiting for you.</td>
+</tr>
+<tr>
+<td><code>/ah history</code></td>
+<td>Your latest transactions.</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Staff command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/ah ban &lt;player&gt; [30m|2h|7d] [reason]</code></td>
+<td><code>ichiba.market.admin</code> (op)</td>
+<td>Bans a player from the auction house.</td>
+</tr>
+<tr>
+<td><code>/ah unban &lt;player&gt;</code></td>
+<td><code>ichiba.market.admin</code></td>
+<td>Removes that ban.</td>
+</tr>
+<tr>
+<td><code>/ah log</code></td>
+<td><code>ichiba.market.admin</code></td>
+<td>Shows the latest staff actions.</td>
+</tr>
+<tr>
+<td><code>/ah credits list|retry &lt;id&gt;|paid &lt;id&gt;</code></td>
+<td><code>ichiba.market.reconcile</code> (op)</td>
+<td>Reconciles queued refunds.</td>
+</tr>
+<tr>
+<td><code>/ah settlements list|paid &lt;id&gt;|unpaid &lt;id&gt;</code></td>
+<td><code>ichiba.market.reconcile</code></td>
+<td>Resolves a payment interrupted by a crash. Check your economy&#39;s records first.</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Trade command</th>
+<th>Permission (default)</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/trade &lt;player&gt;</code> (<code>/intercambio</code>, <code>/intercambiar</code>)</td>
+<td><code>ichiba.command.trade</code> (true)</td>
+<td>Requests a trade.</td>
+</tr>
+<tr>
+<td><code>/trade accept [player]</code> / <code>/trade deny</code></td>
+<td><code>ichiba.command.trade</code></td>
+<td>Answers a request.</td>
+</tr>
+<tr>
+<td><code>/trade settlements list|paid &lt;id&gt;|unpaid &lt;id&gt;</code></td>
+<td><code>ichiba.market.reconcile</code> (op)</td>
+<td>Resolves a money trade interrupted by a crash.</td>
+</tr>
+</tbody></table></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>Default</th>
+<th>What it allows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>ichiba.market.limit.&lt;n&gt;</code></td>
+<td>false</td>
+<td>Allows <code>&lt;n&gt;</code> active listings (up to <code>200</code>). The highest one a player has wins; a lower one never reduces <code>Max_Listings</code>.</td>
+</tr>
+<tr>
+<td><code>ichiba.market.bypasslimit</code></td>
+<td>op</td>
+<td>No limit on active listings.</td>
+</tr>
+<tr>
+<td><code>ichiba.market.manage</code></td>
+<td>op</td>
+<td>Cancel anyone&#39;s listing.</td>
+</tr>
+<tr>
+<td><code>ichiba.market.reconcile</code></td>
+<td>op</td>
+<td>Use the reconciliation tools (credits, settlements): they move money by hand, so keep them for owners.</td>
+</tr>
+<tr>
+<td><code>ichiba.market.highlight.vip</code> / <code>.mvp</code></td>
+<td>false</td>
+<td>Highlighted product names.</td>
+</tr>
+</tbody></table></div>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>The auction house is per server on purpose, even with a shared database: listings, stashes, history and announcements never cross the proxy, so one item cannot be bought from two servers at once.</li>
+<li>A negotiation (<code>Instant_Buy: false</code>) is only possible while the seller is online.</li>
+<li>External shop announcements fire when the command runs. A listing the other plugin rejects may still be announced; raise <code>Cooldown_Seconds</code> to keep the channel calm.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="economy"><span>Previous</span><strong>Balance top</strong></a><a class="pager-next" href="rentals"><span>Next</span><strong>Rentals</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"ichiba","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

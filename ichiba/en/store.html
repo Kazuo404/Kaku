@@ -1,0 +1,622 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="ichiba">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Store, ranks &amp; Tebex · Ichiba Docs</title>
+  <meta name="description" content="Sell ranks and one-time goods through Tebex with deliveries that are never lost. Rank catalog, in-game storefront, item claims and purchase celebrations.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/ichiba/en/store">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/ichiba/en/store">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/ichiba/es/store">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/ichiba/en/store">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ichiba Docs">
+  <meta property="og:title" content="Store, ranks &amp; Tebex">
+  <meta property="og:description" content="Sell ranks and one-time goods through Tebex with deliveries that are never lost. Rank catalog, in-game storefront, item claims and purchase celebrations.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/ichiba/en/store.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/ichiba/ICHIBA_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F8B500;--brand-deep:#795609;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../ichiba/en/" aria-label="Ichiba Docs">
+        <img class="brand-lockup" src="../../theme/brands/ichiba/ICHIBA_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/store" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Ichiba</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../ichiba/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Ichiba</p><a class="nav-link" href="ichiba">Ichiba (market &amp; economy)</a><a class="nav-link" href="economy">Balance top</a><a class="nav-link" href="market">Market &amp; trading</a><a class="nav-link" href="rentals">Rentals</a><a class="nav-link" href="gifts">Gifts</a><a class="nav-link is-active" aria-current="page" href="store">Store, ranks &amp; Tebex</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#where-each-thing-lives">Where each thing lives</a></li><li class="toc-h2"><a href="#the-rank-catalog">The rank catalog</a></li><li class="toc-h3"><a href="#coming-from-an-older-chatalyst">Coming from an older Chatalyst</a></li><li class="toc-h2"><a href="#selling-ranks-with-tebex">Selling ranks with Tebex</a></li><li class="toc-h3"><a href="#nothing-paid-for-is-ever-lost">Nothing paid for is ever lost</a></li><li class="toc-h3"><a href="#a-purchase-that-arrives-when-no-store-is-running">A purchase that arrives when no store is running</a></li><li class="toc-h3"><a href="#payments-outside-tebex">Payments outside Tebex</a></li><li class="toc-h2"><a href="#selling-items-commands-and-money">Selling items, commands and money</a></li><li class="toc-h3"><a href="#for-players">For players</a></li><li class="toc-h2"><a href="#the-storefront-ranks">The storefront: /ranks</a></li><li class="toc-h3"><a href="#sections">Sections</a></li><li class="toc-h2"><a href="#purchase-celebration">Purchase celebration</a></li><li class="toc-h2"><a href="#commands-and-permissions">Commands and permissions</a></li><li class="toc-h2"><a href="#coming-from-an-older-chatalyst-2">Coming from an older Chatalyst</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Ichiba</p><h1>Store, ranks &amp; Tebex</h1><p class="lead">Sell ranks and one-time goods through Tebex with deliveries that are never lost. Rank catalog, in-game storefront, item claims and purchase celebrations.</p></header>
+<article class="prose">
+<p>The store and Tebex are part of <strong><a href="ichiba">Ichiba</a></strong>, the economy plugin of the family. They connect your Tebex store to the game without a second queue or a separate plugin, and they sell two kinds of things, treated differently on purpose:</p>
+<ul>
+<li><strong>Ranks</strong> are a <em>state</em>. The player holds the rank, it may expire, and if it ever goes missing Ichiba puts it back. Ranks are defined in the rank catalog, <code>plugins/Kaku/ranks.yml</code>, and repaired continuously.</li>
+<li><strong>Goods</strong> (items, commands, money) are an <em>event</em>. They are handed over exactly once and never repeated, even if the command arrives twice. Goods are defined in <code>plugins/Ichiba/store.yml</code>.</li>
+</ul>
+<p>In both cases a purchase is written to disk before anything is given, because Tebex considers a command done the moment it sends it and never resends it. Nothing depends on Tebex retrying.</p>
+<p>Players browse everything in one in-game storefront, <code>/ranks</code>, and collect their goods with <code>/store claim</code>. To give a prize to everyone online, see <code>/giveall</code> in <a href="../../matsuri/en/giveaways">giveaways</a> (part of <a href="../../matsuri/en/matsuri">Matsuri</a>). A giveaway can also give a rank or a product from this store as a prize.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>You need the official Tebex plugin installed. Ichiba uses its command executor and never polls Tebex a second time, which would risk delivering the same purchase twice.</p>
+</div>
+<h2 id="where-each-thing-lives"><a class="anchor" href="#where-each-thing-lives" aria-hidden="true">#</a>Where each thing lives</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>What</th>
+<th>Where</th>
+<th>Reload with</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The one-time item store (<code>Store</code>, <code>Store_Catalog</code>, <code>Store_Sections</code>)</td>
+<td><code>plugins/Ichiba/store.yml</code></td>
+<td><code>/ichiba reload</code></td>
+</tr>
+<tr>
+<td>Tebex: paid ranks, the <code>/ranks</code> storefront and the purchase celebrations (<code>Tebex</code>)</td>
+<td><code>plugins/Ichiba/tebex.yml</code></td>
+<td><code>/ichiba reload</code></td>
+</tr>
+<tr>
+<td>The rank catalog (<code>Rank_Catalog</code>)</td>
+<td><code>plugins/Kaku/ranks.yml</code></td>
+<td><code>/kaku reload</code></td>
+</tr>
+<tr>
+<td>Discord account linking, rank sync with Discord, the reward for linking and for boosting</td>
+<td>Hashi, <code>plugins/Hashi/config.yml</code> (see <a href="../../hashi/en/discord-bot">Discord bot</a>)</td>
+<td><code>/hashi reload</code></td>
+</tr>
+</tbody></table></div>
+<p>The global celebration design is saved in <code>plugins/Ichiba/tebex.yml</code>; the design of each rank, in its entry of <code>ranks.yml</code>. Ichiba needs only Kaku: <strong>Chatalyst and Hashi are optional</strong>. With Hashi installed, Discord gets the rank sync and the staff notices; without it, the store works the same.</p>
+<p>Both parts ship <strong>off</strong> (<code>Store.Enabled: false</code>, <code>Tebex.Enabled: false</code>, <code>Tebex.Shop.Enabled: false</code>). Turn on only what you sell.</p>
+<h2 id="the-rank-catalog"><a class="anchor" href="#the-rank-catalog" aria-hidden="true">#</a>The rank catalog</h2>
+<p>Every rank is declared once in <code>Rank_Catalog</code>, in the file <code>plugins/Kaku/ranks.yml</code>. The catalog belongs to <strong>Kaku</strong>, the free core, so every plugin of the family reads the same one: the Discord rank sync, the store and Tebex in Ichiba, and the rank prizes of the giveaways in <a href="../../matsuri/en/matsuri">Matsuri</a> (which give the right group even when Chatalyst is not installed). The key (<code>vip</code> below) is a stable ID used by Tebex, Discord and the storefront. It is empty by default:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml"># plugins/Kaku/ranks.yml
+Rank_Catalog: {}</code></pre></div>
+<p>After editing the file, run <code>/kaku reload</code>. It answers <code>Ranks: ranks.yml was reloaded (N rank(s)).</code> and the plugins that read it refresh by themselves. <code>/chatalyst reload</code> does not reload the catalog.</p>
+<p>If the file has a YAML syntax error, Kaku keeps using the previous catalog and <code>/kaku reload</code> says so: <code>... has a YAML syntax error: ... The previous catalog stays in use.</code> Fix the file and reload again.</p>
+<p>An example, taken from the comments of the real file:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml"># plugins/Kaku/ranks.yml
+Rank_Catalog:
+  vip:
+    LuckPerms_Group: &quot;vip&quot;
+    Discord_Role_Id: &quot;222222222222222222&quot;
+    Discord_Priority: 100
+    Tebex_Enabled: true
+    Tebex_Duration: &quot;permanent&quot;
+    Presentation:
+      Use_Global: true
+    Shop:
+      Visible: true
+      Display_Name: &quot;&lt;white&gt;&lt;bold&gt;VIP&lt;/bold&gt;&lt;/white&gt;&quot;
+      Description:
+        - &quot;&lt;gray&gt;Exclusive chat colors and cosmetics&quot;
+        - &quot;&lt;gray&gt;Supports the server&quot;
+      Icon: EMERALD
+      Price: &quot;$9.99 USD&quot;
+      Purchase_Url: &quot;https://your-store.tebex.io/package/1234567&quot;
+      Order: 10
+      Featured: true
+      View_Permission: &quot;&quot;
+      Preview:
+        - Icon: DIAMOND_HELMET
+          Name: &quot;&lt;white&gt;Rank prefix&quot;
+          Lore:
+            - &quot;&lt;gray&gt;Shown in chat and the tab list&quot;</code></pre></div>
+<p>Names and descriptions accept any color of your own, including gradients and hex codes.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>LuckPerms_Group</code></td>
+<td>The exact LuckPerms group this rank gives</td>
+</tr>
+<tr>
+<td><code>Discord_Role_Id</code></td>
+<td>The Discord role that goes with it (see <a href="../../hashi/en/discord-bot#rank-sync">Discord bot</a>)</td>
+</tr>
+<tr>
+<td><code>Discord_Priority</code></td>
+<td>Which role wins when a member holds several</td>
+</tr>
+<tr>
+<td><code>Discord_Control</code></td>
+<td>What editing the Discord role may do in game: <code>FULL</code> (default, gives and takes the rank), <code>REMOVE</code> (only takes it) or <code>NONE</code> (never changes it, good for owner ranks)</td>
+</tr>
+<tr>
+<td><code>Tebex_Enabled</code></td>
+<td>Whether Tebex may deliver this rank</td>
+</tr>
+<tr>
+<td><code>Tebex_Duration</code></td>
+<td><code>permanent</code>, or a duration such as <code>30d</code> or <code>12h</code></td>
+</tr>
+<tr>
+<td><code>Presentation</code></td>
+<td>Celebration shown on delivery; <code>Use_Global: true</code> uses the global one</td>
+</tr>
+<tr>
+<td><code>Shop</code></td>
+<td>The card shown in <code>/ranks</code>. Needs <code>Visible: true</code> and a real HTTPS <code>Purchase_Url</code></td>
+</tr>
+<tr>
+<td><code>Shop.Icon</code></td>
+<td>A vanilla material (<code>EMERALD</code>) or an ItemsAdder id (<code>myserver:vip_icon</code>)</td>
+</tr>
+<tr>
+<td><code>Shop.Preview</code></td>
+<td>What the buyer sees before paying. Write here exactly what the rank includes</td>
+</tr>
+<tr>
+<td><code>Shop.Preview_Kit</code></td>
+<td>The name of a kit you already have in AdvancedKits, PlayerKits2 or PlayerKits, to show its real contents instead of writing a <code>Preview</code>. An explicit <code>Preview</code> wins</td>
+</tr>
+</tbody></table></div>
+<p>Every text also accepts an <code>_es</code> version (<code>Display_Name_es</code>, <code>Description_es</code>...) that Spanish-speaking clients see instead. A missing translation falls back to the base text.</p>
+<h3 id="coming-from-an-older-chatalyst"><a class="anchor" href="#coming-from-an-older-chatalyst" aria-hidden="true">#</a>Coming from an older Chatalyst</h3>
+<p>Older versions kept the catalog in <code>plugins/Chatalyst/integrations.yml</code>. The first time Kaku starts next to it, it copies the catalog once to <code>plugins/Kaku/ranks.yml</code> and says so in the console. From then on edit only <code>plugins/Kaku/ranks.yml</code>: the old section in <code>integrations.yml</code> does nothing, and <code>/cht doctor</code> tells you it is still there. If the old file cannot be read, Kaku starts with <strong>no catalog</strong>, says so in the console as SEVERE and tries again on every start and on <code>/kaku reload</code>. Meanwhile Tebex rejects the deliveries, because it knows no rank. Fix the file and run <code>/kaku reload</code>. The details are in <a href="../../kaku/en/upgrading#the-rank-catalog-now-belongs-to-kaku">Updating</a>.</p>
+<h2 id="selling-ranks-with-tebex"><a class="anchor" href="#selling-ranks-with-tebex" aria-hidden="true">#</a>Selling ranks with Tebex</h2>
+<p>Turn it on in <code>plugins/Ichiba/tebex.yml</code> and run <code>/ichiba reload</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml"># plugins/Ichiba/tebex.yml
+Tebex:
+  Enabled: false
+  Console_Only: true
+  Reconcile:
+    Interval_Seconds: 300
+    Batch_Size: 10
+  Allowed_Groups: []
+  Notify_Discord: true</code></pre></div>
+<p>Then, in your Tebex panel, give the package these commands (<code>vip</code> is the catalog ID):</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Initial:             ichiba tebex grant {id} vip {transaction}
+Refund/Chargeback:   ichiba tebex revoke {id} vip {transaction}</code></pre></div>
+<p>Do <strong>not</strong> add an Expiry command in Tebex when the rank has a finite <code>Tebex_Duration</code>: Ichiba ends the rank on its own, and an early renewal is stacked after the time the player already has, so a <code>revoke</code> fired by Tebex when the renewal&#39;s own period runs out would cut time the player paid for. Use <code>Expiry: ichiba tebex revoke {id} vip {transaction}</code> only for a rank with <code>Tebex_Duration: permanent</code> whose length Tebex manages (a subscription). Always use <code>{id}</code> (the player&#39;s UUID), not <code>{username}</code>: a name can change, a UUID never does.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The commands you may already have in your Tebex panel (<code>chatalyst tebex grant ...</code>, <code>chatalyst store give ...</code>) <strong>keep working, you do not have to change them</strong>. With Chatalyst installed, its bridge answers them. Without Chatalyst, Ichiba answers them: it registers the word <code>chatalyst</code> only if nobody else has it, and says so in the console: <code>Chatalyst is not installed: /chatalyst store|tebex ... is answered by Ichiba, so the commands in your Tebex panel keep working.</code> Use the <code>ichiba</code> ones in new packages.</p>
+</div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns rank delivery on. The <code>/ranks</code> storefront also needs it</td>
+</tr>
+<tr>
+<td><code>Console_Only</code></td>
+<td><code>true</code></td>
+<td>Only the console (Tebex) may run the delivery commands. Keep it on</td>
+</tr>
+<tr>
+<td><code>Reconcile.Interval_Seconds</code></td>
+<td><code>300</code></td>
+<td>How often the background check runs</td>
+</tr>
+<tr>
+<td><code>Reconcile.Batch_Size</code></td>
+<td><code>10</code></td>
+<td>Players checked per pass. Half of it is reserved for ranks that just expired</td>
+</tr>
+<tr>
+<td><code>Allowed_Groups</code></td>
+<td><code>[]</code></td>
+<td>Groups Tebex may give. Empty = any existing group; list your store ranks for maximum safety</td>
+</tr>
+<tr>
+<td><code>Notify_Discord</code></td>
+<td><code>true</code></td>
+<td>Announces deliveries in the private staff Discord channel. Needs <a href="../../hashi/en/discord-bot">Hashi</a></td>
+</tr>
+</tbody></table></div>
+<h3 id="nothing-paid-for-is-ever-lost"><a class="anchor" href="#nothing-paid-for-is-ever-lost" aria-hidden="true">#</a>Nothing paid for is ever lost</h3>
+<p>A purchase is stored as what the player owns: the rank, its exact expiry and the transaction. The LuckPerms group and the Discord role are then derived from that record. Ichiba compares the record with reality and repairs any difference when the player joins, after every purchase, when a buyer links Discord, and in a slow background sweep.</p>
+<p>This covers a failed delivery, but also things no retry could notice: a rank removed by hand, a Discord sync overwriting a paid group, or a restored backup.</p>
+<p>A rank ends when its <code>Tebex_Duration</code> runs out. The expiry is written onto the LuckPerms group itself, so permissions stop at the exact second, and the sweep then updates the Discord role and the record.</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Ichiba only touches groups it delivered itself, so a rank you gave by hand is never removed. The flip side: if you remove a <strong>paid</strong> rank by hand in LuckPerms, it comes back on the next check, because the purchase says the player still owns it. Use <code>ichiba tebex revoke</code> or let the duration end it.</p>
+</div>
+<h3 id="a-purchase-that-arrives-when-no-store-is-running"><a class="anchor" href="#a-purchase-that-arrives-when-no-store-is-running" aria-hidden="true">#</a>A purchase that arrives when no store is running</h3>
+<p>Tebex considers a command done the moment it sends it and never resends it, so a delivery that reaches a server with no store could be lost without anyone noticing. It is not. If a delivery arrives from the console or RCON (<code>chatalyst store|tebex ...</code> or <code>ichiba store|tebex ...</code>) and the store is not running (Ichiba is not installed, or its store did not start), the purchase is <strong>saved</strong> in Kaku&#39;s queue and the console and the staff are warned loudly. If Ichiba is installed but did not start, the word <code>ichiba</code> would answer nothing, so <strong>Kaku answers it</strong> (and <code>chatalyst</code> too, if nobody else has it) just to save the delivery. Kaku gives the word back as soon as the plugin that owns it starts. See <a href="../../kaku/en/family#your-tebex-purchases-are-not-lost">Manage the family</a>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">No store is running, so a purchase arrived with nowhere to go and was SAVED (not delivered): /chatalyst store give ... . It will be delivered when the store starts.</code></pre></div>
+<p>The first words change slightly depending on who catches the delivery: Chatalyst&#39;s bridge says <code>No store is running, ...</code>, while Kaku and Ichiba say <code>The store is not running, ...</code>. The meaning and what you have to do are the same.</p>
+<p>When the store starts, the saved purchases are delivered once, and the console says:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Shop bridge queue: N of M parked purchase(s) handled at startup.</code></pre></div>
+<ul>
+<li>If <code>Store.Enabled</code> or <code>Tebex.Enabled</code> is <code>false</code>, the purchase <strong>waits</strong> and the console says so as SEVERE (<code>... paid purchase(s) are still parked and NOT delivered</code>). Turn it on and run <code>/ichiba reload</code>, or restart.</li>
+<li>If the purchase cannot even be saved, the console says <code>... could NOT be saved ... It was NOT recorded: deliver it by hand.</code> followed by the whole command, ready to give by hand.</li>
+<li>A player cannot save anything in the queue: it only takes what comes from the console or RCON, and it is run afterwards as the console. Queries (<code>status</code>, <code>test</code>, <code>gui</code>) are never saved.</li>
+</ul>
+<h3 id="payments-outside-tebex"><a class="anchor" href="#payments-outside-tebex" aria-hidden="true">#</a>Payments outside Tebex</h3>
+<p>For a payment taken elsewhere (a direct transfer, a deal on Discord), deliver it by hand with the payment reference:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/ichiba tebex grant &lt;player-or-uuid&gt; &lt;rank&gt; &lt;payment-id&gt;</code></pre></div>
+<p>The duration comes from the rank&#39;s <code>Tebex_Duration</code>. The payment lands in the same ledger as a Tebex purchase, so it is repaired, renewed and refunded the same way.</p>
+<h2 id="selling-items-commands-and-money"><a class="anchor" href="#selling-items-commands-and-money" aria-hidden="true">#</a>Selling items, commands and money</h2>
+<p>Goods live in <code>plugins/Ichiba/store.yml</code>; after editing it, run <code>/ichiba reload</code>. The store is off and the catalog is empty by default:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml"># plugins/Ichiba/store.yml
+Store:
+  Enabled: false
+  Console_Only: true
+  Command: &quot;store&quot;
+  Command_Aliases:
+    - &quot;tienda&quot;
+    - &quot;claimitems&quot;
+  Delivery: AUTO
+  Join_Delay_Ticks: 40
+  Retry_Interval_Seconds: 60
+  Required_Free_Slots: 2
+  Notify_Discord: true
+  Web_Url: &quot;&quot;
+
+Store_Catalog: {}</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns the item store on</td>
+</tr>
+<tr>
+<td><code>Console_Only</code></td>
+<td><code>true</code></td>
+<td>Only the console (Tebex) may run the delivery command</td>
+</tr>
+<tr>
+<td><code>Command</code> / <code>Command_Aliases</code></td>
+<td><code>store</code> / <code>tienda</code>, <code>claimitems</code></td>
+<td>The player command. Registered only while the store is on; skipped with a warning if another plugin owns it. While the store is on, <code>/ichiba:store</code> (the same label with the <code>ichiba:</code> prefix) works even if another plugin took the plain name</td>
+</tr>
+<tr>
+<td><code>Delivery</code></td>
+<td><code>AUTO</code></td>
+<td><code>AUTO</code> hands goods over as soon as the buyer is online with room. <code>MANUAL</code> waits for <code>/store claim</code></td>
+</tr>
+<tr>
+<td><code>Join_Delay_Ticks</code></td>
+<td><code>40</code></td>
+<td>Wait after joining before an automatic delivery</td>
+</tr>
+<tr>
+<td><code>Retry_Interval_Seconds</code></td>
+<td><code>60</code></td>
+<td>How often pending deliveries are retried</td>
+</tr>
+<tr>
+<td><code>Required_Free_Slots</code></td>
+<td><code>2</code></td>
+<td>Free inventory slots needed before items are handed over</td>
+</tr>
+<tr>
+<td><code>Notify_Discord</code></td>
+<td><code>true</code></td>
+<td>Announces deliveries in the private staff Discord channel. Needs <a href="../../hashi/en/discord-bot">Hashi</a></td>
+</tr>
+<tr>
+<td><code>Web_Url</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Address of your web store (<code>https://</code> only), shown as a button in the <code>/store</code> purchases menu. Empty = hidden</td>
+</tr>
+</tbody></table></div>
+<p>The Tebex package runs:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">ichiba store give {id} &lt;product_id&gt; {transaction} {purchaseQuantity}</code></pre></div>
+<p>(<code>chatalyst store give ...</code> still works, as explained above.)</p>
+<p>The fifth argument, <code>{purchaseQuantity}</code>, is optional. When a package can be bought several times in one payment, it makes Ichiba record one delivery per unit (up to 64), so a buyer who pays for 3 gets 3. Without it, every purchase counts as one unit. If Tebex runs the same command again for each unit and the command has no <code>{purchaseQuantity}</code>, the extra units are treated as repeats and not delivered, and the console warns about it. Add <code>{purchaseQuantity}</code> or turn on Quantity Lock for that package in Tebex. A value that is not a number from 1 to 64 is delivered as the nearest valid amount (1 if unreadable), with an error in the console so you can hand over anything missing.</p>
+<p>Each product in <code>Store_Catalog</code> is made of what it delivers: <code>Items</code> (materials with amount, name, lore, enchantments, model data and glow), <code>Commands</code> (console commands with <code>{player}</code> and <code>{uuid}</code>, for crate keys, pets or anything another plugin owns) and/or money (<code>Money</code>, or <code>Amount</code>: a Vault deposit). One product can combine several. The examples in the factory file carry a <code>Type:</code> line (<code>ITEMS</code>, <code>COMMANDS</code>, <code>MONEY</code>) as a label, but Ichiba does not read it: what a product holds is decided by the keys it has. Example from the file:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Store_Catalog:
+  starter-kit:
+    Name: &quot;&lt;white&gt;&lt;bold&gt;Starter kit&lt;/bold&gt;&lt;/white&gt;&quot;
+    Type: ITEMS
+    Items:
+      - Material: DIAMOND_SWORD
+        Amount: 1
+        Name: &quot;&lt;white&gt;&lt;bold&gt;Founder's blade&lt;/bold&gt;&lt;/white&gt;&quot;
+        Lore:
+          - &quot;&lt;gray&gt;Thank you for supporting the server.&quot;
+        Enchantments:
+          sharpness: 3
+          unbreaking: 2
+      - Material: GOLDEN_APPLE
+        Amount: 8
+  crate-keys:
+    Name: &quot;&lt;white&gt;5 crate keys&quot;
+    Type: COMMANDS
+    Commands:
+      - &quot;crates give {player} legendary 5&quot;
+  coin-pouch:
+    Name: &quot;&lt;gold&gt;5,000 coins&quot;
+    Type: MONEY
+    Amount: 5000</code></pre></div>
+<p>How a delivery behaves:</p>
+<ul>
+<li><strong>Buyer online with room</strong>: handed over immediately.</li>
+<li><strong>Buyer offline</strong>: the claim waits, survives restarts and is delivered when they join. Money can be deposited offline if your economy supports it.</li>
+<li><strong>Inventory full</strong>: nothing is dropped on the ground. The claim stays pending and retries.</li>
+<li><strong>Delivered</strong>: the claim is used up. A resent transaction or a second server on the same database cannot deliver it again.</li>
+<li><strong>Several parts in one product</strong>: the items are handed over first, once there is room for them; the money and the commands follow. If the deposit or a command fails after the items are already in the inventory, the claim is <strong>not</strong> reopened, because that would hand over a second copy. The console logs it as SEVERE (<code>... was only partly completed ...</code>), the staff are warned, and you finish that part by hand.</li>
+</ul>
+<p>Only product IDs listed in the catalog can be delivered, so a mistyped or hostile command cannot invent a product.</p>
+<h3 id="for-players"><a class="anchor" href="#for-players" aria-hidden="true">#</a>For players</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/store</code></td>
+<td>Opens the storefront if it is on and the player has <code>ichiba.command.ranks</code>; otherwise the menu of pending purchases.</td>
+</tr>
+<tr>
+<td><code>/store pending</code></td>
+<td>Opens the menu of pending purchases.</td>
+</tr>
+<tr>
+<td><code>/store claim</code></td>
+<td>Takes everything that is pending.</td>
+</tr>
+<tr>
+<td><code>/store list</code></td>
+<td>Lists pending purchases in chat.</td>
+</tr>
+<tr>
+<td><code>/store history</code></td>
+<td>Shows past ranks and products, and whether they have arrived.</td>
+</tr>
+</tbody></table></div>
+<p>Permission: <code>ichiba.command.store</code> (everyone). The command works while the item store is on. The Spanish words <code>pendientes</code>, <code>reclamar</code>, <code>lista</code> and <code>historial</code> also work.</p>
+<h2 id="the-storefront-ranks"><a class="anchor" href="#the-storefront-ranks" aria-hidden="true">#</a>The storefront: /ranks</h2>
+<p>One in-game shop lists your ranks and, optionally, your goods. It is configured in <code>plugins/Ichiba/tebex.yml</code>.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml"># plugins/Ichiba/tebex.yml
+Tebex:
+  Shop:
+    Enabled: false
+    Command: &quot;ranks&quot;
+    Command_Aliases:
+      - &quot;rangos&quot;
+    Sign:
+      Enabled: true
+      Tag: &quot;[ranks]&quot;
+    Title: &quot;&lt;white&gt;&lt;bold&gt;Rank Store&lt;/bold&gt;&lt;/white&gt;&quot;
+    Rank_Url_Template: &quot;&quot;
+    Home_Url: &quot;&quot;
+    Close_After_Select: true
+    Show_Raw_Link: false</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Enabled</code></td>
+<td><code>false</code></td>
+<td>Turns the storefront on. It also needs <code>Tebex.Enabled: true</code></td>
+</tr>
+<tr>
+<td><code>Command</code> / <code>Command_Aliases</code></td>
+<td><code>ranks</code> / <code>rangos</code></td>
+<td>The player command. Not <code>shop</code> on purpose, since <code>/shop</code> usually belongs to a shop plugin. While the storefront is on, <code>/ichiba:ranks</code> works even if another plugin took the plain name</td>
+</tr>
+<tr>
+<td><code>Sign.Enabled</code> / <code>Sign.Tag</code></td>
+<td><code>true</code> / <code>[ranks]</code></td>
+<td>Write the tag on the first line of a sign to turn it into a clickable shop entrance. Needs <code>ichiba.sign.shop</code></td>
+</tr>
+<tr>
+<td><code>Title</code></td>
+<td>see above</td>
+<td>Menu title</td>
+</tr>
+<tr>
+<td><code>Rank_Url_Template</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Optional URL pattern using <code>{rank_id}</code>, <code>{player}</code>, <code>{uuid}</code> when a rank has no <code>Purchase_Url</code></td>
+</tr>
+<tr>
+<td><code>Home_Url</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Link to your store&#39;s home page</td>
+</tr>
+<tr>
+<td><code>Close_After_Select</code></td>
+<td><code>true</code></td>
+<td>Closes the menu when the player picks a rank, so the buy button in chat is easy to see</td>
+</tr>
+<tr>
+<td><code>Show_Raw_Link</code></td>
+<td><code>false</code></td>
+<td>Also prints the raw URL in chat</td>
+</tr>
+</tbody></table></div>
+<p>The texts of the storefront are yours to restyle in the same <code>Tebex.Shop</code> block: <code>Home_Button_Text</code>, <code>Acronyms</code> (names such as VIP or MVP that are kept in capitals), <code>Buy_Button</code>, <code>Selection_Message</code>, <code>Button_Text</code>, <code>Button_Hover</code>, <code>Default_Description</code> and <code>Info</code>. Each one has an <code>_es</code> version. Their defaults are in the <code>tebex.yml</code> that Ichiba creates.</p>
+<p>Clicking a card opens a preview; the buy button is inside it, so a misclick never opens a link. Minecraft always asks the player before opening the browser. Only valid HTTPS links are published.</p>
+<p>A good from <code>plugins/Ichiba/store.yml</code> appears in the same storefront when it has a <code>Shop:</code> block with <code>Visible: true</code> and a real <code>Purchase_Url</code>. With <code>Preview_Kit</code> it can show the real contents of an existing kit from AdvancedKits, PlayerKits2 or PlayerKits. <code>Preview_Kit</code> works the same in the <code>Shop</code> block of a rank in <code>ranks.yml</code>.</p>
+<h3 id="sections"><a class="anchor" href="#sections" aria-hidden="true">#</a>Sections</h3>
+<p><code>Store_Sections</code> in <code>plugins/Ichiba/store.yml</code> groups the storefront into sections (ranks, kits…). It is off by default, which keeps one flat list:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Store_Sections:
+  Enabled: false
+  Categories: {}</code></pre></div>
+<p>Each entry names its section in <code>Shop.Category</code>. A section with nothing visible is hidden, and an entry naming a section that does not exist goes to a final &quot;Other&quot; section instead of disappearing.</p>
+<h2 id="purchase-celebration"><a class="anchor" href="#purchase-celebration" aria-hidden="true">#</a>Purchase celebration</h2>
+<p>When a rank is delivered, Ichiba can celebrate it with a chat line, a toast, a title, an action bar, a sound and cosmetic fireworks. Edit it in game with <code>/ichiba tebex gui</code> (or <code>/chatalyst tebex gui</code>) or in <code>tebex.yml</code>. The editor saves the global design in <code>Tebex.Presentation</code> of <code>plugins/Ichiba/tebex.yml</code>, and the design of each rank in its entry of <code>plugins/Kaku/ranks.yml</code>:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml"># plugins/Ichiba/tebex.yml
+Tebex:
+  Presentation:
+    Enabled: true
+    Audience: PURCHASER
+    Preset: SUBTLE
+    Offline_Delivery: true</code></pre></div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Audience</code></td>
+<td><code>PURCHASER</code></td>
+<td><code>PURCHASER</code> shows it to the buyer only; <code>GLOBAL</code> to every player on the server</td>
+</tr>
+<tr>
+<td><code>Preset</code></td>
+<td><code>SUBTLE</code></td>
+<td><code>SUBTLE</code>, <code>FANCY</code>, <code>SILENT</code> or <code>CUSTOM</code>. A preset only switches effects on or off; your texts stay</td>
+</tr>
+<tr>
+<td><code>Offline_Delivery</code></td>
+<td><code>true</code></td>
+<td>If the buyer was offline, shows it when they next join</td>
+</tr>
+</tbody></table></div>
+<p>Each rank can use the global design or its own (<code>Presentation.Use_Global: false</code>). Placeholders: <code>{player}</code>, <code>{rank_id}</code>, <code>{rank}</code>, <code>{group}</code>, <code>{duration}</code>, <code>{transaction}</code>. Every text has an <code>_es</code> version, chosen per viewer. Fireworks are cosmetic and never deal damage.</p>
+<h2 id="commands-and-permissions"><a class="anchor" href="#commands-and-permissions" aria-hidden="true">#</a>Commands and permissions</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Permission</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/ranks</code></td>
+<td><code>ichiba.command.ranks</code> (everyone)</td>
+<td>Opens the storefront</td>
+</tr>
+<tr>
+<td><code>/store</code></td>
+<td><code>ichiba.command.store</code> (everyone)</td>
+<td>Opens the store and collects your purchases</td>
+</tr>
+<tr>
+<td><code>/ichiba tebex gui</code></td>
+<td><code>ichiba.admin.tebex.presentation</code> or <code>ichiba.admin</code></td>
+<td>Edit and preview the purchase celebration</td>
+</tr>
+<tr>
+<td><code>/ichiba store status</code></td>
+<td>console</td>
+<td>Whether the item store is active, its products and how many deliveries are pending</td>
+</tr>
+<tr>
+<td><code>/ichiba tebex status</code></td>
+<td>console</td>
+<td>How many purchases are on record</td>
+</tr>
+<tr>
+<td><code>/ichiba tebex grant …</code> and <code>revoke …</code></td>
+<td>console</td>
+<td>Deliver or remove a rank</td>
+</tr>
+<tr>
+<td><code>/ichiba tebex test [player] [rank]</code></td>
+<td>console</td>
+<td>Buys a rank for that online player, checks every stage of the delivery and gives it back. From the console you must name the player; a player running it with <code>Console_Only: false</code> may leave the name out and test on themselves</td>
+</tr>
+<tr>
+<td><code>/ichiba store give …</code></td>
+<td>console</td>
+<td>Deliver a good (optional quantity as the fifth argument)</td>
+</tr>
+<tr>
+<td>—</td>
+<td><code>ichiba.sign.shop</code> (op)</td>
+<td>Create a shop entrance sign</td>
+</tr>
+</tbody></table></div>
+<p>The <code>/chatalyst store …</code> and <code>/chatalyst tebex …</code> forms do the same and are still valid (see above). The permissions are Ichiba&#39;s own (<code>ichiba.</code>); the old <code>chatalyst.</code> names still work, so you change nothing in LuckPerms. <code>/ichiba store|tebex</code> always works from the console; a player can run it only with their permission and with <code>Console_Only</code> turned off. <code>/ichiba tebex gui</code> is the exception: it is for players only (the console is refused) and it works even with <code>Console_Only</code> on.</p>
+<p>With <code>Console_Only: false</code>, players with <code>ichiba.admin.tebex</code> (ranks) or <code>ichiba.admin.store</code> (goods) may also run the console-only commands. Keep <code>Console_Only: true</code> unless you have a reason.</p>
+<p>The name of <code>/ranks</code> and <code>/store</code> is configurable (<code>Tebex.Shop.Command</code> in <code>tebex.yml</code>, <code>Store.Command</code> in <code>store.yml</code>).</p>
+<h2 id="coming-from-an-older-chatalyst-2"><a class="anchor" href="#coming-from-an-older-chatalyst-2" aria-hidden="true">#</a>Coming from an older Chatalyst</h2>
+<p>Until now the store and Tebex lived inside Chatalyst. The first time Ichiba starts next to a <code>plugins/Chatalyst/</code> folder, it imports them <strong>once</strong>: <code>store.yml</code> as it is (with your comments), the <code>Tebex</code> section of <code>integrations.yml</code> (or of the old <code>config.yml</code> / <code>moved-out.yml</code>) into <code>tebex.yml</code>, and the store texts you changed, and it says so in the console.</p>
+<p>Your Tebex entitlements, the pending deliveries and the history stay where they were (they are in Kaku&#39;s storage, nothing moves). A shop sign placed before still works. From then on edit only <code>plugins/Ichiba/</code>; <code>/cht doctor</code> lists <code>store.yml</code> and <code>Tebex</code> under &quot;Left over from before the family split...&quot; while they are still in the old folder. The details, and the marker files Ichiba leaves to remember the import, are in <a href="../../kaku/en/upgrading#the-store-and-tebex-now-belong-to-ichiba">Updating</a>.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>Ichiba does not process payments. Tebex does (it already accepts PayPal and cards); Ichiba delivers what was paid for.</li>
+<li>Goods with <code>Commands</code> need the buyer online, so they wait until the buyer joins.</li>
+<li>A rank&#39;s perks live in LuckPerms and your other plugins. The storefront cannot know them, so write them in <code>Shop.Preview</code> yourself.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="gifts"><span>Previous</span><strong>Gifts</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"ichiba","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

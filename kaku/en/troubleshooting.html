@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Common problems · Kaku Docs</title>
+  <meta name="description" content="The problems server owners run into most often, why they happen and how to fix each one.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/troubleshooting">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/troubleshooting">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/troubleshooting">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/troubleshooting">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="Common problems">
+  <meta property="og:description" content="The problems server owners run into most often, why they happen and how to fix each one.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/troubleshooting.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/troubleshooting" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">Getting started</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link" href="family">Manage the family</a><a class="nav-link" href="upgrading">Updating</a><a class="nav-link" href="privacy">Privacy</a><a class="nav-link" href="faq">FAQ</a><a class="nav-link is-active" aria-current="page" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#chatalyst-does-not-start-and-the-console-names-kaku">Chatalyst does not start and the console names Kaku</a></li><li class="toc-h2"><a href="#kaku-did-not-start">Kaku did NOT start</a></li><li class="toc-h2"><a href="#kaku-says-a-plugin-did-not-start">/kaku says a plugin &quot;did not start&quot;</a></li><li class="toc-h2"><a href="#one-module-did-not-start-but-the-plugin-did">One module did not start but the plugin did</a></li><li class="toc-h2"><a href="#i-do-not-know-what-is-wrong">I do not know what is wrong</a></li><li class="toc-h2"><a href="#chat-looks-like-vanilla-or-like-another-plugin">Chat looks like vanilla or like another plugin</a></li><li class="toc-h2"><a href="#msg-says-private-messages-are-disabled">/msg says private messages are disabled</a></li><li class="toc-h2"><a href="#msg-cannot-find-a-player-on-another-server">/msg cannot find a player on another server</a></li><li class="toc-h2"><a href="#the-party-or-region-channel-is-missing">The party or region channel is missing</a></li><li class="toc-h2"><a href="#clicking-a-name-suggests-inbox-instead-of-msg">Clicking a name suggests /inbox instead of /msg</a></li><li class="toc-h2"><a href="#the-colors-are-not-the-ones-in-this-wiki">The colors are not the ones in this wiki</a></li><li class="toc-h2"><a href="#ranks-show-no-prefix-or-no-color">Ranks show no prefix or no color</a></li><li class="toc-h2"><a href="#a-command-answers-with-another-plugins-message">A command answers with another plugin's message</a></li><li class="toc-h2"><a href="#the-delete-message-x-does-nothing">The delete-message [x] does nothing</a></li><li class="toc-h2"><a href="#players-see-every-command-when-typing">Players see every command when typing /</a></li><li class="toc-h2"><a href="#no-name-above-players-heads">No name above players' heads</a></li><li class="toc-h2"><a href="#discord-messages-do-not-reach-the-game">Discord messages do not reach the game</a></li><li class="toc-h2"><a href="#the-config-broke-but-the-server-started">The config broke but the server started</a></li><li class="toc-h2"><a href="#a-feature-does-nothing">A feature does nothing</a></li><li class="toc-h2"><a href="#the-web-panel-does-not-open">The web panel does not open</a></li><li class="toc-h2"><a href="#i-changed-market-or-rankcatalog-in-pluginschatalyst-and-nothing-happens">I changed Market (or Rank_Catalog) in plugins/Chatalyst and nothing happens</a></li><li class="toc-h2"><a href="#tebex-says-it-ran-the-command-but-nothing-arrived">Tebex says it ran the command but nothing arrived</a></li><li class="toc-h2"><a href="#still-stuck">Still stuck</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">Getting started</p><h1>Common problems</h1><p class="lead">The problems server owners run into most often, why they happen and how to fix each one.</p></header>
+<article class="prose">
+<p>Something not working as expected? Find the symptom below. Each entry says why it happens and what to change. If yours is not here, run <code>/cht doctor</code> first: it checks your configuration and shows the exact line of any mistake.</p>
+<h2 id="chatalyst-does-not-start-and-the-console-names-kaku"><a class="anchor" href="#chatalyst-does-not-start-and-the-console-names-kaku" aria-hidden="true">#</a>Chatalyst does not start and the console names Kaku</h2>
+<p>Chatalyst runs on Kaku, the free core. When Kaku is missing, the server still loads Chatalyst, and Chatalyst itself writes this notice to the console and turns itself off:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">==============================================================
+ Chatalyst did not start.
+ Kaku is not installed.
+
+ Chatalyst needs Kaku, the free core the whole family runs on.
+ Download the latest Kaku jar (Kaku-&lt;version&gt;.jar): https://kazuo404.github.io/Kaku/kaku/en/install
+ Put it in your plugins folder, next to Chatalyst, and restart the server.
+==============================================================</code></pre></div>
+<p>Download <code>Kaku-&lt;version&gt;.jar</code> from the <a href="https://github.com/Kazuo404/Kaku/releases/latest" rel="noopener">latest release</a>, put it in <code>plugins/</code> next to Chatalyst and restart.</p>
+<ul>
+<li>If the second line says <code>Kaku is installed but did not start: see its own lines above.</code>, Kaku is there but failed: read Kaku&#39;s own lines higher up in the console (see <a href="#kaku-did-not-start">Kaku did NOT start</a>).</li>
+<li>If the second line says <code>The installed Kaku is from an older download than this plugin.</code>, or Kaku&#39;s own lines say a plugin <code>is from an older download than this Kaku and will not start with it</code>, update the jar it names: every jar of the family is updated together.</li>
+<li><a href="../../mamori/en/mamori">Mamori</a>, <a href="../../ichiba/en/ichiba">Ichiba</a>, <a href="../../matsuri/en/matsuri">Matsuri</a>, <a href="../../kanban/en/kanban">Kanban</a>, <a href="../../mado/en/mado">Mado</a>, <a href="../../hashi/en/discord-bot">Hashi</a> and <a href="../../kazari/en/kazari">Kazari</a> write the same notice with their own name when they are installed without Kaku.</li>
+<li>While a plugin of the family is off because of this, none of its commands are registered: typing them answers as an unknown command. They come back once Kaku is installed and the server restarts.</li>
+</ul>
+<h2 id="kaku-did-not-start"><a class="anchor" href="#kaku-did-not-start" aria-hidden="true">#</a>Kaku did NOT start</h2>
+<p>Kaku owns the <a href="storage">storage</a> the whole family uses. If it cannot open it, Kaku writes this block to the console and turns itself off, and <strong>no other plugin of the family starts either</strong> (Chatalyst, Mamori, Ichiba, Matsuri, Kanban, Mado, Hashi, Kazari):</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">Kaku did NOT start.
+Kaku could not open its storage (MYSQL, data folder ...): ...</code></pre></div>
+<p>The line after it gives the reason. The database password is never shown. The other plugins then say <code>Kaku is installed but did not start: see its own lines above.</code> and write nothing. Nothing is changed in your data while Kaku refuses to start. The usual causes:</p>
+<ul>
+<li><strong>MySQL is down, or the connection values are wrong.</strong> Check that the database is running and that <code>Host</code>, <code>Port</code>, <code>User</code> and <code>Password</code> are right in <code>plugins/Kaku/config.yml</code>, then restart.</li>
+<li><strong><code>plugins/Kaku/config.yml</code> has a YAML mistake.</strong> The message names the problem. Fix the line and restart.</li>
+<li><strong>You deleted <code>plugins/Kaku/config.yml</code> and your old Chatalyst copy says MySQL or SQLite.</strong> Kaku does not start on empty YAML files, because that would hide your real data. Restore <code>plugins/Kaku/config.yml</code> from your backup, or delete <code>plugins/Kaku/.imported-from-chatalyst</code> and restart to import the Chatalyst copy again.</li>
+<li><strong>You installed Kaku but kept Chatalyst 1.0.0.</strong> The message starts with <code>Chatalyst 1.0.0 is installed, and it is the all-in-one version from before Kaku</code>. That Chatalyst keeps its own storage, and Kaku will not open the same data at the same time. Chatalyst 1.0.0 keeps working on its own. To use Kaku and the plugins that need it, update Chatalyst to the version that runs on Kaku: it brings your settings and data along by itself.</li>
+<li><strong><code>plugins/Chatalyst/config.yml</code> cannot be read on the first import after updating.</strong> The message ends with <code>Repair that file, or create plugins/Kaku/config.yml yourself with the right Database section, and restart.</code> Do exactly that. Kaku leaves <code>plugins/Kaku/.chatalyst-import-pending</code> and imports when you restart with the file fixed.</li>
+</ul>
+<p>See <a href="storage#when-kaku-does-not-start">Storage &amp; database</a> and <a href="upgrading#updating-from-chatalyst-100-the-storage-moves-to-kaku">Updating</a>.</p>
+<h2 id="kaku-says-a-plugin-did-not-start"><a class="anchor" href="#kaku-says-a-plugin-did-not-start" aria-hidden="true">#</a><code>/kaku</code> says a plugin &quot;did not start&quot;</h2>
+<p>Kaku is running, but one plugin of the family switched itself off. Run <code>/kaku</code> to see which, then:</p>
+<ol>
+<li>Read the console <strong>from the very beginning</strong> of the log. The plugin wrote the reason when it started (a config file with a mistake, a missing library, a database it could not reach).</li>
+<li>Run <code>/kaku doctor &lt;plugin&gt;</code> to see what is wrong in its files.</li>
+<li>Fix it and restart the server.</li>
+</ol>
+<p>Its commands do not exist while it is off. If the plugin is Ichiba, your Tebex purchases are saved in the meantime and delivered when it starts: see <a href="family#your-tebex-purchases-are-not-lost">Manage the family</a>. If you see <code>The purchase could NOT be saved</code>, give that purchase to the player by hand.</p>
+<h2 id="one-module-did-not-start-but-the-plugin-did"><a class="anchor" href="#one-module-did-not-start-but-the-plugin-did" aria-hidden="true">#</a>One module did not start but the plugin did</h2>
+<p>In Ichiba and Matsuri, a module that fails when it starts is switched off alone and the rest keep running. The console says <code>Module &#39;&lt;name&gt;&#39; failed to start and was switched off (&lt;reason&gt;)</code>, <code>/kaku status</code> lists it under the plugin as <code>! &lt;module&gt; did not start: &lt;reason&gt;</code>, and its commands disappear from <code>/kaku help</code>. Fix the reason (usually its file) and restart: a failed module is tried again on the next start. See <a href="family#isolated-modules">isolated modules</a>.</p>
+<h2 id="i-do-not-know-what-is-wrong"><a class="anchor" href="#i-do-not-know-what-is-wrong" aria-hidden="true">#</a>I do not know what is wrong</h2>
+<p>Run <code>/kaku doctor</code>. It asks Kaku and every plugin of the family to check themselves and prints one section for each (<code>/cht doctor</code> is the same). <code>/kaku doctor &lt;plugin&gt;</code> checks only one. A line <code>Some checks could not run: &lt;reason&gt;</code> means that plugin could not finish its checks, so do not read it as &quot;all fine&quot;. See <a href="family#kaku-doctor">Manage the family</a>.</p>
+<h2 id="chat-looks-like-vanilla-or-like-another-plugin"><a class="anchor" href="#chat-looks-like-vanilla-or-like-another-plugin" aria-hidden="true">#</a>Chat looks like vanilla or like another plugin</h2>
+<p>Another chat plugin is formatting the chat after Chatalyst, or Chatalyst formatting is off.</p>
+<ol>
+<li>Check <code>Chat.Enabled: true</code> in <code>chat.yml</code>.</li>
+<li>Use only one plugin that formats chat. If you keep EssentialsX Chat or a similar plugin, remove it or turn its formatting off.</li>
+</ol>
+<p>See <a href="compatibility#other-chat-plugins">Compatibility &amp; conflicts</a> for the details.</p>
+<h2 id="msg-says-private-messages-are-disabled"><a class="anchor" href="#msg-says-private-messages-are-disabled" aria-hidden="true">#</a>/msg says private messages are disabled</h2>
+<p>The owner switch is off. Set it back in <code>players.yml</code> and reload:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Private_Messages:
+  Enabled: true</code></pre></div>
+<p>Mail (<code>/inbox</code>) is a separate system and has its own switch.</p>
+<h2 id="msg-cannot-find-a-player-on-another-server"><a class="anchor" href="#msg-cannot-find-a-player-on-another-server" aria-hidden="true">#</a>/msg cannot find a player on another server</h2>
+<p>Private messages cross servers only with <code>Proxy.Enabled: true</code> in <code>network.yml</code>, a working <a href="network">network</a> and this version on every server. A vanished player also answers as not online.</p>
+<h2 id="the-party-or-region-channel-is-missing"><a class="anchor" href="#the-party-or-region-channel-is-missing" aria-hidden="true">#</a>The party or region channel is missing</h2>
+<p>A channel that cannot work is not loaded. <code>party</code> needs the Parties plugin (or the plugin named in its <code>Party:</code> field) and <code>region</code> needs WorldGuard or a chat region made with <code>/cht region add</code>. The console says why. See <a href="../../chatalyst/en/channels">Channels</a>.</p>
+<h2 id="clicking-a-name-suggests-inbox-instead-of-msg"><a class="anchor" href="#clicking-a-name-suggests-inbox-instead-of-msg" aria-hidden="true">#</a>Clicking a name suggests /inbox instead of /msg</h2>
+<p>With <a href="../../chatalyst/en/mail">mail</a> on, the click follows <code>Chat.Name_Click_Prefer</code> in <code>chat.yml</code>. Set it to <code>msg</code> and run <code>/cht reload</code>.</p>
+<h2 id="the-colors-are-not-the-ones-in-this-wiki"><a class="anchor" href="#the-colors-are-not-the-ones-in-this-wiki" aria-hidden="true">#</a>The colors are not the ones in this wiki</h2>
+<p>Updating keeps your files, so a server installed before 1.0.1 keeps its old colors. See <a href="upgrading#updating-to-101">Updating</a>.</p>
+<h2 id="ranks-show-no-prefix-or-no-color"><a class="anchor" href="#ranks-show-no-prefix-or-no-color" aria-hidden="true">#</a>Ranks show no prefix or no color</h2>
+<ul>
+<li>The default format uses <code>%luckperms_prefix%</code>, which needs PlaceholderAPI with the LuckPerms expansion. Without PlaceholderAPI, change it to <code>{player_prefix}</code> in <code>formats/chat.yml</code>.</li>
+<li><code>{rank_color}</code> takes the first color of the prefix. Give your LuckPerms prefix a color, for example <code>&amp;c[OWNER]</code>. Both <code>&amp;</code> codes and MiniMessage work.</li>
+</ul>
+<h2 id="a-command-answers-with-another-plugins-message"><a class="anchor" href="#a-command-answers-with-another-plugins-message" aria-hidden="true">#</a>A command answers with another plugin&#39;s message</h2>
+<p>Two plugins registered the same command and the other one won. On startup Chatalyst warns about commands &quot;answered by another plugin&quot;. Decide which plugin should own each command:</p>
+<ul>
+<li>To let the other plugin keep it and stop the warning, add the label to <code>Commands_Owned_Elsewhere</code> in <code>config.yml</code>.</li>
+<li>To make Chatalyst answer, remove or disable the command in the other plugin. Chatalyst&#39;s version is always reachable as <code>/chatalyst:&lt;command&gt;</code>.</li>
+</ul>
+<p>See <a href="compatibility#command-conflicts">Compatibility &amp; conflicts</a>.</p>
+<h2 id="the-delete-message-x-does-nothing"><a class="anchor" href="#the-delete-message-x-does-nothing" aria-hidden="true">#</a>The delete-message [x] does nothing</h2>
+<p>Deleting works for lines that Paper delivered as signed chat. A line that arrived without a usable signature, or as a system message (for example one sent by another plugin), cannot be removed from players&#39; screens. Mutes and the anti-spam still work; <code>/clearchat</code> is the fallback.</p>
+<h2 id="players-see-every-command-when-typing"><a class="anchor" href="#players-see-every-command-when-typing" aria-hidden="true">#</a>Players see every command when typing /</h2>
+<p>Since Minecraft 1.13 the game builds that list on the player&#39;s side, so no plugin can require a minimum number of letters. Chatalyst already hides commands players have no permission for, plus plugin-info commands, with the tab-complete filter (<code>Tab_Complete</code> in <code>chat.yml</code>).</p>
+<h2 id="no-name-above-players-heads"><a class="anchor" href="#no-name-above-players-heads" aria-hidden="true">#</a>No name above players&#39; heads</h2>
+<p>The vanilla name is hidden (by TAB or by the fancy nametag) but the fancy nametag is not running. Nametags are drawn by <a href="../../kanban/en/kanban">Kanban</a>: check it is installed and that <code>Nametag.Fancy.Enabled: true</code> in <code>plugins/Kanban/nametag.yml</code>. It is a different setting from the classic <code>Nametag.Enabled</code>. See <a href="../../kanban/en/nametags">Tab list &amp; nametags</a>.</p>
+<h2 id="discord-messages-do-not-reach-the-game"><a class="anchor" href="#discord-messages-do-not-reach-the-game" aria-hidden="true">#</a>Discord messages do not reach the game</h2>
+<p>The bot is the <a href="../../hashi/en/discord-bot">Hashi</a> plugin, so check that it is installed and look at its settings in <code>plugins/Hashi/config.yml</code> (not in Chatalyst&#39;s <code>integrations.yml</code>): <code>Discord.Enabled: true</code>, the bot token, guild and channel ids, and that <strong>Message Content Intent</strong> is turned on in the Discord developer portal. Then run <code>/hashi reload</code> and <code>/hashi doctor</code>. See <a href="../../hashi/en/discord-bot">Discord bot</a>.</p>
+<h2 id="the-config-broke-but-the-server-started"><a class="anchor" href="#the-config-broke-but-the-server-started" aria-hidden="true">#</a>The config broke but the server started</h2>
+<p>That is on purpose. When a YAML file cannot be read, Chatalyst saves a copy as <code>config-broken-&lt;date&gt;.yml</code>, keeps your license key, starts with a clean file and prints the exact line of the error. Fix the copy, paste your changes back and run <code>/cht doctor</code>.</p>
+<h2 id="a-feature-does-nothing"><a class="anchor" href="#a-feature-does-nothing" aria-hidden="true">#</a>A feature does nothing</h2>
+<p>Most extras ship off. Run <code>/cht features</code>: it lists what is off and the exact setting to change. See <a href="../../chatalyst/en/features">Turn on extras</a>.</p>
+<h2 id="the-web-panel-does-not-open"><a class="anchor" href="#the-web-panel-does-not-open" aria-hidden="true">#</a>The web panel does not open</h2>
+<p>The panel is the <a href="../../mado/en/mado">Mado</a> plugin, so check these in order:</p>
+<ol>
+<li><strong>Is Mado installed?</strong> <code>/chatalyst panel</code> answers &quot;There is no web panel on this server&quot; when it is not. Put <code>Mado-&lt;version&gt;.jar</code> in <code>plugins/</code> next to Kaku and restart.</li>
+<li><strong>Is it on?</strong> <code>Panel.Enabled</code> is <code>false</code> out of the box. Set it to <code>true</code> in <code>plugins/Mado/config.yml</code> (not in Chatalyst&#39;s <code>config.yml</code>) and run <code>/mado reload</code>. The Mado banner shows <code>Panel: listening on ...</code> when it is running.</li>
+<li><strong>Is the port free?</strong> If another program uses it, the console says <code>[Panel] Could not start on 127.0.0.1:8765 (...). Is the port in use? The panel stays off.</code> Change <code>Panel.Port</code> and run <code>/mado reload</code>.</li>
+<li><strong>Are you opening the right address?</strong> With <code>Bind: &quot;127.0.0.1&quot;</code> the panel only answers on the server machine. See <a href="../../mado/en/web-panel#opening-it-to-your-staff">Opening it to your staff</a>.</li>
+<li><strong>Did Kaku start?</strong> If the console names Kaku, Mado turned itself off: see <a href="#chatalyst-does-not-start-and-the-console-names-kaku">the first problem on this page</a>.</li>
+</ol>
+<p>If you updated from an older Chatalyst and the panel settings did not come over, look for <code>Imported what you had set up for the web panel</code> in the console and for the marks in <code>plugins/Mado/</code>: see <a href="upgrading#the-web-panel-now-belongs-to-mado">Updating</a>.</p>
+<h2 id="i-changed-market-or-rankcatalog-in-pluginschatalyst-and-nothing-happens"><a class="anchor" href="#i-changed-market-or-rankcatalog-in-pluginschatalyst-and-nothing-happens" aria-hidden="true">#</a>I changed Market (or Rank_Catalog) in plugins/Chatalyst and nothing happens</h2>
+<p>These sections moved to other plugins of the family, and what stays in <code>plugins/Chatalyst/</code> after updating is an old copy that Chatalyst no longer reads. Nothing is deleted by itself, so it is still there, but editing it changes nothing.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>You edited, in <code>plugins/Chatalyst/</code></th>
+<th>Now it is edited in</th>
+<th>Reload with</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>Market</code> or <code>Trade</code> in <code>economy.yml</code></td>
+<td><code>plugins/Ichiba/market.yml</code></td>
+<td><code>/ichiba reload</code></td>
+</tr>
+<tr>
+<td><code>Rank_Catalog</code> in <code>integrations.yml</code></td>
+<td><code>plugins/Kaku/ranks.yml</code></td>
+<td><code>/kaku reload</code></td>
+</tr>
+<tr>
+<td><code>store.yml</code>, or <code>Tebex</code> in <code>integrations.yml</code></td>
+<td><code>plugins/Ichiba/store.yml</code>, <code>plugins/Ichiba/tebex.yml</code></td>
+<td><code>/ichiba reload</code></td>
+</tr>
+<tr>
+<td><code>gifts.yml</code>, <code>rentals.yml</code>, <code>Balance_Top</code></td>
+<td><code>plugins/Ichiba/</code></td>
+<td><code>/ichiba reload</code></td>
+</tr>
+<tr>
+<td><code>chatgames.yml</code>, <code>events.yml</code>, <code>giveaway.yml</code></td>
+<td><code>plugins/Matsuri/</code></td>
+<td><code>/matsuri reload</code></td>
+</tr>
+<tr>
+<td><code>nametag.yml</code>, <code>tags.yml</code>, <code>tagfx.yml</code>, <code>Tag</code> in <code>players.yml</code></td>
+<td><code>plugins/Kanban/</code> (<code>nametag.yml</code>, <code>tags.yml</code>, <code>tagfx.yml</code>, <code>Tag</code> in <code>config.yml</code>)</td>
+<td><code>/kanban reload</code></td>
+</tr>
+<tr>
+<td><code>Panel</code> in <code>config.yml</code>, <code>panel-audit.log</code></td>
+<td><code>plugins/Mado/config.yml</code>, <code>plugins/Mado/panel-audit.log</code></td>
+<td><code>/mado reload</code></td>
+</tr>
+<tr>
+<td><code>Discord</code> in <code>integrations.yml</code></td>
+<td><code>Discord</code> in <code>plugins/Hashi/config.yml</code></td>
+<td><code>/hashi reload</code></td>
+</tr>
+</tbody></table></div>
+<p><code>/cht doctor</code> tells you which old copies are still there, in one note that starts with <code>Left over from before the family split...</code> and names each file and the plugin that owns it now. Make your change in the new file and reload it. If the plugin is not installed yet (<code>/ah</code> does not exist, for example), add its jar next to Kaku: see <a href="upgrading#moving-features-to-other-plugins-of-the-family">Updating</a>. <code>Trade_Plugins</code> is the one thing of <code>economy.yml</code> that stays in Chatalyst.</p>
+<h2 id="tebex-says-it-ran-the-command-but-nothing-arrived"><a class="anchor" href="#tebex-says-it-ran-the-command-but-nothing-arrived" aria-hidden="true">#</a>Tebex says it ran the command but nothing arrived</h2>
+<p>Tebex counts a command as done the moment it sends it and never sends it again, so look in the <strong>console</strong> at the time of the purchase. Chatalyst and Ichiba never drop a delivery in silence:</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Console says</th>
+<th>What it means</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>No store is running, so a purchase arrived with nowhere to go and was SAVED (not delivered): ...</code> (or <code>The store is not running, so ...</code> when Chatalyst is not installed)</td>
+<td>The delivery reached the server but no store was running (Ichiba is not installed, or its store did not start). It is <strong>saved</strong>, not lost.</td>
+<td>Install <code>Ichiba-&lt;version&gt;.jar</code> next to Kaku, or fix whatever stopped it, and restart. At startup the console says <code>Shop bridge queue: N of M parked purchase(s) handled at startup.</code> and the buyer gets it.</td>
+</tr>
+<tr>
+<td><code>... paid purchase(s) are still parked and NOT delivered</code> (SEVERE)</td>
+<td>The store is running but <code>Store.Enabled</code> (goods) or <code>Tebex.Enabled</code> (ranks) is <code>false</code>, so the purchase waits.</td>
+<td>Turn it on in <code>plugins/Ichiba/store.yml</code> or <code>tebex.yml</code>, then <code>/ichiba reload</code> or restart.</td>
+</tr>
+<tr>
+<td><code>... AND the purchase could NOT be saved ... It was NOT recorded: deliver it by hand.</code></td>
+<td>There was no store <strong>and</strong> the purchase could not even be saved (the storage failed). The console prints the whole command.</td>
+<td>Run that command by hand (<code>ichiba store give ...</code> or <code>ichiba tebex grant ...</code>) once the store runs, and check <a href="#kaku-did-not-start">Kaku did NOT start</a>.</td>
+</tr>
+<tr>
+<td>Nothing at all about the purchase</td>
+<td>Tebex did not run the command.</td>
+<td>Check the package commands in the Tebex panel and that the official Tebex plugin is connected to your store.</td>
+</tr>
+</tbody></table></div>
+<p>If the store is running and the console shows no line about it, run <code>ichiba store status</code> or <code>ichiba tebex status</code> and check that the product id (<code>Store_Catalog</code>) or the rank id (<code>Rank_Catalog</code> in <code>plugins/Kaku/ranks.yml</code>) in the Tebex command exists, spelled the same. The commands <code>chatalyst store give ...</code> and <code>chatalyst tebex grant ...</code> still work and are saved the same way. See <a href="../../ichiba/en/store#a-purchase-that-arrives-when-no-store-is-running">Store, ranks &amp; Tebex</a>.</p>
+<h2 id="still-stuck"><a class="anchor" href="#still-stuck" aria-hidden="true">#</a>Still stuck</h2>
+<p>Ask on Discord (<a href="https://discord.gg/uWTNeBmMT3" rel="noopener">https://discord.gg/uWTNeBmMT3</a>). Include your server software and version, the Chatalyst version and the full startup log.</p>
+</article>
+      <nav class="pager"><a class="pager-prev" href="faq"><span>Previous</span><strong>FAQ</strong></a><a class="pager-next" href="storage"><span>Next</span><strong>Storage &amp; database</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>

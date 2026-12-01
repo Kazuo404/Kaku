@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 334" width="1040" height="334" role="img" aria-label="KAKU — Core">
+<title>KAKU — Core</title>
+<desc>A broad folding brush encloses a seed-shaped cut of light. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#FFFFFF" color="#FFFFFF">
+<g transform="translate(201.66 167) scale(1.6356) translate(-101 -88)">
+<path fill-rule="evenodd" d="M14 118 C19 100 24 58 49 34 C72 11 114 12 148 5 C134 25 113 36 94 44 C78 51 66 67 60 82 C81 68 103 60 126 59 C105 49 128 36 151 32 C165 30 179 24 191 14 C184 40 170 55 150 65 C174 71 188 85 193 102 C177 92 167 89 155 90 C121 92 96 112 74 135 C60 149 44 161 20 170 C31 154 39 137 43 123 C31 124 20 123 14 118 Z M64 105 C88 104 116 92 138 76 C110 78 86 89 64 105 Z"/>
+<path fill-rule="evenodd" d="M72 140 C101 114 125 101 149 101 C134 106 130 115 133 123 C138 137 159 140 185 130 C174 151 153 169 130 166 C103 163 94 143 72 140 Z"/>
+</g>
+<g transform="translate(384.660 113.240) scale(1.68000)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 0H20V64H0Z M20 27 59 0H83L43 30 83 64H57L20 34Z"/>
+<path transform="translate(84 0)" fill-rule="evenodd" d="M0 64 36 0H53L89 64H69L44.5 18 20 64Z M33 55 38 44H51L56 55Z"/>
+<path transform="translate(178 0)" fill-rule="evenodd" d="M0 0H20V64H0Z M20 27 59 0H83L43 30 83 64H57L20 34Z"/>
+<path transform="translate(266 0)" fill-rule="evenodd" d="M0 0H20V35C20 45 25 49 37 49H48C60 49 65 45 65 35V0H85V37C85 56 72 64 49 64H36C13 64 0 55 0 37Z"/>
+</g>
+</g>
+</svg>

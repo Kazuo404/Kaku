@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 768" width="768" height="768" role="img" aria-label="KANBAN — Signboard">
+<title>KANBAN — Signboard</title>
+<desc>A carved signboard swings beneath a folded brushstroke. Custom extended lettering with angular cuts, drawn as paths.</desc>
+<g fill="#000000" color="#000000">
+<g transform="translate(384 307) scale(2.2849) translate(-101 -91)">
+<path fill-rule="evenodd" d="M33 86 C46 74 66 55 83 32 C90 22 94 13 95 7 C104 8 112 13 111 21 C109 32 97 40 86 47 C64 60 50 71 42 85 Z"/>
+<path fill-rule="evenodd" d="M113 30 C126 40 140 43 153 46 C168 49 174 56 172 68 L157 74 C160 64 155 60 146 55 C131 48 121 40 113 30 Z"/>
+<path fill-rule="evenodd" d="M14 81 C47 89 83 80 119 68 C146 59 169 58 190 60 C178 73 174 88 172 104 C170 119 164 128 147 133 C153 134 159 133 164 131 C159 141 152 146 141 148 C126 151 111 148 95 150 C62 153 37 161 14 173 C25 154 29 135 29 115 C29 100 24 90 14 81 Z M47 125 C64 111 85 101 109 99 C125 97 137 94 152 87 C143 101 128 109 111 112 C86 115 67 118 49 132 C51 127 51 125 47 125 Z"/>
+</g>
+<g transform="translate(86.000 514.703) scale(1.19679)">
+<path transform="translate(0 0)" fill-rule="evenodd" d="M0 0H16V64H0Z M18 29 57 0H79L40 30 80 64H57L18 33Z"/>
+<path transform="translate(81 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(172 0)" fill-rule="evenodd" d="M0 64V0H16L61 43V0H77V64H62L16 21V64Z"/>
+<path transform="translate(255 0)" fill-rule="evenodd" d="M0 0H47C62 0 70 6 70 17C70 24 67 28 61 31C69 34 73 39 73 47C73 58 65 64 50 64H0Z M15 13V26H45C52 26 55 24 55 19C55 15 52 13 45 13Z M15 38V51H48C54 51 58 49 58 44C58 40 54 38 48 38Z"/>
+<path transform="translate(330 0)" fill-rule="evenodd" d="M0 64 35 0H49L84 64H66L42 17 17 64Z M31 54 36 44H48L53 54Z"/>
+<path transform="translate(421 0)" fill-rule="evenodd" d="M0 64V0H16L61 43V0H77V64H62L16 21V64Z"/>
+</g>
+</g>
+</svg>

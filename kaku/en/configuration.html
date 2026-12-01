@@ -1,0 +1,415 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-site="kaku">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="theme-color" content="#101011">
+  <title>Configuration files · Kaku Docs</title>
+  <meta name="description" content="Where every Chatalyst setting lives, how the files are split by topic, and how to reload, check and repair your configuration safely.">
+  <link rel="canonical" href="https://kazuo404.github.io/Kaku/kaku/en/configuration">
+  <link rel="alternate" hreflang="en" href="https://kazuo404.github.io/Kaku/kaku/en/configuration">
+  <link rel="alternate" hreflang="es" href="https://kazuo404.github.io/Kaku/kaku/es/configuration">
+  <link rel="alternate" hreflang="x-default" href="https://kazuo404.github.io/Kaku/kaku/en/configuration">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Kaku Docs">
+  <meta property="og:title" content="Configuration files">
+  <meta property="og:description" content="Where every Chatalyst setting lives, how the files are split by topic, and how to reload, check and repair your configuration safely.">
+  <meta property="og:url" content="https://kazuo404.github.io/Kaku/kaku/en/configuration.html">
+  <meta property="og:image" content="https://kazuo404.github.io/Kaku/theme/assets/documentation-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="../../theme/brands/kaku/KAKU_icono.svg">
+  <script>
+    (() => { try { const theme = localStorage.getItem('chatalyst-theme'); document.documentElement.dataset.theme = theme === 'light' || theme === 'dark' ? theme : matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark'; } catch (_) {} })();
+  </script>
+  <link rel="stylesheet" href="../../theme/theme.css">
+  <style>:root{--brand:#F5F5F5;--brand-deep:#0A0A0A;}</style>
+</head>
+<body class="is-doc">
+  <a class="skip-link" href="#main-content"><span class="en">Skip to content</span><span class="es">Saltar al contenido</span></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../kaku/en/" aria-label="Kaku Docs">
+        <img class="brand-lockup" src="../../theme/brands/kaku/KAKU_horizontal.svg" width="1040" height="334" alt="">
+        <span class="brand-docs">Docs</span>
+      </a>
+      <button class="search-trigger" type="button" aria-haspopup="dialog" aria-controls="search-dialog" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg>
+        <span class="search-label" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></span><kbd>Ctrl K</kbd>
+      </button>
+      <div class="header-actions">
+        <details class="family-switcher">
+          <summary class="family-toggle">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.5"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.5"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.5"/></svg>
+            <span class="family-toggle-label"><span class="en">Plugins</span><span class="es">Plugins</span></span>
+            <svg class="family-chevron" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+          </summary>
+          <div class="family-panel">
+            <p class="family-heading"><span class="en">The Kaku family</span><span class="es">La familia Kaku</span></p>
+            <ul class="family-list"><li><a class="family-item" data-site="kaku" href="../../kaku/en/" aria-current="true"><img class="family-icon" src="../../theme/brands/kaku/KAKU_icono.svg" width="34" height="34" alt=""><span class="family-name">Kaku</span><span class="family-kanji" lang="ja">核</span></a></li><li><a class="family-item" data-site="chatalyst" href="../../chatalyst/en/"><img class="family-icon" src="../../theme/brands/chatalyst/CHATALYST_icono.svg" width="34" height="34" alt=""><span class="family-name">Chatalyst</span><span class="family-kanji" lang="ja">会話</span></a></li><li><a class="family-item" data-site="mamori" href="../../mamori/en/"><img class="family-icon" src="../../theme/brands/mamori/MAMORI_icono.svg" width="34" height="34" alt=""><span class="family-name">Mamori</span><span class="family-kanji" lang="ja">守り</span></a></li><li><a class="family-item" data-site="ichiba" href="../../ichiba/en/"><img class="family-icon" src="../../theme/brands/ichiba/ICHIBA_icono.svg" width="34" height="34" alt=""><span class="family-name">Ichiba</span><span class="family-kanji" lang="ja">市場</span></a></li><li><a class="family-item" data-site="matsuri" href="../../matsuri/en/"><img class="family-icon" src="../../theme/brands/matsuri/MATSURI_icono.svg" width="34" height="34" alt=""><span class="family-name">Matsuri</span><span class="family-kanji" lang="ja">祭り</span></a></li><li><a class="family-item" data-site="kanban" href="../../kanban/en/"><img class="family-icon" src="../../theme/brands/kanban/KANBAN_icono.svg" width="34" height="34" alt=""><span class="family-name">Kanban</span><span class="family-kanji" lang="ja">看板</span></a></li><li><a class="family-item" data-site="mado" href="../../mado/en/"><img class="family-icon" src="../../theme/brands/mado/MADO_icono.svg" width="34" height="34" alt=""><span class="family-name">Mado</span><span class="family-kanji" lang="ja">窓</span></a></li><li><a class="family-item" data-site="hashi" href="../../hashi/en/"><img class="family-icon" src="../../theme/brands/hashi/HASHI_icono.svg" width="34" height="34" alt=""><span class="family-name">Hashi</span><span class="family-kanji" lang="ja">橋</span></a></li><li><a class="family-item" data-site="kazari" href="../../kazari/en/"><img class="family-icon" src="../../theme/brands/kazari/KAZARI_icono.svg" width="34" height="34" alt=""><span class="family-name">Kazari</span><span class="family-kanji" lang="ja">飾り</span></a></li></ul>
+            <a class="family-all" href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a>
+          </div>
+        </details>
+        <a class="community-link" href="https://discord.gg/uWTNeBmMT3">Discord <span aria-hidden="true">↗</span></a>
+        
+        <a class="language-switch" href="../es/configuration" hreflang="es" lang="es"><span class="en" lang="es">ES<span class="sr-only"> — Español</span></span><span class="es" lang="en">EN<span class="sr-only"> — English</span></span></a>
+        <fieldset class="theme-control">
+          <legend class="sr-only"><span class="en">Color theme</span><span class="es">Tema de color</span></legend>
+          <label><input id="theme-light" name="theme" type="radio" value="light"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg></span><span class="sr-only" data-i18n="themeLight"><span class="en">Light theme</span><span class="es">Tema claro</span></span></label>
+          <label><input id="theme-dark" name="theme" type="radio" value="dark"><span class="theme-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14A8.5 8.5 0 0 1 10 4a8.5 8.5 0 1 0 10 10Z"/></svg></span><span class="sr-only" data-i18n="themeDark"><span class="en">Dark theme</span><span class="es">Tema oscuro</span></span></label>
+        </fieldset>
+      </div>
+    </div>
+  </header>
+  <input class="menu-state" type="checkbox" id="menu-state" aria-controls="sidebar" aria-labelledby="menu-label">
+  <label class="menu-toggle" for="menu-state"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg><span id="menu-label" data-i18n="menu"><span class="en">Menu</span><span class="es">Menú</span></span><span class="menu-close-label" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></span><span class="mobile-crumb">The core</span></label>
+  <label class="drawer-scrim" for="menu-state" aria-hidden="true"></label>
+  <div class="site-layout">
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top"><a href="../../kaku/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10H3Z"/><path d="M9 20v-7h6v7"/></svg><span class="en">Documentation</span><span class="es">Documentación</span></a></div>
+      <nav class="wiki-nav" aria-label="Documentation"><div class="nav-group"><p class="nav-group-title">Getting started</p><a class="nav-link" href="install">Install in 5 minutes</a><a class="nav-link" href="family">Manage the family</a><a class="nav-link" href="upgrading">Updating</a><a class="nav-link" href="privacy">Privacy</a><a class="nav-link" href="faq">FAQ</a><a class="nav-link" href="troubleshooting">Common problems</a></div><div class="nav-group"><p class="nav-group-title">The core</p><a class="nav-link" href="storage">Storage &amp; database</a><a class="nav-link" href="network">Proxy &amp; Redis networks</a><a class="nav-link is-active" aria-current="page" href="configuration">Configuration files</a><a class="nav-link" href="localization">Languages &amp; messages</a><a class="nav-link" href="compatibility">Compatibility &amp; conflicts</a><a class="nav-link" href="performance">Performance</a></div><div class="nav-group"><p class="nav-group-title">Reference</p><a class="nav-link" href="commands">Commands</a><a class="nav-link" href="permissions">Permissions</a><a class="nav-link" href="api">Developer API</a></div></nav>
+      <div class="sidebar-bottom"><a href="../../en/"><span class="en">All plugins</span><span class="es">Todos los plugins</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Join us on Discord</span><span class="es">Únete a Discord</span> <span aria-hidden="true">↗</span></a><span class="mobile-store"></span></div>
+    </aside>
+    <aside class="page-toc"><details class="toc-details" open><summary class="toc-title" data-i18n="onThisPage"><span class="en">On this page</span><span class="es">En esta página</span></summary><ul class="toc"><li class="toc-h2"><a href="#the-files-at-a-glance">The files at a glance</a></li><li class="toc-h2"><a href="#configyml">config.yml</a></li><li class="toc-h3"><a href="#per-group-overrides">Per-group overrides</a></li><li class="toc-h2"><a href="#reloading-changes">Reloading changes</a></li><li class="toc-h2"><a href="#checking-your-configuration">Checking your configuration</a></li><li class="toc-h2"><a href="#updating-and-self-repair">Updating and self-repair</a></li><li class="toc-h2"><a href="#optional-features">Optional features</a></li><li class="toc-h2"><a href="#limits">Limits</a></li></ul></details></aside>
+    <main class="main-content" id="main-content" tabindex="-1">
+      <header class="doc-header"><p class="crumb">The core</p><h1>Configuration files</h1><p class="lead">Where every Chatalyst setting lives, how the files are split by topic, and how to reload, check and repair your configuration safely.</p></header>
+<article class="prose">
+<div class="callout callout-note"><p class="callout-title">Note</p><p>Every plugin of the family keeps its settings in its own folder. What the whole family shares belongs to <strong>Kaku</strong>, the free core: <code>plugins/Kaku/config.yml</code> (the <a href="storage">storage</a>) and <code>plugins/Kaku/ranks.yml</code> (the <a href="../../ichiba/en/store#the-rank-catalog">rank catalog</a>), reloaded with <code>/kaku reload</code>. The other plugins have their own folder and their own reload command (<code>plugins/Mamori/</code> and <code>/mamori reload</code>, <code>plugins/Ichiba/</code> and <code>/ichiba reload</code>...): see <a href="family">Manage the family</a>. The rest of this page covers <strong>Chatalyst</strong>, the chat plugin, in <code>plugins/Chatalyst/</code>.</p>
+</div>
+<p>Chatalyst keeps its settings in several small YAML files instead of one giant <code>config.yml</code>. Each file covers one topic (chat, moderation, players, network…), so you only open the file for the feature you are changing, and every option carries a comment explaining what it does.</p>
+<p>All files live in <code>plugins/Chatalyst/</code>. They are created with commented defaults the first time the server starts, and new options are added automatically when you update the plugin.</p>
+<h2 id="the-files-at-a-glance"><a class="anchor" href="#the-files-at-a-glance" aria-hidden="true">#</a>The files at a glance</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>File</th>
+<th>What it controls</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>config.yml</code></td>
+<td>License key, update notices, per-group overrides, default language. The <a href="../../mado/en/web-panel">web panel</a> is no longer here: it has its own file in <code>plugins/Mado/</code></td>
+</tr>
+<tr>
+<td><code>chat.yml</code></td>
+<td>Chat format, channels, channel router, <code>/me</code>, <code>/say</code>, mentions, grammar, tab-complete hiding, restyled vanilla messages, unknown-command message, message replacements, server brand (F3)</td>
+</tr>
+<tr>
+<td><code>moderation.yml</code></td>
+<td>The chat moderation only: anti-spam, anti-bot, chat security, command blocker, the chat log and command cooldowns. Mutes, warning points, the <a href="../../mamori/en/staff-suite">staff suite</a>, reports and the staff detection are <a href="../../mamori/en/mamori">Mamori</a>&#39;s, in <code>plugins/Mamori/</code></td>
+</tr>
+<tr>
+<td><code>players.yml</code></td>
+<td>AFK, private messages, mail, nicknames, chat color, <code>/itemname</code>, newcomers, spy, <a href="../../chatalyst/en/anonymous">anonymous mode</a>, marriage, player profile</td>
+</tr>
+<tr>
+<td><code>bot.yml</code></td>
+<td>Automatic announcer and the <a href="../../chatalyst/en/auto-responses">auto-response bot</a></td>
+</tr>
+<tr>
+<td><code>network.yml</code></td>
+<td>Staff help requests, proxy bridge, network admin center, Redis</td>
+</tr>
+<tr>
+<td><code>integrations.yml</code></td>
+<td>External mutes, DiscordSRV bridge, voice chat, PacketEvents, scripting, custom variables, custom commands</td>
+</tr>
+<tr>
+<td><code>economy.yml</code></td>
+<td><code>Trade_Plugins</code>: the announcement of the markets of other plugins (AuctionHouse, QuickShop...). The auction house and <code>/trade</code> are in Ichiba&#39;s <code>market.yml</code></td>
+</tr>
+<tr>
+<td><code>itemname-adornos.yml</code></td>
+<td>Decorations for the item rename menu</td>
+</tr>
+<tr>
+<td><code>rules.yml</code></td>
+<td>The <a href="../../chatalyst/en/rules-engine">rules engine</a> (anti-advertising, anti-caps…)</td>
+</tr>
+<tr>
+<td><code>swear.yml</code></td>
+<td>The <a href="../../chatalyst/en/chat-filter#swear-filter">swear filter</a></td>
+</tr>
+<tr>
+<td><code>messages.yml</code></td>
+<td>Join, quit, kick and death messages, and the message of the day (<code>/motd</code>)</td>
+</tr>
+<tr>
+<td><code>formats/</code></td>
+<td>One file per chat format (<code>chat.yml</code>, <code>spy.yml</code>…)</td>
+</tr>
+<tr>
+<td><code>lang/</code></td>
+<td>Every player-facing message, one file per language (<a href="localization">localization</a>)</td>
+</tr>
+<tr>
+<td><code>protected-names.txt</code></td>
+<td>Shared list of names nobody may use as a nickname (kept up to date by the plugin)</td>
+</tr>
+</tbody></table></div>
+<p>The audit logs go in <code>logs/</code>. Player data is kept by Kaku, which has its own <code>config.yml</code> in <code>plugins/Kaku/</code> (see <a href="storage">storage</a>).</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The <a href="../../ichiba/en/market">auction house and trade</a>, <a href="../../ichiba/en/economy">balance top</a>, <a href="../../ichiba/en/gifts">gift boxes</a> and <a href="../../ichiba/en/rentals">perk rentals</a> are part of <a href="../../ichiba/en/ichiba">Ichiba</a>, a separate plugin of the family. Their files live in <code>plugins/Ichiba/</code> (<code>config.yml</code> with <code>Balance_Top</code>, <code>market.yml</code> with <code>Market</code> and <code>Trade</code>, <code>gifts.yml</code>, <code>rentals.yml</code> and <code>lang/</code>) and are reloaded with <code>/ichiba reload</code>, not with <code>/chatalyst reload</code>. A server updated from an older version may still have <code>gifts.yml</code>, <code>rentals.yml</code> and the <code>Balance_Top</code>, <code>Market</code> and <code>Trade</code> sections of <code>economy.yml</code> inside <code>plugins/Chatalyst/</code>: Chatalyst no longer reads them and does not delete them. Ichiba copied them to its own folder the first time it started, and <code>/cht doctor</code> points them out.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The <strong>one-time item store</strong> and <strong>Tebex</strong> (paid ranks, the <code>/ranks</code> storefront, the purchase celebrations) are part of <a href="../../ichiba/en/ichiba">Ichiba</a>. Their files are <code>plugins/Ichiba/store.yml</code> and <code>plugins/Ichiba/tebex.yml</code>, reloaded with <code>/ichiba reload</code>, not with <code>/chatalyst reload</code>. A server updated from an older version may still have <code>store.yml</code> and the <code>Tebex</code> section of <code>integrations.yml</code> inside <code>plugins/Chatalyst/</code>: Chatalyst no longer reads them and does not delete them. Ichiba imported them the first time it started, and <code>/cht doctor</code> points them out. See <a href="../../ichiba/en/store#where-each-thing-lives">Store, ranks &amp; Tebex</a>.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The <strong>rank catalog</strong> (<code>Rank_Catalog</code>) belongs to Kaku: it lives in <code>plugins/Kaku/ranks.yml</code> and is reloaded with <code>/kaku reload</code>, not with <code>/chatalyst reload</code>. A server updated from an older version may still have the <code>Rank_Catalog</code> section in <code>integrations.yml</code>: Chatalyst no longer reads it and does not delete it. Kaku copied it the first time it started. See <a href="../../ichiba/en/store#the-rank-catalog">Store, ranks &amp; Tebex</a>.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p><a href="../../matsuri/en/giveaways">Giveaways</a> (<code>/giveaway</code>, <code>/giveall</code> and <code>/streamgiveaway</code>) are part of <a href="../../matsuri/en/matsuri">Matsuri</a>, the events plugin of the family. Their file is <code>plugins/Matsuri/giveaway.yml</code> and you reload it with <code>/matsuri reload</code>. A server updated from an older version may still have a <code>giveaway.yml</code> inside <code>plugins/Chatalyst/</code>: Chatalyst no longer reads it and does not delete it. Matsuri copied it to its own folder the first time it started.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The <a href="../../matsuri/en/matsuri#chat-quiz">chat quiz</a> and <a href="../../matsuri/en/events">scheduled events</a> are part of <a href="../../matsuri/en/matsuri">Matsuri</a>, the events plugin of the family, along with the <a href="../../matsuri/en/live-events">live events</a>. Their files live in <code>plugins/Matsuri/</code> (<code>config.yml</code>, <code>chatgames.yml</code>, <code>events.yml</code>, <code>live-events.yml</code> and <code>lang/</code>) and are reloaded with <code>/matsuri reload</code>, not with <code>/chatalyst reload</code>. A server updated from an older version may still have <code>chatgames.yml</code> and <code>events.yml</code> inside <code>plugins/Chatalyst/</code>: Chatalyst no longer reads them and does not delete them. Matsuri copied them to its own folder the first time it started.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The tab list, <a href="../../kanban/en/nametags">nametags</a> and <a href="../../kanban/en/tags">tags, titles &amp; animated rank effects</a> are part of <a href="../../kanban/en/kanban">Kanban</a>. Their files live in <code>plugins/Kanban/</code> (<code>nametag.yml</code>, <code>tags.yml</code>, <code>tagfx.yml</code>, <code>Tag</code> in <code>config.yml</code>, and <code>lang/</code>) and are reloaded with <code>/kanban reload</code>, not with <code>/chatalyst reload</code>. A server updated from an older version may still have <code>nametag.yml</code>, <code>tags.yml</code>, <code>tagfx.yml</code> and the <code>Tag</code> section of <code>players.yml</code> inside <code>plugins/Chatalyst/</code>: Chatalyst no longer reads them and does not delete them. Kanban copied them to its own folder the first time it started, and <code>/cht doctor</code> points them out. Kanban&#39;s other files (scoreboard, boss bar and action bar, server list MOTD, holograms, colored signs and resource pack) are listed in <a href="../../kanban/en/kanban#its-files">Kanban</a>.</p>
+</div>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The <a href="../../hashi/en/discord-bot">Discord bot</a> is part of Hashi and the <a href="../../mado/en/web-panel">web panel</a> is part of Mado, two more plugins of the family. Their settings live in <code>plugins/Hashi/config.yml</code> and <code>plugins/Mado/config.yml</code>, and you reload them with <code>/hashi reload</code> and <code>/mado reload</code>. Staff still sign in to the panel with <code>/chatalyst panel</code>.</p>
+</div>
+<div class="callout callout-tip"><p class="callout-title">Tip</p><p>A section always lives in the same file. If you are unsure where an option is, search all the <code>.yml</code> files for its name: it appears in exactly one of them.</p>
+</div>
+<h2 id="configyml"><a class="anchor" href="#configyml" aria-hidden="true">#</a>config.yml</h2>
+<p><code>config.yml</code> only keeps the core settings. This is the real file (comments shortened):</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">License:
+  Key: &quot;&quot;
+
+Permissions_List:
+  Grant_Command: &quot;/lp group &lt;group&gt; permission set {permission} true&quot;
+
+Updates:
+  Check: true
+  Url: &quot;&quot;
+  Notify_Admins: true
+  Download_Url: &quot;&quot;
+
+Groups:
+  Enabled: true
+  List: {}
+
+Locale: en_US
+Auto_Detect_Language: true
+
+Commands_Owned_Elsewhere: []</code></pre></div>
+<p>The file also has <code>Config_Version</code>. The plugin uses it to add new options when you update: do not edit it.</p>
+<div class="callout callout-note"><p class="callout-title">Note</p><p>The <code>Database</code> section is no longer in this file. The storage belongs to Kaku and its settings live in <code>plugins/Kaku/config.yml</code>; they are reloaded with <code>/kaku reload</code>, not with <code>/chatalyst reload</code>. A server updated from Chatalyst 1.0.0 may still have its old <code>Database</code> section here: Kaku copied it to its own file the first time it started, and since then Chatalyst ignores it and does not delete it. See <a href="storage#updating-from-chatalyst-100">storage</a>.</p>
+</div>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Default</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>License.Key</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Leave empty if you bought on BuiltByBit. Only for keys issued by the author (see <a href="../../chatalyst/en/license">License &amp; activation</a>)</td>
+</tr>
+<tr>
+<td><code>Permissions_List.Grant_Command</code></td>
+<td>LuckPerms command</td>
+<td>What clicking a permission in <code>/chatalyst permissions</code> types into your chat. <code>{permission}</code> is the node</td>
+</tr>
+<tr>
+<td><code>Updates.Check</code></td>
+<td><code>true</code></td>
+<td>Looks for a newer version on startup. <code>false</code> turns the check off. Nothing is downloaded</td>
+</tr>
+<tr>
+<td><code>Updates.Url</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Your own URL that returns the latest version as plain text (<code>1.2.0</code>) or JSON (<code>{&quot;version&quot;:&quot;1.2.0&quot;}</code>). Empty uses BuiltByBit on BuiltByBit copies; other copies skip the check</td>
+</tr>
+<tr>
+<td><code>Updates.Notify_Admins</code></td>
+<td><code>true</code></td>
+<td>Tells admins about a new version when they join</td>
+</tr>
+<tr>
+<td><code>Updates.Download_Url</code></td>
+<td><code>&quot;&quot;</code></td>
+<td>Optional link shown in the update notice</td>
+</tr>
+<tr>
+<td><code>Groups.Enabled</code></td>
+<td><code>true</code></td>
+<td>Turns per-group overrides on or off</td>
+</tr>
+<tr>
+<td><code>Groups.List</code></td>
+<td><code>{}</code></td>
+<td>Per-group tweaks keyed by the LuckPerms primary group (Vault as fallback)</td>
+</tr>
+<tr>
+<td><code>Locale</code></td>
+<td><code>en_US</code></td>
+<td>Default language for the console, broadcasts and clients without a matching file</td>
+</tr>
+<tr>
+<td><code>Auto_Detect_Language</code></td>
+<td><code>true</code></td>
+<td>Each player sees messages in their own client language</td>
+</tr>
+<tr>
+<td><code>Commands_Owned_Elsewhere</code></td>
+<td><code>[]</code></td>
+<td>Command names you leave to another plugin on purpose, such as <code>msg</code> when another plugin handles private messages. The startup warning stops listing them; <code>/chatalyst doctor</code> still does</td>
+</tr>
+</tbody></table></div>
+<h3 id="per-group-overrides"><a class="anchor" href="#per-group-overrides" aria-hidden="true">#</a>Per-group overrides</h3>
+<p><code>Groups.List</code> lets a rank use a different chat format or a different anti-spam delay. Only listed groups are affected; everyone else uses the global settings.</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">yaml</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-yaml">Groups:
+  Enabled: true
+  List:
+    vip:
+      Format: chat-vip          # formats/chat-vip.yml
+      Chat_Delay_Seconds: 0     # no delay between messages
+    default:
+      Chat_Delay_Seconds: 3</code></pre></div>
+<p><code>Format</code> applies only to channels that use the base chat format; staff or trade channels keep their own. <code>Chat_Delay_Seconds</code> replaces the <a href="../../chatalyst/en/chat-filter#anti-spam">anti-spam</a> delay for that group.</p>
+<h2 id="reloading-changes"><a class="anchor" href="#reloading-changes" aria-hidden="true">#</a>Reloading changes</h2>
+<p>Most changes apply with:</p>
+<div class="code-block"><div class="code-head"><span class="code-lang">text</span><button class="copy-btn" type="button">Copy</button></div><pre><code class="language-text">/chatalyst reload</code></pre></div>
+<p><code>/cht</code> is the short form of <code>/chatalyst</code>. The reload swaps the whole configuration at once, so a message sent during the reload uses either the old settings or the new ones, never a mix.</p>
+<p><code>/chatalyst reload</code> reloads Chatalyst only, and ends by telling you that <code>/kaku reload all</code> reloads the whole family (Kaku and every plugin that is running, Mado last). See <a href="family#reloading">Manage the family</a>.</p>
+<p>This reload does not touch the storage. Its settings (<code>Database</code>) live in <code>plugins/Kaku/config.yml</code> and apply with <code>/kaku reload</code>; some of them need a full server restart (see <a href="storage#reload-and-restart">storage</a>).</p>
+<h2 id="checking-your-configuration"><a class="anchor" href="#checking-your-configuration" aria-hidden="true">#</a>Checking your configuration</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>/chatalyst doctor</code></td>
+<td>The doctor of the whole family (the same as <code>/kaku doctor</code>): reads every file of every plugin and lists problems such as invalid materials, bad IDs, texts that are too long and missing values. See <a href="family#kaku-doctor">Manage the family</a></td>
+</tr>
+<tr>
+<td><code>/chatalyst doctor discord</code></td>
+<td>The same as <code>/hashi doctor</code>: asks Discord itself whether the bot has the permissions, role position and intents it needs. It needs Hashi installed</td>
+</tr>
+<tr>
+<td><code>/chatalyst features</code></td>
+<td>Lists which features are on and, for each one that is off, the exact option and file that turns it on</td>
+</tr>
+<tr>
+<td><code>/chatalyst permissions [category] [page]</code></td>
+<td>Lists every permission by category; clicking one fills in the grant command</td>
+</tr>
+</tbody></table></div>
+<p>All of them need <code>chatalyst.admin</code> (op by default).</p>
+<h2 id="updating-and-self-repair"><a class="anchor" href="#updating-and-self-repair" aria-hidden="true">#</a>Updating and self-repair</h2>
+<p>When you install a new version, Chatalyst adds the new options to your existing files and keeps your values and comments. You never have to delete a file to get a new setting.</p>
+<p>If a file has a YAML syntax error (a missing quote, a bad indent), the plugin does not crash:</p>
+<ul>
+<li>For <code>config.yml</code> it saves your broken file as <code>config-broken-&lt;date&gt;.yml</code>, starts with default settings, recovers your license key so the server still starts, and prints the exact line with the problem in the console.</li>
+<li>For the other files it saves a copy as <code>&lt;file&gt;.broken-&lt;date&gt;.bak</code> and loads the default version of that file.</li>
+</ul>
+<p>Fix the line in the backup, copy it back, and run <code>/chatalyst reload</code>.</p>
+<div class="callout callout-warning"><p class="callout-title">Warning</p><p>Always keep a copy of your configuration before big edits. The automatic backup protects you from syntax errors, not from a value you changed by mistake.</p>
+</div>
+<h2 id="optional-features"><a class="anchor" href="#optional-features" aria-hidden="true">#</a>Optional features</h2>
+<p>Chatalyst is a chat plugin first. A fresh install turns on chat: formats, channels, mentions, private messages, chat filters, rules, join and quit messages, and the chat log. Everything else is an optional extra that ships off, so you only run what you use.</p>
+<p>Run <code>/cht features</code> to see what is on and what is off. For each feature that is off, it shows the exact setting and file. Set it to <code>true</code>, then run <code>/cht reload</code>. Some features need a restart.</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>Extra</th>
+<th>Setting</th>
+<th>File</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>AFK</td>
+<td><code>Afk.Enabled</code></td>
+<td><code>players.yml</code></td>
+</tr>
+<tr>
+<td>Mail</td>
+<td><code>Mail.Enabled</code></td>
+<td><code>players.yml</code></td>
+</tr>
+<tr>
+<td>Item rename</td>
+<td><code>Item_Name.Enabled</code></td>
+<td><code>players.yml</code></td>
+</tr>
+<tr>
+<td>Player profile</td>
+<td><code>Profile.Enabled</code></td>
+<td><code>players.yml</code></td>
+</tr>
+<tr>
+<td>Anonymous mode</td>
+<td><code>Anonymous.Enabled</code></td>
+<td><code>players.yml</code></td>
+</tr>
+<tr>
+<td>Announcer</td>
+<td><code>Announcer.Enabled</code></td>
+<td><code>bot.yml</code></td>
+</tr>
+<tr>
+<td>Auto responses</td>
+<td><code>Auto_Responses.Enabled</code></td>
+<td><code>bot.yml</code></td>
+</tr>
+<tr>
+<td>Command blocker</td>
+<td><code>Command_Blocker.Enabled</code></td>
+<td><code>moderation.yml</code></td>
+</tr>
+<tr>
+<td>Staff mentions</td>
+<td><code>Staff_Mentions.Enabled</code></td>
+<td><code>network.yml</code></td>
+</tr>
+<tr>
+<td>Fancy joins</td>
+<td><code>Join.Fancy.Enabled</code></td>
+<td><code>messages.yml</code></td>
+</tr>
+<tr>
+<td>Death effects</td>
+<td><code>Death.Effects.Enabled</code></td>
+<td><code>messages.yml</code></td>
+</tr>
+<tr>
+<td>Scripting</td>
+<td><code>Scripting.Enabled</code></td>
+<td><code>integrations.yml</code></td>
+</tr>
+<tr>
+<td>Web panel (Mado)</td>
+<td><code>Panel.Enabled</code></td>
+<td><code>plugins/Mado/config.yml</code></td>
+</tr>
+</tbody></table></div>
+<p>Fancy joins, death effects and the web panel do not appear in <code>/cht features</code>: switch them on in the file shown in the table.</p>
+<p><code>/cht features</code> also lists the extras that were already off, such as proximity voice and scripting. Updating never changes these switches on a server that is already installed. It does not list the Discord bot, which is switched on in <code>plugins/Hashi/</code> (see <code>/hashi status</code>), nor the tab list, nametags, tags and titles, scoreboard, MOTD, boss bar or action bar, which are configured in <code>plugins/Kanban/</code>, nor the auction house, trade, balance top, gift boxes, perk rentals or the store, which are switched on in <code>plugins/Ichiba/</code>, nor the chat quiz and the giveaways, which are switched on in <code>plugins/Matsuri/</code>, nor the staff suite, reports, warning points and the staff detection, which are switched on in <code>plugins/Mamori/</code>: see <a href="../../chatalyst/en/features">Turn on extras</a>.</p>
+<h2 id="limits"><a class="anchor" href="#limits" aria-hidden="true">#</a>Limits</h2>
+<ul>
+<li>YAML is strict about indentation: use spaces, never tabs.</li>
+<li>Some texts come in pairs (<code>Message</code> / <code>Message_es</code>). Extra languages you add in <code>lang/</code> see the English side of those pairs; everything in <code>lang/</code> is fully translatable (see <a href="localization">localization</a>).</li>
+<li><a href="../../chatalyst/en/custom-commands">Custom commands</a> apply with a reload, including new and removed ones.</li>
+</ul>
+</article>
+      <nav class="pager"><a class="pager-prev" href="network"><span>Previous</span><strong>Proxy &amp; Redis networks</strong></a><a class="pager-next" href="localization"><span>Next</span><strong>Languages &amp; messages</strong></a></nav>
+      <footer class="site-footer"><span>© 2026 DevKazuo</span><a href="../../en/"><span class="en">Kaku family</span><span class="es">Familia Kaku</span> <span aria-hidden="true">→</span></a><a href="https://discord.gg/uWTNeBmMT3"><span class="en">Let's talk on Discord</span><span class="es">Hablemos en Discord</span> <span aria-hidden="true">↗</span></a></footer>
+    </main>
+  </div>
+  <dialog class="search-dialog" id="search-dialog" aria-labelledby="search-title">
+    <h2 class="sr-only" id="search-title" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></h2>
+    <div class="search-input-row"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg><label class="sr-only" for="search-input" data-i18n="search"><span class="en">Search documentation</span><span class="es">Buscar documentación</span></label><input id="search-input" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-results"><button class="search-close" type="button" data-i18n="close"><span class="en">Close</span><span class="es">Cerrar</span></button></div>
+    <p class="search-status" role="status" aria-live="polite"></p>
+    <ul class="search-results" id="search-results" role="listbox"></ul>
+    <div class="search-help" aria-hidden="true"><span><kbd>↑</kbd><kbd>↓</kbd> <span class="en">Navigate</span><span class="es">Navegar</span></span><span><kbd>↵</kbd> <span class="en">Open</span><span class="es">Abrir</span></span><span><kbd>esc</kbd> <span class="en">Close</span><span class="es">Cerrar</span></span></div>
+    <template id="search-error"><span class="en">Search couldn’t load. Check your connection, then reopen search to try again.</span><span class="es">No se pudo cargar la búsqueda. Revisa tu conexión y vuelve a abrirla para intentarlo de nuevo.</span></template>
+    <template id="search-loading"><span class="en">Loading documentation…</span><span class="es">Cargando documentación…</span></template>
+    <template id="copy-error"><span class="en">Select the code to copy it manually.</span><span class="es">Selecciona el código para copiarlo manualmente.</span></template>
+  </dialog>
+  <div class="sr-only" id="copy-status" role="status" aria-live="polite"></div>
+  <script>window.WIKI = {"lang":"en","root":"../../","site":"kaku","strings":{"siteName":"Chatalyst Docs","search":"Search","searchPlaceholder":"Search the docs…","noResults":"No results for","copy":"Copy","copied":"Copied","onThisPage":"On this page","previous":"Previous","next":"Next","menu":"Menu","close":"Close","themeLight":"Switch to light theme","themeDark":"Switch to dark theme","note":"Note","tip":"Tip","warning":"Warning","danger":"Danger","filter":"Filter…","home":"Home"}};</script>
+  <script src="../../theme/theme.js" defer></script>
+</body>
+</html>
