@@ -81,6 +81,7 @@
 <p>Your purchase <strong>is</strong> the license. There is no key to paste: download Chatalyst from BuiltByBit, put it in <code>plugins/</code> and start the server. Leave <code>License.Key</code> empty in <code>config.yml</code>.</p>
 <ul>
 <li>The license is checked <strong>once, when the server starts</strong>, with BuiltByBit&#39;s official API.</li>
+<li><strong>Your server never waits for BuiltByBit after the first start.</strong> With a saved answer that is still valid, the plugin starts at once and asks BuiltByBit again in the background. If BuiltByBit then says the license is no longer valid, the plugin keeps running and only refuses the next start.</li>
 <li>If BuiltByBit cannot be reached, Chatalyst keeps starting for <strong>up to 14 days</strong> with the last answer BuiltByBit signed. A BuiltByBit outage never takes your server down.</li>
 <li>The <strong>very first start needs internet</strong>, so Chatalyst can get that first answer.</li>
 <li>Chatalyst never turns itself off while the server is running.</li>

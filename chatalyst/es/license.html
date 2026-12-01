@@ -81,6 +81,7 @@
 <p>Tu compra <strong>es</strong> la licencia. No hay clave que pegar: descarga Chatalyst desde BuiltByBit, ponlo en <code>plugins/</code> y arranca el servidor. Deja <code>License.Key</code> vacío en <code>config.yml</code>.</p>
 <ul>
 <li>La licencia se comprueba <strong>una vez, al arrancar el servidor</strong>, con la API oficial de BuiltByBit.</li>
+<li><strong>Después del primer arranque tu servidor nunca espera a BuiltByBit.</strong> Con una respuesta guardada que sigue vigente, el plugin arranca al momento y vuelve a preguntar a BuiltByBit en segundo plano. Si entonces BuiltByBit dice que la licencia ya no vale, el plugin sigue funcionando y solo se niega a arrancar la siguiente vez.</li>
 <li>Si BuiltByBit no responde, Chatalyst sigue arrancando <strong>hasta 14 días</strong> con la última respuesta firmada por BuiltByBit. Una caída de BuiltByBit nunca tumba tu servidor.</li>
 <li>El <strong>primer arranque necesita internet</strong>, para conseguir esa primera respuesta.</li>
 <li>Chatalyst nunca se apaga solo mientras el servidor está encendido.</li>
